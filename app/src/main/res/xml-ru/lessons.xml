@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lessons>
+  <lesson name="Hiragana">
+    <card char="" code="" hide="X" large="" ress="vide" text="" />
+    <card char="あ" code="A" text="А" />
+    <card char="い" code="I" text="И" />
+    <card char="う" code="U" text="У" />
+    <card char="え" code="E" text="Э" />
+    <card char="お" code="O" text="О" />
+    <card char="か" code="KA" text="КА" />
+    <card char="き" code="KI" text="КИ" />
+    <card char="く" code="KU" text="КУ" />
+    <card char="け" code="KE" text="КЭ" />
+    <card char="こ" code="KO" text="КО" />
+    <card char="さ" code="SA" text="СА" />
+    <card char="し" code="SI" text="СИ" />
+    <card char="す" code="SU" text="СУ" />
+    <card char="せ" code="SE" text="СЭ" />
+    <card char="そ" code="SO" text="СО" />
+    <card char="た" code="TA" text="ТА" />
+    <card char="ち" code="TI" text="ТИ" />
+    <card char="つ" code="TU" text="ЦУ" />
+    <card char="て" code="TE" text="ТЭ" />
+    <card char="と" code="TO" text="ТО" />
+    <card char="な" code="NA" text="НА" />
+    <card char="に" code="NI" text="НИ" />
+    <card char="ぬ" code="NU" text="НУ" />
+    <card char="ね" code="NE" text="НЭ" />
+    <card char="の" code="NO" text="НО" />
+    <card char="は" code="HA" text="ХА" />
+    <card char="ひ" code="HI" text="ХИ" />
+    <card char="ふ" code="HU" text="ФУ" />
+    <card char="へ" code="HE" text="ХЭ" />
+    <card char="ほ" code="HO" text="ХО" />
+    <card char="ま" code="MA" text="МА" />
+    <card char="み" code="MI" text="МИ" />
+    <card char="む" code="MU" text="МУ" />
+    <card char="め" code="ME" text="МЭ" />
+    <card char="も" code="MO" text="МО" />
+    <card char="や" code="YA" large="X" text="Я" />
+    <card char="ゆ" code="YU" large="X" text="Ю" />
+    <card char="よ" code="YO" large="X" text="Ё" />
+    <card char="ら" code="RA" text="РА" />
+    <card char="り" code="RI" text="РИ" />
+    <card char="る" code="RU" text="РУ" />
+    <card char="れ" code="RE" text="РЭ" />
+    <card char="ろ" code="RO" text="РО" />
+    <card char="わ" code="WA" text="ВА" />
+    <card char="を" code="WO" text="О" />
+    <card char="ん" code="N" text="Н" />
+    <card char="が" code="GA" text="ГА" />
+    <card char="ぎ" code="GI" text="ГИ" />
+    <card char="ぐ" code="GU" text="ГУ" />
+    <card char="げ" code="GE" text="ГЭ" />
+    <card char="ご" code="GO" text="ГО" />
+    <card char="ざ" code="ZA" text="ДЗА" />
+    <card char="じ" code="ZI" text="ДЗИ" />
+    <card char="ず" code="ZU" text="ДЗУ" />
+    <card char="ぜ" code="ZE" text="ДЗЭ" />
+    <card char="ぞ" code="ZO" text="ДЗО" />
+    <card char="だ" code="DA" text="ДА" />
+    <card char="ぢ" code="DI" text="ДЗИ" />
+    <card char="づ" code="DU" text="ДЗУ" />
+    <card char="で" code="DE" text="ДЭ" />
+    <card char="ど" code="DO" text="ДО" />
+    <card char="ば" code="BA" text="БА" />
+    <card char="び" code="BI" text="БИ" />
+    <card char="ぶ" code="BU" text="БУ" />
+    <card char="べ" code="BE" text="БЭ" />
+    <card char="ぼ" code="BO" text="БО" />
+    <card char="ぱ" code="PA" text="ПА" />
+    <card char="ぴ" code="PI" text="ПИ" />
+    <card char="ぷ" code="PU" text="ПУ" />
+    <card char="ぺ" code="PE" text="ПЭ" />
+    <card char="ぽ" code="PO" text="ПО" />
+    <card char="きゃ" code="KYA" large="X" text="КЯ" />
+    <card char="きゅ" code="KYU" large="X" text="КЮ" />
+    <card char="きょ" code="KYO" large="X" text="КЁ" />
+    <card char="しゃ" code="SHA" large="X" text="СЯ" />
+    <card char="しゅ" code="SHU" large="X" text="СЮ" />
+    <card char="しょ" code="SHO" large="X" text="СЁ" />
+    <card char="ちゃ" code="CHA" large="X" text="ТЯ" />
+    <card char="ちゅ" code="CHU" large="X" text="ТЮ" />
+    <card char="ちょ" code="CHO" large="X" text="ТЁ" />
+    <card char="にゃ" code="NYA" large="X" text="НЯ" />
+    <card char="にゅ" code="NYU" large="X" text="НЮ" />
+    <card char="にょ" code="NYO" large="X" text="НЁ" />
+    <card char="ひゃ" code="HYA" large="X" text="ХЯ" />
+    <card char="ひゅ" code="HYU" large="X" text="ХЮ" />
+    <card char="ひょ" code="HYO" large="X" text="ХЁ" />
+    <card char="みゃ" code="MYA" large="X" text="МЯ" />
+    <card char="みゅ" code="MYU" large="X" text="МЮ" />
+    <card char="みょ" code="MYO" large="X" text="МЁ" />
+    <card char="りゃ" code="RYA" large="X" text="РЯ" />
+    <card char="りゅ" code="RYU" large="X" text="РЮ" />
+    <card char="りょ" code="RYO" large="X" text="РЁ" />
+    <card char="ぎゃ" code="GYA" large="X" text="ГЯ" />
+    <card char="ぎゅ" code="GYU" large="X" text="ГЮ" />
+    <card char="ぎょ" code="GYO" large="X" text="ГЁ" />
+    <card char="じゃ" code="ZYA" large="X" text="ДЗЯ" />
+    <card char="じゅ" code="ZYU" large="X" text="ДЗЮ" />
+    <card char="じょ" code="ZYO" large="X" text="ДЗЁ" />
+    <card char="ぢゃ" code="DYA" large="X" text="ДЗЯ" />
+    <card char="ぢゅ" code="DYU" large="X" text="ДЗЮ" />
+    <card char="ぢょ" code="DYO" large="X" text="ДЗЁ" />
+    <card char="びゃ" code="BYA" large="X" text="БЯ" />
+    <card char="びゅ" code="BYU" large="X" text="БЮ" />
+    <card char="びょ" code="BYO" large="X" text="БЁ" />
+    <card char="ぴゃ" code="PYA" large="X" text="ПЯ" />
+    <card char="ぴゅ" code="PYU" large="X" text="ПЮ" />
+    <card char="ぴょ" code="PYO" large="X" text="ПЁ" />
+    <card char="" code="vide" hide="X" large="" text="" />
+    <card char="" code="larg" large="X" text="" />
+  </lesson>
+  <lesson name="Katakana">
+    <card char="" code="" text="" />
+    <card char="ア" code="A" text="А" />
+    <card char="イ" code="I" text="И" />
+    <card char="ウ" code="U" text="У" />
+    <card char="エ" code="E" text="Э" />
+    <card char="オ" code="O" text="О" />
+    <card char="カ" code="KA" text="КА" />
+    <card char="キ" code="KI" text="КИ" />
+    <card char="ク" code="KU" text="КУ" />
+    <card char="ケ" code="KE" text="КЭ" />
+    <card char="コ" code="KO" text="КО" />
+    <card char="サ" code="SA" text="СА" />
+    <card char="シ" code="SI" text="СИ" />
+    <card char="ス" code="SU" text="СУ" />
+    <card char="セ" code="SE" text="СЭ" />
+    <card char="ソ" code="SO" text="СО" />
+    <card char="タ" code="TA" text="ТА" />
+    <card char="チ" code="TI" text="ТИ" />
+    <card char="ツ" code="TU" text="ЦУ" />
+    <card char="テ" code="TE" text="ТЭ" />
+    <card char="ト" code="TO" text="ТО" />
+    <card char="ナ" code="NA" text="НА" />
+    <card char="ニ" code="NI" text="НИ" />
+    <card char="ヌ" code="NU" text="НУ" />
+    <card char="ネ" code="NE" text="НЭ" />
+    <card char="ノ" code="NO" text="НО" />
+    <card char="ハ" code="HA" text="ХА" />
+    <card char="ヒ" code="HI" text="ХИ" />
+    <card char="フ" code="HU" text="ФУ" />
+    <card char="ヘ" code="HE" text="ХЭ" />
+    <card char="ホ" code="HO" text="ХО" />
+    <card char="マ" code="MA" text="МА" />
+    <card char="ミ" code="MI" text="МИ" />
+    <card char="ム" code="MU" text="МУ" />
+    <card char="メ" code="ME" text="МЭ" />
+    <card char="モ" code="MO" text="МО" />
+    <card char="ヤ" code="YA" text="Я" />
+    <card char="ユ" code="YU" text="Ю" />
+    <card char="ヨ" code="YO" text="Ё" />
+    <card char="ラ" code="RA" text="РА" />
+    <card char="リ" code="RI" text="РИ" />
+    <card char="ル" code="RU" text="РУ" />
+    <card char="レ" code="RE" text="РЭ" />
+    <card char="ロ" code="RO" text="РО" />
+    <card char="ワ" code="WA" text="ВА" />
+    <card char="ヲ" code="WO" text="О" />
+    <card char="ン" code="N" text="Н" />
+    <card char="ガ" code="GA" text="ГА" />
+    <card char="ギ" code="GI" text="ГИ" />
+    <card char="グ" code="GU" text="ГУ" />
+    <card char="ゲ" code="GE" text="ГЭ" />
+    <card char="ゴ" code="GO" text="ГО" />
+    <card char="ザ" code="ZA" text="ДЗА" />
+    <card char="ジ" code="ZI" text="ДЗИ" />
+    <card char="ズ" code="ZU" text="ДЗУ" />
+    <card char="ゼ" code="ZE" text="ДЗЭ" />
+    <card char="ゾ" code="ZO" text="ДЗО" />
+    <card char="ダ" code="DA" text="ДА" />
+    <card char="ヂ" code="DI" text="ДЗИ" />
+    <card char="ヅ" code="DU" text="ДЗУ" />
+    <card char="デ" code="DE" text="ДЭ" />
+    <card char="ド" code="DO" text="ДО" />
+    <card char="バ" code="BA" text="БА" />
+    <card char="ビ" code="BI" text="БИ" />
+    <card char="ブ" code="BU" text="БУ" />
+    <card char="ベ" code="BE" text="БЭ" />
+    <card char="ボ" code="BO" text="БО" />
+    <card char="パ" code="PA" text="ПА" />
+    <card char="ピ" code="PI" text="ПИ" />
+    <card char="プ" code="PU" text="ПУ" />
+    <card char="ペ" code="PE" text="ПЭ" />
+    <card char="ポ" code="PO" text="ПО" />
+    <card char="キャ" code="KYA" large="X" text="КЯ" />
+    <card char="キュ" code="KYU" large="X" text="КЮ" />
+    <card char="キョ" code="KYO" large="X" text="КЁ" />
+    <card char="シャ" code="SHA" large="X" text="СЯ" />
+    <card char="シュ" code="SHU" large="X" text="СЮ" />
+    <card char="ショ" code="SHO" large="X" text="СЁ" />
+    <card char="チャ" code="CHA" large="X" text="ТЯ" />
+    <card char="チュ" code="CHU" large="X" text="ТЮ" />
+    <card char="チョ" code="CHO" large="X" text="ТЁ" />
+    <card char="ニャ" code="NYA" large="X" text="НЯ" />
+    <card char="ニュ" code="NYU" large="X" text="НЮ" />
+    <card char="ニョ" code="NYO" large="X" text="НЁ" />
+    <card char="ヒャ" code="HYA" large="X" text="ХЯ" />
+    <card char="ヒュ" code="HYU" large="X" text="ХЮ" />
+    <card char="ヒョ" code="HYO" large="X" text="ХЁ" />
+    <card char="ミャ" code="MYA" large="X" text="МЯ" />
+    <card char="ミュ" code="MYU" large="X" text="МЮ" />
+    <card char="ミョ" code="MYO" large="X" text="МЁ" />
+    <card char="リャ" code="RYA" large="X" text="РЯ" />
+    <card char="リュ" code="RYU" large="X" text="РЮ" />
+    <card char="リョ" code="RYO" large="X" text="РЁ" />
+    <card char="ギャ" code="GYA" large="X" text="ГЯ" />
+    <card char="ギュ" code="GYU" large="X" text="ГЮ" />
+    <card char="ギョ" code="GYO" large="X" text="ГЁ" />
+    <card char="ジャ" code="ZYA" large="X" text="ДЗЯ" />
+    <card char="ジュ" code="ZYU" large="X" text="ДЗЮ" />
+    <card char="ジョ" code="ZYO" large="X" text="ДЗЁ" />
+    <card char="ヂャ" code="DYA" large="X" text="ДЗЯ" />
+    <card char="ヂュ" code="DYU" large="X" text="ДЗЮ" />
+    <card char="ヂョ" code="DYO" large="X" text="ДЗЁ" />
+    <card char="ビャ" code="BYA" large="X" text="БЯ" />
+    <card char="ビュ" code="BYU" large="X" text="БЮ" />
+    <card char="ビョ" code="BYO" large="X" text="БЁ" />
+    <card char="ピャ" code="PYA" large="X" text="ПЯ" />
+    <card char="ピュ" code="PYU" large="X" text="ПЮ" />
+    <card char="ピョ" code="PYO" large="X" text="ПЁ" />
+    <card char="" code="vide" hide="X" large="" text="" />
+    <card char="" code="larg" large="X" text="" />
+  </lesson>
+  <lesson name="Numbers">
+    <card char="零/〇" code="0" kana="ぜろ" text="zero" />
+    <card char="一" code="1" kana="いち" text="ichi" />
+    <card char="二" code="2" kana="に" text="ni" />
+    <card char="三" code="3" kana="さん" text="san" />
+    <card alt="shi" char="四" code="4" kana="よん" kana_alt="し" text="yon" />
+    <card char="五" code="5" kana="ご" text="go" />
+    <card char="六" code="6" kana="ろく" text="roku" />
+    <card char="七" code="7" kana="なな" text="nana" />
+    <card char="八" code="8" kana="はち" text="hachi" />
+    <card alt="ku" char="九" code="9" kana="きゅう" kana_alt="く" text="kyû" />
+    <card char="十" code="10" kana="じゅう" text="jû" />
+    <card char="百" code="100" kana="ひゃく" text="hyaku" />
+    <card char="三百" code="300" kana="さんびゃく" spe="X" text="san byaku" />
+    <card char="六百" code="600" kana="ろっぴゃく " spe="X" text="roppyaku" />
+    <card char="八百" code="800" kana="はっぴゃく " spe="X" text="happyaku" />
+    <card char="千" code="1000" kana="せん" text="sen" />
+    <card char="一万" code="10000" kana="いちまん" text="ichiman" />
+    <card char="二万" code="20000" kana="にまん" text="niman" />
+    <card char="三万" code="30000" kana="さんまん" text="sanman" />
+    <card char="四万" code="40000" kana="よんまん" text="yonman" />
+    <card char="五万" code="50000" kana="ごまん" text="goman" />
+    <card char="六万" code="60000" kana="ろくまん" text="rokuman" />
+    <card char="七万" code="70000" kana="ななまん" text="nanaman" />
+    <card char="八万" code="80000" kana="はちまん" text="hachiman" />
+    <card char="九万" code="90000" kana="きゅうまん" text="kyûman" />
+    <card char="億" code="100000000" kana="おく" text="oku" />
+  </lesson>
+</lessons>

@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigasi & Umum -->
+    <string name="ui_nav_home">Beranda</string>
+    <string name="ui_nav_courses">Materi</string>
+    <string name="ui_nav_stats">Statistik</string>
+    <string name="ui_nav_settings">Setelan</string>
+    <string name="ui_skip">Lewati</string>
+    <string name="ui_back">Kembali</string>
+    <string name="ui_done">Selesai</string>
+    <string name="ui_cancel">Batal</string>
+    <string name="ui_save">Simpan</string>
+    <string name="ui_create">Buat</string>
+    <string name="ui_retry">Ulangi</string>
+    <string name="ui_play">Putar</string>
+    <string name="ui_pause">Jeda</string>
+    <string name="ui_replay">Putar Ulang</string>
+    <string name="ui_next_stroke">Goresan Berikutnya</string>
+    <string name="ui_flashcards">Kartu Hafalan</string>
+    <string name="ui_quiz">Kuis</string>
+    <string name="ui_previous">Sebelumnya</string>
+    <string name="ui_clear">Bersihkan</string>
+    <string name="ui_undo">Urungkan</string>
+    <string name="ui_hint">Petunjuk</string>
+    <string name="ui_hide">Sembunyikan</string>
+    <string name="ui_check">Periksa</string>
+
+    <!-- Bahasa -->
+    <string name="ui_lang_system">Default Sistem</string>
+    <string name="ui_lang_id">Indonesia</string>
+    <string name="ui_lang_en">English</string>
+    <string name="ui_lang_ja">日本語</string>
+    <string name="ui_lang_code_short_id">ID</string>
+    <string name="ui_lang_code_short_en">EN</string>
+    <string name="ui_lang_code_short_ja">日本語</string>
+
+    <!-- Enum / Mode -->
+    <string name="ui_mod_hiragana">Hiragana</string>
+    <string name="ui_mod_katakana">Katakana</string>
+    <string name="ui_mod_kanji">Kanji</string>
+    <string name="ui_mod_vocab">Kosakata</string>
+    <string name="ui_mod_particles">Partikel</string>
+    <string name="ui_mod_numbers">Angka &amp; Waktu</string>
+    <string name="ui_mod_flashcards">Kartu Hafalan</string>
+    <string name="ui_mod_grammar">Tata Bahasa</string>
+
+    <string name="ui_algo_weighted">Acak Berbobot</string>
+    <string name="ui_algo_random">Acak</string>
+    <string name="ui_algo_every_once">Semua Sekali</string>
+    <string name="ui_algo_every_correct">Semua Benar Sekali</string>
+    <string name="ui_algo_continuous">Berkelanjutan</string>
+
+    <string name="ui_input_mc">Pilihan Ganda</string>
+    <string name="ui_input_kana_kb">Papan Ketik Kana</string>
+    <string name="ui_input_draw">Gambar Tulisan Tangan</string>
+
+    <string name="ui_group_jlpt">JLPT</string>
+    <string name="ui_group_school">Tingkat Sekolah</string>
+    <string name="ui_group_heisig">Heisig (RTK)</string>
+    <string name="ui_group_maniette">Maniette</string>
+    <string name="ui_group_personal">Daftar Pribadi</string>
+
+    <string name="ui_led_new">Baru</string>
+    <string name="ui_led_mastered">Dikuasai</string>
+    <string name="ui_led_learning">Belajar</string>
+    <string name="ui_led_review">Ulangi</string>
+    <string name="ui_led_priority">Prioritas</string>
+
+    <!-- Bootstrap -->
+    <string name="ui_boot_eyebrow">Basis Data Referensi Obenkyo</string>
+    <string name="ui_boot_checking">Memeriksa pustaka belajar...</string>
+    <string name="ui_boot_extracting">Menyiapkan data Kanji, Kosakata &amp; Tatoeba...</string>
+    <string name="ui_boot_extracting_detail" formatted="false">Mengekstrak 2.494 Kanji, 16.725 kata, dan 10.676 data goresan ke penyimpanan internal (%1$d%%).</string>
+    <string name="ui_boot_error">Gagal Menyiapkan Basis Data</string>
+    <string name="ui_boot_retry">Coba Ekstrak Lagi</string>
+
+    <!-- Beranda (Iterasi 2 Fokus Aksi) -->
+    <string name="ui_greeting_morning">Selamat pagi</string>
+    <string name="ui_greeting_afternoon">Selamat siang</string>
+    <string name="ui_greeting_evening">Selamat malam</string>
+    <string name="ui_home_eyebrow">Obenkyo · Ruang Belajar Jepang</string>
+    <string name="ui_home_title">Dasbor Belajar</string>
+    <string name="ui_home_search_hint">Cari kanji, kata, kana, tata bahasa...</string>
+    <string name="ui_home_goal_progress" formatted="false">%1$d / %2$d hari ini</string>
+    <string name="ui_home_hero_eyebrow_weak">Ulasan Adaptif Siap</string>
+    <string name="ui_home_hero_eyebrow_daily">Belajar Harian</string>
+    <string name="ui_home_hero_eyebrow_done">Target Harian Tercapai</string>
+    <string name="ui_home_hero_title_weak" formatted="false">%1$d item lemah perlu latihan cepat</string>
+    <string name="ui_home_hero_title_fresh">Mulai latihan 3 menit bahasa Jepang</string>
+    <string name="ui_home_hero_title_track" formatted="false">Lanjutkan %1$s</string>
+    <string name="ui_home_hero_title_done">Target tercapai · Lanjutkan</string>
+    <string name="ui_home_hero_sub_weak" formatted="false">Ulasan adaptif 3 menit · Memprioritaskan %1$d item yang perlu fokus</string>
+    <string name="ui_home_hero_sub_fresh">Mulai sesi singkat sesuai tingkat belajarmu</string>
+    <string name="ui_home_hero_sub_today" formatted="false">%1$d / %2$d hari ini · Pertahankan ritme tumpukan aktifmu</string>
+    <string name="ui_home_hero_sub_done" formatted="false">%1$d item selesai hari ini · Jelajahi materi atau kartu hafalan</string>
+    <string name="ui_home_hero_cta_drill">Latih Item Lemah</string>
+    <string name="ui_home_hero_cta_start">Mulai Latihan</string>
+    <string name="ui_home_hero_cta_bonus">Latihan Tambahan</string>
+    <string name="ui_home_wotd_eyebrow">Huruf Hari Ini</string>
+    <string name="ui_home_wotd_word_eyebrow">Kata Hari Ini</string>
+    <string name="ui_home_wotd_flip_hint">Ketuk untuk membalik</string>
+    <string name="ui_home_wotd_practice_similar">Latih serupa</string>
+    <string name="ui_home_wotd_saved">Disimpan ke Favorit</string>
+    <string name="ui_home_active_tracks">Jalur Aktif</string>
+    <string name="ui_home_see_all">Lihat semua</string>
+    <string name="ui_home_track_practiced" formatted="false">%1$d / %2$d dilatih</string>
+    <string name="ui_home_quick_actions">Aksi Cepat</string>
+    <string name="ui_home_qa_flashcards">Kartu Hafalan</string>
+    <string name="ui_home_qa_quiz">Kuis Cepat</string>
+    <string name="ui_home_qa_stroke">Latihan Tulis</string>
+    <string name="ui_stat_kanji_mastered">Kanji Dikuasai</string>
+    <string name="ui_stat_kanji_sub" formatted="false">dari %1$d total karakter</string>
+    <string name="ui_stat_streak">Rentetan Harian</string>
+    <string name="ui_stat_streak_suffix">h</string>
+    <string name="ui_stat_today_sub" formatted="false">Hari ini: %1$d/%2$d item</string>
+    <string name="ui_stat_accuracy">Akurasi</string>
+    <string name="ui_stat_no_sessions">Belum ada sesi tercatat</string>
+    <string name="ui_stat_sessions_sub" formatted="false">Dari %1$d sesi</string>
+    <string name="ui_stat_due_weak">Perlu Diulang</string>
+    <string name="ui_stat_all_healthy">Semua item terpantau baik</string>
+    <string name="ui_stat_tap_drill_weak">Ketuk untuk latih item lemah</string>
+    <string name="ui_home_library_progress">Progres Pustaka</string>
+    <string name="ui_home_total_mastery" formatted="false">%1$d%% Total Penguasaan</string>
+    <string name="ui_home_vocab_kana">Kosakata &amp; Kana</string>
+    <string name="ui_home_sessions">Sesi</string>
+    <string name="ui_home_shortcuts">Pintasan Cepat</string>
+    <string name="ui_home_draw_test">Tes Tulis</string>
+    <string name="ui_home_tae_kim">Tae Kim</string>
+    <string name="ui_home_recent_sessions">Sesi Terbaru</string>
+    <string name="ui_session_items" formatted="false">%1$s · %2$d item</string>
+
+    <!-- Peluncur Latihan -->
+    <string name="ui_launcher_eyebrow">Sesi Latihan</string>
+    <string name="ui_launcher_title">Atur Sesi Belajar</string>
+    <string name="ui_launcher_test_drill">Latihan Kuis</string>
+    <string name="ui_launcher_subject">Materi</string>
+    <string name="ui_launcher_level_scope">Cakupan Level</string>
+    <string name="ui_launcher_input_mode">Mode Jawaban</string>
+    <string name="ui_launcher_algorithm">Algoritma</string>
+    <string name="ui_launcher_question_count">Jumlah Soal</string>
+    <string name="ui_launcher_items_chip" formatted="false">%1$d item</string>
+    <string name="ui_launcher_open_deck">Buka Tumpukan Kartu</string>
+    <string name="ui_launcher_start_drill" formatted="false">Mulai Latihan %1$d Item</string>
+
+    <!-- Materi & Pustaka (Iterasi 2) -->
+    <string name="ui_courses_eyebrow">Katalog Belajar</string>
+    <string name="ui_courses_title">Materi &amp; Pustaka</string>
+    <string name="ui_courses_sub">Jalur belajar terpandu &amp; kamus luring lengkap</string>
+    <string name="ui_courses_flashcard_deck">Kartu Hafalan</string>
+    <string name="ui_courses_configure_test">Kuis Kustom</string>
+    <string name="ui_courses_mastered_count" formatted="false">%1$d / %2$d dikuasai</string>
+    <string name="ui_courses_section_tracks">Jalur Belajar</string>
+    <string name="ui_courses_section_library">Pustaka Referensi</string>
+    <string name="ui_courses_search_inline">Cari kanji, bacaan, atau arti...</string>
+    <string name="ui_courses_status_active">Aktif</string>
+    <string name="ui_courses_status_not_started">Belum Mulai</string>
+    <string name="ui_courses_jlpt_title">Jalur Kanji JLPT</string>
+    <string name="ui_courses_jlpt_sub">Level N5 hingga N1 terpandu · Ketuk untuk buka</string>
+    <string name="ui_courses_grammar_track_title">Tata Bahasa Inti &amp; Partikel</string>
+    <string name="ui_courses_grammar_track_sub" formatted="false">%1$d bab + latihan kalimat partikel</string>
+    <string name="ui_m1_eyebrow">Jalur 01 · Fonetik</string>
+    <string name="ui_m1_sub">46 silabari dasar, bunyi bersuara &amp; latihan goresan</string>
+    <string name="ui_m2_eyebrow">Jalur 02 · Kata Serapan</string>
+    <string name="ui_m2_sub">Aksara kembar kata serapan + latihan goresan &amp; kuis</string>
+    <string name="ui_m3_eyebrow">Pustaka 01 · Karakter</string>
+    <string name="ui_m3_title">Kamus Kanji</string>
+    <string name="ui_m3_sub">2.494 Kanji menurut JLPT, Sekolah, Heisig RTK &amp; Maniette</string>
+    <string name="ui_m4_eyebrow">Pustaka 02 · Leksikon</string>
+    <string name="ui_m4_title">Kamus Kosakata</string>
+    <string name="ui_m4_sub">16.725 kata dari JLPT N5 ke N1 &amp; topik harian</string>
+    <string name="ui_m5_eyebrow">Jalur 04 · Sintaks</string>
+    <string name="ui_m5_title">Partikel &amp; Kalimat</string>
+    <string name="ui_m5_sub">Latihan kalimat yo, no, ka, ga, wa, mo, to, o, de, ni</string>
+    <string name="ui_m5_progress">Latihan isi bagian kosong</string>
+    <string name="ui_m6_eyebrow">Pustaka 03 · Panduan</string>
+    <string name="ui_m6_title">Referensi Tata Bahasa (Tae Kim)</string>
+    <string name="ui_m6_sub">Bab referensi tata bahasa lengkap luring</string>
+    <string name="ui_m6_progress" formatted="false">%1$d bab siap dibaca</string>
+    <string name="ui_m7_eyebrow">Pustaka 04 · Angka</string>
+    <string name="ui_m7_sub">Pembuat angka Kanji/Kana, perubahan bunyi &amp; latihan jam</string>
+    <string name="ui_m7_progress">Pembuat interaktif + tes</string>
+    <string name="ui_courses_personal_lists_sub">Markah tersimpan &amp; tumpukan belajar kustom</string>
+
+    <!-- Pencarian & Daftar -->
+    <string name="ui_search_placeholder">Kanji, SKIP (mis. 4-1-4), Romaji, arti...</string>
+    <string name="ui_search_all">Semua</string>
+    <string name="ui_search_intro_eyebrow">Kamus Luring</string>
+    <string name="ui_search_intro_desc">Cari di 2.494 Kanji, 16.725 kata Jepang, tabel Kana, dan 61 bab tata bahasa.</string>
+    <string name="ui_search_empty" formatted="false">Tidak ditemukan hasil untuk "%1$s".</string>
+    <string name="ui_list_save_title" formatted="false">Simpan %1$s</string>
+    <string name="ui_list_save_to_title" formatted="false">Simpan %1$s ke Daftar</string>
+    <string name="ui_list_added" formatted="false">Ditambahkan ke %1$s</string>
+    <string name="ui_list_removed" formatted="false">Dihapus dari %1$s</string>
+    <string name="ui_list_saved_status">Tersimpan</string>
+    <string name="ui_list_add_status">Tambah</string>
+    <string name="ui_list_create_label">Buat daftar baru</string>
+    <string name="ui_list_create_save">Buat &amp; Simpan</string>
+
+    <!-- Penjelajah -->
+    <string name="ui_kana_eyebrow">Silabari Kana</string>
+    <string name="ui_kana_gojuon">Gojuon (Dasar)</string>
+    <string name="ui_kana_dakuten">Dakuten (Bersuara)</string>
+    <string name="ui_kana_yoon">Yoon (Gabungan)</string>
+    <string name="ui_kana_practice_quiz">Latihan Kuis</string>
+    <string name="ui_kana_guide_hira">Panduan Goresan Hiragana</string>
+    <string name="ui_kana_guide_kata">Panduan Goresan Katakana</string>
+    <string name="ui_kana_strokes_count" formatted="false">%1$d goresan</string>
+    <string name="ui_kana_drill_btn" formatted="false">Latih %1$s</string>
+    <string name="ui_strokes_unavailable">Diagram urutan goresan tidak tersedia untuk varian huruf ini.</string>
+
+    <string name="ui_kanji_eyebrow">2.494 Karakter Tersedia</string>
+    <string name="ui_kanji_chars_count" formatted="false">%1$d huruf</string>
+    <string name="ui_kanji_unlisted">Lainnya</string>
+    <string name="ui_kanji_secondary">Sekolah Menengah</string>
+    <string name="ui_kanji_jinmeiyo">Jinmeiyo</string>
+    <string name="ui_kanji_grade" formatted="false">Kelas %1$d</string>
+    <string name="ui_kanji_empty_personal">Belum ada daftar Kanji pribadi. Buka kartu Kanji dan ketuk Markah, atau buat di Statistik.</string>
+    <string name="ui_kanji_filter_hint">Saring berdasarkan kanji, arti, atau SKIP</string>
+    <string name="ui_kanji_draw_quiz">Gambar / Kuis</string>
+    <string name="ui_kanji_no_gloss">Tanpa arti</string>
+    <string name="ui_kanji_loading" formatted="false">Memuat Kanji %1$s...</string>
+    <string name="ui_kanji_practice_writing" formatted="false">Latih Menulis %1$s</string>
+    <string name="ui_kanji_readings">Cara Baca</string>
+    <string name="ui_kanji_on_kun_note">Onyomi (Kunyomi di bawah)</string>
+    <string name="ui_kanji_no_on">Tidak ada bacaan On</string>
+    <string name="ui_kanji_components">Komponen &amp; Radikal</string>
+    <string name="ui_kanji_ref_indices">Indeks Referensi</string>
+    <string name="ui_kanji_meaning_unavailable">Arti tidak tersedia</string>
+
+    <string name="ui_vocab_eyebrow">Leksikon Jepang · 16.725 Kata</string>
+    <string name="ui_vocab_title">Penjelajah Kosakata</string>
+    <string name="ui_vocab_words_count" formatted="false">%1$d kata</string>
+    <string name="ui_vocab_general">Kosakata Umum</string>
+    <string name="ui_vocab_filter_hint">Saring kanji, bacaan, atau arti...</string>
+    <string name="ui_vocab_drill">Latih Kosakata</string>
+    <string name="ui_vocab_empty_personal">Belum ada kosakata di daftar pribadi. Ketuk ikon simpan pada kata mana saja.</string>
+    <string name="ui_vocab_empty_filter">Tidak ada kata yang cocok.</string>
+
+    <string name="ui_particles_eyebrow">Penggunaan Partikel &amp; Tatoeba</string>
+    <string name="ui_particles_title">Partikel Jepang</string>
+    <string name="ui_particles_selected">Partikel Dipilih</string>
+    <string name="ui_particles_quick_check" formatted="false">Cek Cepat (%1$s): pilih partikel yang tepat</string>
+    <string name="ui_particles_none">Tidak ada</string>
+
+    <string name="ui_grammar_eyebrow">Panduan Jepang Tae Kim</string>
+    <string name="ui_grammar_title">Bab Tata Bahasa</string>
+    <string name="ui_grammar_filter_hint">Cari judul bab (mis. te-form, particles)...</string>
+    <string name="ui_grammar_reader_eyebrow">Pembaca Tata Bahasa</string>
+    <string name="ui_grammar_audio">Audio</string>
+    <string name="ui_grammar_stop">Hentikan</string>
+    <string name="ui_grammar_next">Bab Berikutnya</string>
+
+    <string name="ui_numbers_eyebrow">Berhitung &amp; Waktu</string>
+    <string name="ui_numbers_tab_composer">Pembuat Angka</string>
+    <string name="ui_numbers_tab_clock">Jam</string>
+    <string name="ui_numbers_tab_table">Tabel Referensi</string>
+    <string name="ui_numbers_quiz">Kuis Angka</string>
+    <string name="ui_numbers_value" formatted="false">Nilai: %1$d</string>
+    <string name="ui_numbers_try_euphonic">Coba Perubahan Bunyi</string>
+    <string name="ui_numbers_random">Acak (0..99rb)</string>
+    <string name="ui_numbers_hour" formatted="false">Jam: %1$d</string>
+    <string name="ui_numbers_minute" formatted="false">Menit: %1$d</string>
+    <string name="ui_numbers_irregular_time">Contoh Bacaan Waktu Khusus (jam 4/7/9, -ppun)</string>
+
+    <!-- Kartu Hafalan -->
+    <string name="ui_deck_eyebrow" formatted="false">Tumpukan %1$s</string>
+    <string name="ui_deck_progress" formatted="false">%1$d dari %2$d</string>
+    <string name="ui_deck_loading">Memuat tumpukan kartu...</string>
+    <string name="ui_deck_complete_eyebrow">Sesi Selesai</string>
+    <string name="ui_deck_empty">Tidak ada item di tumpukan ini</string>
+    <string name="ui_deck_finished">Kartu Selesai</string>
+    <string name="ui_deck_stats" formatted="false">%1$d Hafal · %2$d Ulangi (%3$d%% lulus)</string>
+    <string name="ui_deck_drill_missed" formatted="false">Latih %1$d Kartu Terlewat</string>
+    <string name="ui_deck_badge_got_it">HAFAL</string>
+    <string name="ui_deck_badge_again">ULANGI</string>
+    <string name="ui_deck_got_it">Hafal</string>
+    <string name="ui_deck_again">Ulangi</string>
+    <string name="ui_deck_hint_back">Geser atau ketuk Ulangi / Hafal</string>
+    <string name="ui_deck_hint_front">Ketuk kartu untuk membalik · Geser untuk menilai</string>
+    <string name="ui_deck_strokes">Goresan</string>
+    <string name="ui_deck_prefs_eyebrow">Preferensi Kartu</string>
+    <string name="ui_deck_prefs_title">Opsi Kartu Hafalan</string>
+    <string name="ui_deck_face_jp_first">Jepang -> Arti</string>
+    <string name="ui_deck_face_meaning_first">Arti -> Jepang</string>
+    <string name="ui_deck_show_romaji">Tampilkan petunjuk Romaji</string>
+    <string name="ui_deck_sort_weak">Urutkan item terlemah dulu</string>
+    <string name="ui_deck_reshuffle">Acak Ulang Kartu</string>
+
+    <!-- Kuis Aktif -->
+    <string name="ui_test_question" formatted="false">Soal %1$d / %2$d</string>
+    <string name="ui_test_correct_count" formatted="false">%1$d/%2$d benar</string>
+    <string name="ui_test_preparing">Menyiapkan soal berbobot...</string>
+    <string name="ui_test_complete">Kuis Selesai</string>
+    <string name="ui_test_no_questions">Tidak ada soal tersedia</string>
+    <string name="ui_test_score" formatted="false">Skor: %1$d / %2$d (%3$d%%)</string>
+    <string name="ui_test_missed_note" formatted="false">Item salah masuk antrean bobot: %1$s</string>
+    <string name="ui_test_drill_missed">Latih Item Salah di Kartu Hafalan</string>
+    <string name="ui_test_verify_strokes" formatted="false">Periksa Goresan (%1$d/%2$d)</string>
+    <string name="ui_test_appeal">Terima Tulisan Saya</string>
+    <string name="ui_test_kana_placeholder">Ketuk tombol Kana di bawah...</string>
+    <string name="ui_test_finish_save">Selesai &amp; Simpan Sesi</string>
+    <string name="ui_test_next_q">Soal Berikutnya</string>
+    <string name="ui_test_exit_title">Keluar dari Kuis?</string>
+    <string name="ui_test_exit_msg" formatted="false">Simpan %1$d/%2$d jawaban ke catatan belajar sebelum keluar?</string>
+    <string name="ui_test_save_exit">Simpan &amp; Keluar</string>
+    <string name="ui_test_keep_going">Lanjutkan</string>
+    <string name="ui_test_verdict_perfect" formatted="false">Cocok sempurna! %1$s</string>
+    <string name="ui_test_verdict_order" formatted="false">Bentuk benar, urutan goresan keliru (%1$s)</string>
+    <string name="ui_test_verdict_dir" formatted="false">Urutan benar, cek arah goresan (%1$s)</string>
+    <string name="ui_test_verdict_count" formatted="false">Harusnya %1$d goresan, digambar %2$d (%3$s)</string>
+    <string name="ui_test_verdict_shape" formatted="false">Bentuk belum cocok dengan %1$s</string>
+
+    <!-- Statistik (Iterasi 2) -->
+    <string name="ui_progress_eyebrow">Analitik &amp; Daftar</string>
+    <string name="ui_progress_title">Statistik Belajar</string>
+    <string name="ui_progress_sub">Riwayat belajar luring &amp; penguasaan Anda</string>
+    <string name="ui_stats_recovery_eyebrow">Pemulihan Adaptif</string>
+    <string name="ui_stats_recovery_title" formatted="false">Item Lemah (%1$d)</string>
+    <string name="ui_stats_recovery_sub">Latih karakter dan kata yang terlewat sekarang</string>
+    <string name="ui_stats_drill_now">Latih Sekarang</string>
+    <string name="ui_stats_empty_chart_title">Belum ada aktivitas belajar</string>
+    <string name="ui_stats_empty_chart_sub">Selesaikan latihan singkat 3 menit atau sesi kartu hafalan untuk memulai grafik.</string>
+    <string name="ui_stats_start_3min">Mulai Sesi 3 Menit</string>
+    <string name="ui_progress_all_subjects">Semua Materi</string>
+    <string name="ui_progress_answered_sub" formatted="false">%1$d item terjawab</string>
+    <string name="ui_progress_weak_sub" formatted="false">%1$d item perlu diulang</string>
+    <string name="ui_progress_chart_eyebrow">Grafik Aktivitas</string>
+    <string name="ui_progress_chart_sub">Ketuk batang untuk rincian harian</string>
+    <string name="ui_progress_chart_empty">Belum ada aktivitas pada rentang ini. Mulai kuis atau kartu hafalan untuk mencatat progres.</string>
+    <string name="ui_progress_chart_tooltip" formatted="false">%1$s: %2$d item (%3$d sesi, akurasi %4$d%%)</string>
+    <string name="ui_progress_cat_mastery">Penguasaan Kategori</string>
+    <string name="ui_progress_personal_lists">Daftar Belajar Pribadi</string>
+    <string name="ui_progress_new">Baru</string>
+    <string name="ui_progress_lists_empty">Buat tumpukan Kanji atau Kosakata khusus untuk memfokuskan bab atau item lemah.</string>
+    <string name="ui_progress_create_list">Buat Daftar Belajar</string>
+    <string name="ui_progress_new_list_title">Daftar Belajar Baru</string>
+    <string name="ui_progress_list_name_label">Nama daftar</string>
+    <string name="ui_progress_rename_list_title">Ubah Nama Daftar</string>
+    <string name="ui_progress_deck_kanji">Daftar Kanji</string>
+    <string name="ui_progress_deck_vocab">Daftar Kosakata</string>
+
+    <!-- Setelan (Iterasi 2 + Akordeon Diagnostik) -->
+    <string name="ui_settings_eyebrow">Preferensi &amp; Data</string>
+    <string name="ui_settings_title">Setelan</string>
+    <string name="ui_settings_sub">Target belajar, tampilan &amp; cadangan luring</string>
+    <string name="ui_settings_study_eyebrow">Preferensi Belajar</string>
+    <string name="ui_settings_romaji_hints">Tampilkan petunjuk bacaan Romaji</string>
+    <string name="ui_settings_help_eyebrow">Bantuan &amp; Pengenalan</string>
+    <string name="ui_settings_replay_tour">Putar Ulang Tur Singkat</string>
+    <string name="ui_settings_replay_tour_sub">Menyorot alat belajar utama di layar Beranda</string>
+    <string name="ui_settings_change_level">Ubah Tingkat Awal</string>
+    <string name="ui_settings_level_updated">Tingkat awal berhasil diperbarui.</string>
+    <string name="ui_settings_diag_eyebrow">Lanjutan &amp; Diagnostik</string>
+    <string name="ui_settings_diag_title">Kesehatan Pustaka &amp; Penyimpanan Luring</string>
+    <string name="ui_settings_diag_sub">Ketuk untuk memeriksa verifikasi penyimpanan dan jumlah data</string>
+    <string name="ui_settings_db_eyebrow">Integritas Basis Data (Memori Internal)</string>
+    <string name="ui_settings_db_verify">Periksa</string>
+    <string name="ui_settings_db_verified">Terverifikasi</string>
+    <string name="ui_settings_db_reextract">Ekstrak Ulang DB</string>
+    <string name="ui_settings_db_reextracted">Basis data referensi diekstrak ulang dengan bersih.</string>
+    <string name="ui_settings_appearance_eyebrow">Tampilan &amp; Umpan Balik</string>
+    <string name="ui_settings_theme_light">Terang Hangat</string>
+    <string name="ui_settings_theme_dark">Gelap Obsidian</string>
+    <string name="ui_settings_theme_system">Ikuti Sistem</string>
+    <string name="ui_settings_enable_motion">Aktifkan animasi &amp; transisi</string>
+    <string name="ui_settings_enable_haptics">Getaran sentuh (Haptik)</string>
+    <string name="ui_settings_font_default">Font Jepang: Default Sistem</string>
+    <string name="ui_settings_font_custom" formatted="false">Font Jepang: %1$s</string>
+    <string name="ui_settings_font_load">Muat .ttf/.otf</string>
+    <string name="ui_settings_font_reset">Reset Font</string>
+    <string name="ui_settings_lang_eyebrow">Bahasa Aplikasi (Indonesia · English · 日本語)</string>
+    <string name="ui_settings_lang_gloss_note">Arti kamus menggunakan bahasa Inggris/bacaan Jepang bawaan bila terjemahan Indonesia belum tersedia di basis data luring.</string>
+    <string name="ui_settings_default_algo">Pilihan Soal Bawaan</string>
+    <string name="ui_settings_default_input">Mode Jawab Bawaan</string>
+    <string name="ui_settings_daily_goal">Target Harian (Item / Hari)</string>
+    <string name="ui_settings_backup_eyebrow">Cadangan &amp; Impor (SAF)</string>
+    <string name="ui_settings_export">Ekspor</string>
+    <string name="ui_settings_import">Impor</string>
+    <string name="ui_settings_reset_weights">Reset Bobot Belajar</string>
+    <string name="ui_settings_reset_dialog_title">Reset Bobot Statistik?</string>
+    <string name="ui_settings_reset_dialog_msg">Semua indikator penguasaan karakter dan kosakata akan kembali ke awal. Daftar pribadi tetap aman.</string>
+    <string name="ui_settings_reset_confirm">Reset Bobot</string>
+    <string name="ui_settings_reset_done">Bobot belajar berhasil direset.</string>
+    <string name="ui_settings_about_eyebrow">Kredit &amp; Sumber</string>
+    <string name="ui_settings_play_clip">Putar Klip</string>
+    <string name="ui_settings_stop_clip">Hentikan</string>
+    <string name="ui_credits_contributors_eyebrow">Kontributor · Modernisasi v4.0</string>
+    <string name="ui_credits_rhavans_role">GitHub @RhaVans · Pimpinan Proyek &amp; Arsitektur</string>
+    <string name="ui_credits_hydro_role">Gemini (Gemini 4 Hydrogen) · Co-Developer AI, UI &amp; Gerak</string>
+    <string name="ui_credits_author_eyebrow">Penulis Asli</string>
+    <string name="ui_credits_atomusk_role">Atomusk · Pencipta Obenkyo awal (v3.x)</string>
+    <string name="ui_credits_sources_eyebrow">Sumber Data &amp; Creative Commons</string>
+    <string name="ui_credits_src_kanjivg">Jalur urutan goresan Kanji &amp; dekomposisi radikal</string>
+    <string name="ui_credits_src_kanjidic">Cara baca Kanji, jumlah goresan &amp; arti multibahasa</string>
+    <string name="ui_credits_src_edict">Korpus kosakata Jepang &amp; terjemahan Prancis (JFrench)</string>
+    <string name="ui_credits_src_tatoeba">Contoh kalimat &amp; latihan penggunaan partikel</string>
+    <string name="ui_credits_src_taekim">Panduan tata bahasa Jepang (CC BY-NC-SA 3.0)</string>
+    <string name="ui_credits_src_tanos">Klasifikasi level JLPT N5–N1 untuk kanji &amp; kosakata</string>
+    <!-- Khusus Akordeon Diagnostik Tertutup -->
+    <string name="ui_db_healthy" formatted="false">Sehat · PRAGMA quick_check: %1$s</string>
+    <string name="ui_db_error" formatted="false">Galat: %1$s</string>
+    <string name="ui_db_summary" formatted="false">INFO: %1$d Kanji · EDICT: %2$d kata · KANJIVG: %3$d goresan · TATOEBA: %4$d kalimat</string>
+
+    <!-- Pengenalan & Tur Sorot -->
+    <string name="ui_onb_welcome_title">Belajar bahasa Jepang sesuai ritmemu, sepenuhnya luring.</string>
+    <string name="ui_onb_welcome_body">2.494 Kanji dengan panduan urutan goresan, 16.725 kosakata, kartu hafalan interaktif, dan latihan jarak berulang—semua tanpa internet.</string>
+    <string name="ui_onb_get_started">Mulai Sekarang</string>
+    <string name="ui_onb_continue">Lanjutkan</string>
+    <string name="ui_onb_place_title">Dari mana kamu ingin mulai?</string>
+    <string name="ui_onb_place_sub">Kami akan menyesuaikan jalur latihan awal dan kartu ulasanmu.</string>
+    <string name="ui_onb_opt_hira_title">Pemula Penuh</string>
+    <string name="ui_onb_opt_hira_sub">Mulai dari Hiragana &amp; Katakana</string>
+    <string name="ui_onb_opt_n5_title">Sudah Hafal Kana</string>
+    <string name="ui_onb_opt_n5_sub">Langsung ke Kanji &amp; Kata JLPT N5</string>
+    <string name="ui_onb_opt_n4_title">Menengah / Melanjutkan</string>
+    <string name="ui_onb_opt_n4_sub">Lanjutkan dari Kosakata &amp; Kanji JLPT N4</string>
+    <string name="ui_onb_pace_title">Tentukan target harianmu</string>
+    <string name="ui_onb_pace_sub">Kemajuan kecil setiap hari membangun ingatan jangka panjang. Bisa diubah kapan saja.</string>
+    <string name="ui_onb_pace_casual">Santai · 10</string>
+    <string name="ui_onb_pace_steady">Mantap · 20</string>
+    <string name="ui_onb_pace_focused">Fokus · 40</string>
+    <string name="ui_onb_pace_items_hint" formatted="false">%1$d item / hari</string>
+    <string name="ui_onb_trial_title">Ayo coba 3 kartu pertamamu</string>
+    <string name="ui_onb_trial_sub">Ketuk kartu untuk melihat cara baca, lalu nilai ingatanmu.</string>
+    <string name="ui_onb_trial_progress" formatted="false">Kartu %1$d dari %2$d</string>
+    <string name="ui_onb_trial_flip_prompt">Ketuk untuk melihat arti</string>
+    <string name="ui_onb_trial_flip_btn">Balik Kartu</string>
+    <string name="ui_onb_win_title">Awal yang luar biasa!</string>
+    <string name="ui_onb_win_sub" formatted="false">Rentetan Hari ke-1 aktif · %1$d/%2$d item dipelajari hari ini</string>
+    <string name="ui_onb_win_cta">Masuk ke Beranda</string>
+    <string name="ui_tour_next">Berikutnya</string>
+    <string name="ui_tour_done">Selesai</string>
+    <string name="ui_tour_s1_title">Sesi Cerdas Harianmu</string>
+    <string name="ui_tour_s1_body">Ketuk di sini kapan saja untuk latihan singkat sesuai item lemah dan level awalmu.</string>
+    <string name="ui_tour_s2_title">Kata &amp; Kanji Hari Ini</string>
+    <string name="ui_tour_s2_body">Ketuk untuk membalik arti dan bacaan, atau simpan favorit langsung ke daftar belajarmu.</string>
+    <string name="ui_tour_s3_title">Jelajahi Pustaka Lengkap</string>
+    <string name="ui_tour_s3_body">Buka jalur belajar terstruktur, 2.494 Kanji, kamus luring, bab tata bahasa, dan panduan menulis.</string>
+    <string name="ui_kana_twin_label" formatted="false">%1$s (%2$s) · Kembar: %3$s</string>
+    <string name="ui_list_detail_eyebrow" formatted="false">Daftar Pribadi %1$s</string>
+    <string name="ui_rename">Ubah Nama</string>
+    <string name="ui_delete">Hapus</string>
+    <string name="ui_cat_kanji_jlpt" formatted="false">Kanji JLPT N%1$d</string>
+    <string name="ui_cat_vocab_jlpt" formatted="false">Kosakata JLPT N%1$d</string>
+</resources>

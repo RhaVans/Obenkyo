@@ -1,0 +1,5 @@
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep class com.Obenkyo.data.model.** { *; }
+-keep class com.Obenkyo.data.settings.** { *; }
+-keep class com.Obenkyo.navigation.ObenkyoRoute** { *; }
+-keepclassmembers class com.Obenkyo.navigation.ObenkyoRoute** { *; }

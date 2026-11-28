@@ -1,0 +1,83 @@
+<body>
+<title>Wyrażanie istnienia</title>
+<h1>No bo tak!</h1>
+<h2 id="part1">Wyrażanie istnienia za pomocą 「だ」</h2>
+Jednym z bardziej zaskakujących zagadnień języka japońskiego jest fakt, iż nie znajdziemy w nim czasownika, który wyrażałby istnienie jak czasownik “być” w języku polskim. W zamian za to fakt, że coś istnieje, wyrażany jest poprzez dodanie znaku hiragany 「だ」 po rzeczownikach i na-przymiotnikach (o tych później). Przekonamy się jak to wygląda w praktyce, kiedy przyjrzymy się bliżej czasownikom i rzeczownikom. <div class="sumbox">
+<span class="summary">Wyrażanie istnienia za pomocą 「だ」</span>
+<ul class="plain">
+<li> 「だ」 dodajemy na koniec rzeczowników i <a href="adjectives.html#part2">na-przymiotników</a></li>
+<li>（１）　<span title="さかな - fish" class="popup">魚</span>。 - ryba.</li>
+<li>（２）　<span title="さかな - fish" class="popup">魚</span><em>だ</em>。 - ryba jest.</li>
+</ul>
+</div>
+
+
+<center>
+<p>Nic prostszego. Jednakże...</p>
+<table class="note">
+<tr><td><strong><b>Istnienie można również wyrażać bez użycia 「だ」!</b></strong></td></tr>
+</table>
+</center>
+
+<p>Jak widać w punkcie (1), 魚 oznacza po prostu „rybę” i nic poza tym. Jednakże, już w kolejnym rozdziale zobaczymy, że poprzez  odpowiedniej partykuły możemy również wyrazić, że coś „jest rybą”. W tej chwili prawdopodobnie zastanawiacie się po co w takim razie jest 「だ」 skoro możemy powiedzieć, że coś istnieje beż jego użycia. Główną różnica polega na tym, iż dodanie 「だ」 w twierdzeniu  nadaje mu charakter emfatyczny. Dlatego też częściej można usłyszeć mężczyzn stosujących tę właśnie formę na końcu zdania. Z tego samego powodu 「だ」 nie może być stosowane w pytaniach, gdyż brzmiałoby to wtedy jakbyśmy coś twierdzili i pytali o to jednocześnie (wyjątek stanowi 「だ」 w formach pytających jak 「<span title="どこ - where" class="popup">どこ</span>だ」 o czym będzie mowa w późniejszych częściach)
+</p>
+
+<p> 「だ」 używane jest również w wielu konstrukcjach gramatycznych, gdzie istnienie czegoś musi być wyraźnie zaznaczone. Istnieją również przypadki kiedy  「だ」 nie należy stosować. Wszystko wygląda na skomplikowane jednak z czasem sami nauczycie się kiedy i gdzie stosować  「だ」 .
+</p>
+
+<h2 id="part2">Negacja stanu bycia</h2>
+W języku japońskim zarówno przeczenia jak i czas przeszły wyrażane są na drodze odmiany. Odpowiednio odmienione czasowniki lub przymiotniki mogą wyrazić, że coś <i>nie</i> [X] jest lub, że coś  <i>było</i> [X].  W jednej z <a href="particles3.html#part5">kolejnych lekcji</a> przyjrzymy się tworzeniu zdań twierdzących stawiając「だ」 na końcu zdania. 
+
+<p>By zanegować stan bycia wystarczy dodać 「じゃない」 po czasowniku lub na-przymiotniku. </p>
+
+<div class="sumbox">
+<span class="summary">Negacja stanu bycia</span>
+<ul>
+<li>Negacja istnienia wyrażana jest poprzez dodanie 「じゃない」 na końcu rzeczownika lub  <a href="adjectives.html#part2">na-przymiotnika</a>
+<br />（例） <span title="ともだち - friend" class="popup">友達</span>　→　<span title="ともだち - friend" class="popup">友達</span><em>じゃない</em> (przyjaciel nie jest)</li>
+</ul>
+</div>
+
+<h3>Przykłady</h3>
+（１）　<span title="さかな - fish" class="popup">魚</span><em>じゃない</em>。- Nie jest rybą.
+<br />（２）　<span title="がくせい - student" class="popup">学生</span><em>じゃない</em>。- Nie jest uczniem.
+<br />（３）　<span title="しずか - quiet" class="popup">静か</span><em>じゃない</em>。- Nie jest cicho.
+
+<h2 id="part3">"Bycie" w czasie przeszłym</h2>
+By wyrazić, że coś <i>było</i> należy dodać 「だった」 do rzeczownika lub na-przymiotnika..
+
+<p>By zanegować istnienie w przeszłości (<i>nie był</i>) wystarczy odciąć 「い」 od formy przeczącej czasu teraźniejszego 「じゃない」 i dodać 「かった」.
+</p>
+
+<div class="sumbox">
+<span class="summary">"Bycie" w czasie przeszłm</span>
+<ol>
+<li><b>Istnienie w czasie przeszłym</b>: Dodajemy 「だった」 do rzeczownika lub <a href="adjectives.html#part2">na-przymiotnika</a>
+<br />（例） <span title="ともだち - friend" class="popup">友達</span>　→　<span title="ともだち - friend" class="popup">友達</span><em>だった</em> (przyjaciel był)</li>
+<li><b>Istnienia w czasie przeszłym-przeczenie</b>: Od formy przeczącej rzeczownika lub <a href="adjectives.html#part2">na-przymiotnika</a> odcinamy 「い」 i dodajemy 「かった」
+<br />（例） <span title="ともだち - friend" class="popup">友達</span>　→　<span title="ともだち - friend" class="popup">友達</span><em>じゃない</em>
+→　<span title="ともだち - friend" class="popup">友達</span>じゃな<em>かった</em> (przyjaciel nie był)
+</li>
+</ol>
+</div>
+
+<p />（１）　<span title="さかな - fish" class="popup">魚</span><em>だった</em>。- Ryba była.
+<br />（２）　<span title="がくせい - student" class="popup">学生</span>じゃな<em>かった</em>。- Uczeń nie był.
+<br />（３）　<span title="しずか - quiet" class="popup">静か</span>じゃな<em>かった</em>。- Nie było cicho.
+
+<h2 id="part4">Podsumowanie</h2>
+Poznaliśmy jak wyrażać istnienie w czterech formach. W kolejnym dziale przyjrzymy się zastosowaniu partykuł, które pomogą nam nadać rzeczownikom odpowiednie role w zdanie. Poniżej znajduje się tabela różnych form wyrażających istnienie, które poznaliśmy w tym rozdziale. 
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Istnienie-podsumowanie</caption>
+<tr align="center"><td></td><th colspan="2">Twierdzenie</th><th colspan="2">Przeczenie</th></tr>
+
+<tr align="center"><th>Nie przeszły</th><td><span title="さかな - fish" class="popup">魚</span>（だ）</td><td>Ryba jest</td><td><span title="さかな - fish" class="popup">魚</span>じゃない</td><td>Ryba nie jest</td></tr>
+
+<tr align="center"><th>Przeszły</th><td><span title="さかな - fish" class="popup">魚</span>だった</td><td>Ryba była</td><td><span title="さかな - fish" class="popup">魚</span>じゃなかった</td><td>Ryba nie była</td></tr>
+
+</table>
+</center>
+</body>

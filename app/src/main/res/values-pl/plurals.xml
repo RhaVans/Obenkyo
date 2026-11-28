@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d pociągnięć</item>
+        <item quantity="one">%d pociągnięcie</item>
+        <item quantity="few">%d pociągnięcia</item>
+        <item quantity="other">%d pociągnięć</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">JLPT poziom %d</item>
+        <item quantity="other">JLPT poziom %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">Poziom Szkolny %d</item>
+        <item quantity="other">Poziom Szkolny %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">Szkolny %d</item>
+        <item quantity="other">Szkolny %d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,307 @@
+<body>
+<title>Condicionales　（と、なら、ば、たら）</title><h1>Condicionales</h1>
+<h2 id="part1">Cómo decir &quot;si&quot; en Japonés</h2>
+<p>Toda esta  sección está dedicada a aprender a decir "si" en japonés. Ojalá fuera tan fácil como en español. En japonés hay 
+cuatro
+(has oído bien, cuatro) formas de decir "si". Afortunadamente, las conjugaciones son pocas y fáciles, sobre todo 
+debido a que no hay que
+pelearse con los tiempos.</p>
+<h2 id="part2">Expresar una consecuencia natural usando 「と」</h2>
+Primero vamos a ocuparnos del tipo más simple de "si", se trata del condicional que expresa una consecuencia natural.
+Esto significa que si sucede [X] entonces sucederá [Y], punto. Se trata de algo incuestionable. Si suelto una pelota, se caerá al suelo. 
+Si apago las luces por la noche, se pondrá todo oscuro. Podemos expresar este tipo de condición mediante 
+el siguiente formato. La condición tiene que ser un estado-de-ser explícito o una acción. Esto significa que los nombres
+no-conjugados y los adjetivos -na terminarán por 「だ」(de nuevo). Tal vez esto sea así para evitar confusiones con la partícula 「と」 
+<div class="sumbox">
+<span class="summary">Reglas para el uso del condicional 「と」</span>
+<ol>
+
+<li>Añadir 「と」 a la condición y, a continuación, el resultado que se producirá si se satisface la condición. 
+<br />
+<b>= [Condición] + と + [Resultado]</b></li>
+<li>El estado de ser debe ser explícito
+<br /><b>= [Estado de ser] + <u>だ</u>と + [Resultado]</b></li>
+</ol>
+</div>
+
+<h3>Ejemplos</h3>
+<p>
+（１）　<span title="ボール - pelota" class="popup">ボール</span>を<span title="おとす - soltar" class="popup">落す
+
+</span><em>と</em><span title="おちる - caer" class="popup">落ちる</span>。
+<br />- Si sueltas la pelota, se caerá.
+</p>
+
+<p>
+（２）　<span title="でんき - electricidad, (electrica) luz" class="popup">電気</span>を<span title="けす - borrar" class="popup">消す
+</span><em>と</em><span title="くらい - oscuro" class="popup">暗く
+</span><span title="なる - volverse, llegar a ser" class="popup">なる</span>。
+<br />
+- Si apagas las luces se pondrá oscuro.
+
+</p>
+
+<p>Estos ejemplos han sido diseñados para que podamos ver cómo actúa 「と」 expresando una consecuencia natural. 
+En el caso de que la afirmación no sea una consecuencia natural en sí misma, 「と」 informará al oyente de que, a pesar de ello, 
+se considera que se trata de una consecuencia muy natural.
+</p>
+
+<p>（１）　<span title="がっこう - escuela" class="popup">学校</span>に<span title="いく - ir" class="popup">行かない</span><em>と
+</em><span title="こまる - estar molesto" class="popup">困る</span>よ。
+<br />- Si no vas a la escuela seguro que te vas a meter en problemas.
+</p>
+
+<p>
+（２）　<span title="たくさん - mucho" class="popup">たくさん</span><span title="たべる - comer" class="popup">食べる</span><em>と</em>
+
+<span title="ふとる - ponerse más gordo" class="popup">太る</span>よ。
+<br />- Si comes mucho, te pondrás gordo seguro.
+</p>
+
+<p>
+（３）　<span title="せんせい - profesor" class="popup">先生</span><em>だと</em>、<span title="きっと - seguro" class="popup">きっと
+</span><span title="としうえ - más viejo" class="popup">年上</span>なんじゃないですか？
+<br />
+- Si es un profesor seguro que es de mayor edad ¿verdad?
+</p>
+
+<p>La parte "seguro" es el significado implícito aportado por 「と」. Lo que dice el hablante es que, en esa situación, la condición que
+viene a continuación se dará pase lo que pase.
+</p>
+
+
+<h2 id="part3">Condicionales contextuales usando 「なら（ば）」</h2>
+Otro tipo de "si" relativamente fácil de entender es el condicional contextual. Podéis usar esta partícula para expresar qué es lo que
+va a suceder dado un determinado contexto. Por ejemplo, si lo que quieres decir es: "Bueno, si todos van yo voy también" habrá 
+que usar el condicional 「なら」 porque lo que estás diciendo es que irás en el contexto de que todos los demás vayan también.
+El condicional contextual siempre necesita de un contexto. Lo utilizarás, por ejemplo, para decir cosas
+como: "Si <i>es</i> <i>de eso </i>de lo que hablas..." o "Si <i>ese es</i> el caso, entonces..."
+
+<p>
+En un sentido se trata de explicar lo que ocurriría en el supuesto de que se cumpla una determinada condición. En otras palabras,
+se trata de decir: "si se da un determinado contexto esto es lo que sucederá". En las traducciones al español de los ejemplos se expresa como "si se da que".
+</p>
+
+<p>El 「なら」 va unido al contexto en el que se da el condicional. El formato es el mismo que el 「と」 condicional, sin embargo, 
+<u>no hay que</u> añadir el 「だ」 declarativo.</p>
+
+<div class="sumbox">
+<span class="summary">Reglas para usar el condicional contextual 「なら」</span>
+<ol>
+<li>Añadir 「なら」 al contexto en el que el condicional tendría lugar
+<br /><b>= [Contexto Supuesto] + なら + [Resultado]</b></li>
+<li><u>No hay que</u> añadir el 「だ」 declarativo.</li>
+
+</ol>
+</div>
+
+<h3>Ejemplos</h3>
+<p>
+（１）　<span title="みんな - todos" class="popup">みんな</span>が<span title="いく - van" class="popup">行く</span><em>なら</em>
+<span title="わたし - yo, yo mismo" class="popup">私</span>も<span title="いく - ir" class="popup">行く</span>。
+<br />
+
+- Si se da que van todos yo también voy.
+</p>
+<p>
+（２）　アリス<span title="さん - polite name suffix" class="popup">さん</span>が<span title="いう - to say" class="popup">言う</span><em>なら
+</em><span title="もんだい - problem" class="popup">問題</span><span title="ある - to exist (inanimate)" class="popup">ない</span>よ。
+<br />
+- Si se da que  Alicia-san lo dice, ningún problema.
+</p>
+
+<p>
+アリス）　<span title="としょかん - librería" class="popup">図書館</span>は<span title="どこ - dónde" class="popup">どこ</span>ですか。 
+- ¿Donde está la librería?
+
+<br />
+ボブ）　<span title="としょかん - librería" class="popup">図書館</span><em>なら</em>、<span title="あそこ - por allí" class="popup">あそこ
+</span>
+です。- Si se da que estáis hablando de la librería, entonces, está por allí.
+</p>
+
+<p>Lo que viene a continuación es incorrecto.
+<br />（誤）　<span title="としょかん - librería" class="popup">図書館</span><em><strike>だ</strike>
+</em>なら<span title="あそこ - por allí" class="popup">あそこ</span>です。
+
+</p>
+
+<p>Puedes preferir utilizar 「ならば」 en lugar de 「なら」, que significa exactamente lo mismo solo que es más formal.
+</p>
+
+<h2 id="part4">Condicionales generales usando 「ば」</h2>
+Este tipo de condicional expresa simplemente una condición "si", sin suposiciones o significados  añadidos. Sin 
+embargo, no puede usarse con nombres o adjetivos -na. La conjugación del 「ば」 condicional es muy fácil.
+Con los verbos, como en el caso de la forma potencial, se cambia la última u por una e, luego, en lugar de añadir 「る」, se añade 「ば」.
+
+Esta regla vale también para los verbos -ru. Fácil ¿no? En el caso de los adjetivos -i y de las formas negativas terminadas por 「ない」, 
+se quita la última 「い」 y se añade 「ければ」.
+
+<div class="sumbox">
+<span class="summary">Reglas de conjugación para 「ば」</span>
+<ol>
+<li>Para los verbos, como sucedía con la <span title="4_06" class="link"><i>forma potencial</i></span>,
+se cambia la última / u / por / e / y se añade 「ば」
+<br />
+（例） <span title="たべる - comer" class="popup">食べ<em>る</em></span>　→　
+
+<span title="たべる - comer" class="popup">食べ<em>れ</em></span> →  
+<span title="たべる - comer" class="popup">食べれ<em>ば</em></span>
+<br />（例） <span title="まつ - esperar" class="popup">待<em>つ</em></span>　→　<span title="まつ - esperar" class="popup">待<em>て
+</em></span> →  <span title="まつ - esperar" class="popup">待て<em>ば</em></span></li>
+
+<li>En el caso de los adjetivos -i o de las formas negativas terminadas en 「ない」, se quita la última 「い」 y se le une 「ければ」.
+<br />
+（例） <span title="おかしい - gracioso, divertido, raro" class="popup">おかし<em><strike>い</strike></em></span>　→　
+<span title="おかしい - gracioso, divertido, raro" class="popup">おかし<em>ければ</em></span>
+<br />（例） <span title="ある - haber, existir (inanimado)" class="popup">な<em><strike>い</strike></em></span>　
+→　<span title="ある - haber, existir (inanimado)" class="popup">な<em>ければ</em></span></li>
+</ol>
+
+</div>
+
+<h3>Ejemplos</h3>
+<p>
+（１）　<span title="ともだち - amigo" class="popup">友達</span>に<span title="あう - encontrarse con" class="popup">会えれ
+<em>ば</em></span>、<span title="かいもの - comprar" class="popup">買い物</span>に<span title="いく - ir" class="popup">行きます</span>。
+<br />
+- Si consigo quedar con mi amigo iremos de compras (lit. si puedo encontrarme con un amigo). </p>
+
+<p>
+（２）　<span title="おかね - dinero" class="popup">お金</span>が<span title="ある - haber (inanimado)" class="popup">あれ<em>ば</em>
+</span><span title="いい - bien" class="popup">いい</span>ね。
+<br />- Si tuviera dinero estaría bien ¿verdad?
+</p>
+
+<p>
+（３）　<span title="たのしい - divertido" class="popup">楽し<em>ければ</em></span>、<span title="わたし - yo, yo mismo" class="popup">私
+
+</span>も<span title="いく - ir" class="popup">行く</span>。
+<br />- Si es divertido iré también.
+</p>
+
+<p>
+（４）　<span title="たのしい - divertido" class="popup">楽しくな<em>ければ</em>
+</span>、<span title="わたし - yo, yo mismo" class="popup">私</span>も<span title="いく - ir" class="popup">行かない</span>。
+<br />- Si no es divertido tampoco iré.
+
+</p>
+
+<p>
+（５）　<span title="たべる - comer" class="popup">食べな<em>ければ</em></span>
+<span title="びょうき - enfermedad" class="popup">病気</span>に<span title="なる - ponerse, volverse, llegar a ser" class="popup">なる
+</span>よ。
+<br />- Si no comes te pondrás enfermo.
+</p>
+
+<h2 id="part5">Condicional pasado usando 「たら（ば）」</h2>
+Yo llamo a éste condicional el condicional pasado, porque 
+se forma a partir de la forma del pasado a la que se añade 「ら」. Normalmente se le llama el condicional 「たら」 porque, como
+todos los pasados terminan por 「た」,  siempre terminan en 「たら」.  Es, como el condicional 「ば」,  un condicional general,
+excepto en que se puede utilizar también con nombres y adjetivos -na.
+
+
+<div class="sumbox">
+<span class="summary">Reglas de conjugación para 「たら（ば）」</span>
+<ol>
+<li>Primero se pone el nombre, adjetivo o verbo en pasado y se le añade 「ら」
+<br />（例） <span title="じどう - automático" class="popup">自動</span>　→　
+<span title="じどう - automático" class="popup">自動</span><em>だった</em> →  
+<span title="じどう - automático" class="popup">自動</span>だった<em>ら</em>
+<br />（例） <span title="まつ - esperar" class="popup">待<em>つ</em></span>　→　
+
+<span title="まつ - esperar" class="popup">待<em>った</em></span> → 
+ <span title="まつ - esperar" class="popup">待った<em>ら</em></span>
+<br />（例） <span title="いそがしい - ocupado" class="popup">忙し<em>い</em></span>　→
+　<span title="いそがしい - ocupado" class="popup">忙し<em>かった</em></span> →  
+<span title="いそがしい - ocupado" class="popup">忙しかった<em>ら</em></span></li>
+
+</ol>
+</div>
+
+
+<h3>Ejemplos</h3>
+（１）　<span title="ひま - libre, ocio" class="popup">暇</span>だっ<em>たら</em>、<span title="あそぶ - jugar" class="popup">遊び
+</span>に<span title="いく - ir" class="popup">行く</span>よ。- Si estoy libre iré a jugar.
+<br />（２）　<span title="がくせい - estudiante" class="popup">学生</span>だっ<em>たら</em>
+
+、<span title="おかね - dinero" class="popup">お金</span>は<span title="ある - haber (inanimado)" class="popup">ありません</span>ね。
+- Si es estudiante no tiene dinero ¿eh?
+
+<p>En el caso de los adjetivos -i y de los verbos es difícil ver la diferencia entre los dos tipos de condicional, 
+de modo que puedes conseguir  que tu vida sea más fácil haciendo como si fueran el mismo.
+Pero si insistes, he buscado por la web una explicación de la diferencia con la que estoy bastante de acuerdo.
+Aquí está el <a href="http://homepage3.nifty.com/i-yasu/Lesson8.htm">texto original</a>.  Básicamente, el condicional 「たら」 se centra en lo que ocurre después de la condición.
+Esta es otra razón por la cual llamo a esto el condicional pasado, ya que la condición está "en el pasado" (no literalmente) 
+y lo que nos interesa es el resultado, no la condición. El condicional 「ば」 por otra parte, se centra en la parte condicional.</p>
+
+<p>Vamos a comparar la diferencia de matiz.
+<br />（１）　<span title="ともだち - amigo" class="popup">友達</span>に<span title="あう - reunirse con" class="popup">会えれ<em>ば</em>
+
+</span>、<span title="かいもの - compras" class="popup">買い物</span>に<span title="いく - ir" class="popup">行きます</span>。
+- Iremos de compras, <b>si</b> consigo quedar con mi amigo.
+<br />（２）　<span title="ともだち - amigo" class="popup">友達</span>に<span title="あう - reunirse con" class="popup">会え<em>たら</em>
+</span>、<span title="かいもの - compras" class="popup">買い物</span>に<span title="いく - ir" class="popup">行きます</span>。
+- Si consigo quedar con mi amigo, <b>iremos de compras</b>.
+
+</p>
+
+<p>
+（１）　<span title="おかね - dinero" class="popup">お金</span>が
+<span title="ある - haber (inanimado)" class="popup">あれ<em>ば</em></span><span title="いい - bien" class="popup">いい</span>ね。-
+Estaría bien, <b>si</b> tuviera dinero ¿verdad?
+<br />
+（２）　<span title="おかね - dinero" class="popup">お金</span>が
+
+<span title="ある - haber (inanimado)" class="popup">あっ<em>たら</em></span><span title="いい - bien" class="popup">いい</span>ね。-
+Si tuviera dinero, <b>estaría bien, ¿verdad?</b></p>
+
+<p>Junto con su contexto, la forma 「～たら」 suena más natural en ambos casos porque no parece que estemos centrándonos realmente
+en la condición misma.
+Es probable que estemos más interesados en lo que va a suceder una vez que nos encontremos con nuestro amigo o en lo estupendo que sería
+tener dinero.
+</p>
+
+<p>El pasado condicional es el único tipo de condicional en el que el resultado puede tener lugar en el pasado.
+Puede parecer extraño que aparezca un "si" cuando el resultado ya ha tenido lugar. En realidad en este caso no se trata
+realmente de un "si", se trata solo de un modo de expresar sorpresa por el resultado de la condición.
+Esto tiene poco que ver con el condicional, pero lo explico aquí porque la estructura gramatical es la misma.
+</p>
+<p>（１）　<span title="いえ - casa" class="popup">家</span>に<span title="かえる - ir a casa" class="popup">帰ったら
+</span>、<span title="だれも - nadie" class="popup">誰も</span><span title="いる - haber, existir (animado)" class="popup">いなかった</span>！
+
+<br />
+- Cuando volví a casa no había nadie allí! (resultado inesperado)
+</p>
+
+<p>
+（２）　<span title="アメリカ - America" class="popup">アメリカ</span>に<span title="いく - ir" class="popup">行ったら</span>、
+<span title="たくさん - mucho" class="popup">たくさん</span><span title="ふとる - engordar" class="popup">太りました</span>。
+<br />
+- Como consecuencia de ir a América, me puse realmente gordo. (Resultado inesperado)
+</p>
+<p>Puedes decidir usar 「たらば」 en lugar de 「たら」 que significa exáctamente lo mismo, salvo que tiene un matiz más formal.
+
+</p>
+
+<h2 id="part6">¿Cómo encaja 「<span title="もし - en caso de que" class="popup">もし</span>」 en todo esto??</h2>
+A lo mejor te has fijado en la palabra 「<span title="もし - en caso de que" class="popup">もし</span>」 que significa
+"si" y te estés preguntando qué pinta  en todo esto. Bien, si quieres formular un condicional tienes que usar uno de los 
+condicionales de que hablamos más arriba. 「<span title="もし - en caso de que" class="popup">もし</span>」 es en realidad un suplemento que
+indica incertidumbre con respecto a si la condición es verdadera.
+Por ejemplo, podrías utilizarlo si quieres hacer una invitación y no quieres presuponer, como en el siguiente ejemplo. 
+<p>（１）　<em><span title="もし - en caso de que" class="popup">もし</span></em><span title="いい - bueno" class="popup">
+よかった</span>ら、<span title="えいが - película" class="popup">映画</span>を<span title="みる - mirar" class="popup">観
+
+</span>に<span title="いく - ir" class="popup">行きます</span>か？
+<br />- Si <em>por casualidad</em> te parece bien ir a ver una película?
+</p>
+
+<p>（２）　<em><span title="もし - en caso de que" class="popup">もし</span></em><span title="じかん - tiempo" class="popup">時間</span>が
+<span title="ある - haber, existir (inanimado)" class="popup">ない</span>なら、<span title="あした - mañana" class="popup">明日</span>でも
+
+<span title="いい - bueno" class="popup">いい</span>よ。
+<br />
+- Si se da que no hay tiempo, mañana también está bien.(No hay seguridad de si hay tiempo o no)
+</p>
+</body>

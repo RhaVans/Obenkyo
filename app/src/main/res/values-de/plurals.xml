@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d stroke</item>
+        <item quantity="one">%d stroke</item>
+        <item quantity="other">%d strokes</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">JLPT level %d</item>
+        <item quantity="other">JLPT level %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">School level %d</item>
+        <item quantity="other">School level %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">School %d</item>
+        <item quantity="other">School %d</item>
+    </plurals>
+</resources>

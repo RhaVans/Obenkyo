@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d черт</item>
+        <item quantity="one">%d черта</item>
+        <item quantity="other">%d черт</item>
+    </plurals>
+    <plurals name="hesig">
+        <item quantity="one">Глава %d</item>
+        <item quantity="other">Глава %d</item>
+    </plurals>
+    <plurals name="hesig_compact">
+        <item quantity="one">гл. %d</item>
+        <item quantity="other">гл. %d</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">JLPT %d-й уровень</item>
+        <item quantity="other">JLPT %d-й уровень</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">Школьный уровень %d</item>
+        <item quantity="other">Школьный уровень %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">Школьный %d</item>
+        <item quantity="other">Школьный %d</item>
+    </plurals>
+</resources>

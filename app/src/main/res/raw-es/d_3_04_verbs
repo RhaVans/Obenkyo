@@ -1,0 +1,172 @@
+<body>
+<title>Verbos: aspectos generales</title>   
+<h1>¡Vamos a hacer cosas con los verbos!</h1> 					              		
+<h2 id="part1">El papel de los Verbos</h2>
+
+Ya hemos visto algunas formas de describir  nombres por medio de otros nombres y de adjetivos. Esto nos da ya bastante capacidad de expresión. Sin embargo, 
+todavía no sabemos expresar acciones. Aquí es donde entran en escena los verbos.   En japonés, el verbo aparece siempre al final de la frase. 
+Como todavía no hemos aprendido a formar frases de más de una oración, esto significa, por ahora,  que cualquier frase en la que aparezca un 
+verbo debe terminar por dicho verbo. Ahora vamos a ver las dos categorías principales en que se dividen los verbos, lo que nos va a permitir 
+definir reglas  muy precisas para conjugar. Antes de comenzar con el estudio de los verbos hay algo importante a tener en cuenta.
+
+<p />
+<center>
+<table class="note">
+<tr><td><strong><b>Para que una frase sea gramaticalmente completa <u>solo</u> se necesita un verbo (incluyendo el estado-de-ser).</b></strong></td></tr>
+</table>
+</center>
+
+<p>O, dicho de otro modo, a diferencia del español, lo único que se necesita para construir una frase gramaticalmente completa es un verbo ¡nada más! 
+Para entender el japonés es imprescindible entender esta regla fundamental. Ésta es la razón de que no puedan traducirse al español ni 
+las frases japonesas más simples. Cualquier conjugación se hace a partir de la forma de diccionario (la forma que aparece en el diccionario). </p>
+
+<p>Una frase gramaticalmente completa:
+<br />（１）　<span title="たべる - comer" class="popup">食べる</span>。- Comer. (Entre las posibles traducciones tenemos: Yo como / ella come / ellos comen) 
+</p>
+
+<h2 id="part2">Dividiendo los Verbos en verbos-ru y verbos-u</h2>
+Casi todos los verbos japoneses se pueden agrupar en una de dos categorías: verbos-ru （一段動詞） y verbos-u （五段動詞）. 
+Los dos únicos verbos que no se considera que estén en ninguna de estas dos categorías son
+「<span title="する - hacer" class="popup">する</span>」 que significa 'hacer' y 「<span title="くる - llegar" class="popup">来る</span>」 
+que significa 'llegar'. Por otra parte, las reglas para conjugar son casi las mismas, y dependen del grupo al que pertenezca el verbo. 
+Saber a qué grupo pertenece cada verbo es bastante fácil.
+
+<p>
+Recuerda, todos los verbos tienen una cadena de kanas, los okurigana, que se modifica al conjugar el verbo. 
+Pues bien, si al convertir  el verbo en caracteres romanos (llamados 「「<span title="ろーまじ - romanizatción" class="popup">ローマ字</span>」
+en japonés) éste termina en "iru" o "eru", entonces es un verbo -ru. Por ejemplo, 「<span title="たべる - comer" class="popup">食べる</span>」 
+romanizado es "tab<em>eru</em>" y como termina por 'eru', es un verbo -ru. Otro ejemplo de  verbo -ru es
+ 「<span title="おきる - levantarse" class="popup">起きる</span>」
+ que romanizado es "ok<em>iru</em>". El resto de los  verbos que no terminan por &quot;iru&quot; o &quot;eru&quot; son verbos -u.</p>
+<p>Pero  hay un pequeño inconveniente. Los verbos  –ru terminan siempre por 「る」 y los verbos –u por el sonido vocal / u /. 
+  Esto, desgraciadamente, incluye 「る」 además de 「つ」、「す」、「く」、「ぐ」、「む」、「ぶ」、「う」 y 「ぬ」 
+（「<span title="しぬ - morir" class="popup">死ぬ</span>」 es el único verbo terminado en 「ぬ」）. Incluso aunque un verbo termine por  「る」, si no termina por &quot;iru&quot; o por &quot;eru&quot; es un verbo -u. Pero hay una serie de verbos -u que terminan por &quot;iru&quot; o &quot;eru&quot; y no hay forma de distinguirlos de los verbos -ru. Lo único que se puede hacer es aprendérselos de memoria. Al final de esta lección puedes encontrar un apéndice con una lista de  estos verbos. Si tienes dudas puedes ir también al <a href="http://www.csse.monash.edu.au/cgi-bin/cgiwrap/jwb/wwwjdic?1C">Diccionario de Jim Breen (en inglés). </a>Los verbos -ru aparecen como (v1) mientras que los verbos -u aparecen como (v5r).</p>
+<p> Dado lo consistente de las reglas, con la práctica los verbos -u te empezarán a “sonar” como verbos -u, y lo mismo sucederá con los verbos  
+  –ru. A partir de un determinado momento  sabrás la categoría a la que pertenecen los verbos nuevos con los que te encuentres tal cual, sin tener  que pararte a pensarlo   dos veces. Al menos eso es lo que se pretende. </p>
+
+<div class="sumbox">
+<span class="summary">Cómo clasificar verbos -ru y verbos -u</span>
+<ul>
+<li>Si no termina en  iru/eru → <b>verbo -u </b></li>
+<li>Si termina en  iru/eru → <b>verbo -ru con alguna excepción.</b></li>
+</ul>
+</div>
+
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Ejemplos de verbos -ru</caption>
+<tr align="center"><td><b>Verbo</b></td><td><b>ローマ字</b></td></tr>
+<tr align="center"><td><span title="たべる - comer" class="popup">食べる</span></td><td>tab<em>eru</em></td></tr>
+<tr align="center"><td><span title="きる - llevar puesto" class="popup">着る</span></td><td>k<em>iru</em></td></tr>
+<tr align="center"><td><span title="しんじる - creer" class="popup">信じる</span></td><td>shinj<em>iru</em></td></tr>
+<tr align="center"><td><span title="ねる - dormir" class="popup">寝る</span></td><td>n<em>eru</em></td></tr>
+<tr align="center"><td><span title="おきる - levantarse" class="popup">起きる</span></td><td>ok<em>iru</em></td></tr>
+<tr align="center"><td><span title="でる - salir" class="popup">出る</span></td><td>d<em>eru</em></td></tr>
+<tr align="center"><td><span title="かける - colgar" class="popup">掛ける</span></td><td>kak<em>eru</em></td></tr>
+<tr align="center"><td><span title="すてる - lanzar" class="popup">捨てる</span></td><td>sut<em>eru</em></td></tr>
+<tr align="center"><td><span title="しらべる - investigar" class="popup">調べる</span></td><td>shirab<em>eru</em></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Ejemplos de verbos -u</caption>
+<tr align="center"><td><b>Verbo</b></td><td><b>ローマ字</b></td></tr>
+<tr align="center"><td><span title="はなす - hablar" class="popup">話す</span></td><td>hanasu</td></tr>
+<tr align="center"><td><span title="きく - oír, preguntar" class="popup">聞く</span></td><td>kiku</td></tr>
+<tr align="center"><td><span title="およぐ - nadar" class="popup">泳ぐ</span></td><td>oyogu</td></tr>
+<tr align="center"><td><span title="あそぶ - jugar" class="popup">遊ぶ</span></td><td>asobu</td></tr>
+<tr align="center"><td><span title="まつ - esperar" class="popup">待つ</span></td><td>matu</td></tr>
+<tr align="center"><td><span title="のむ - beber" class="popup">飲む</span></td><td>nomu</td></tr>
+<tr align="center"><td><span title="なおる - ser arreglado o reparado" class="popup">直る</span></td><td>naoru</td></tr>
+<tr align="center"><td><span title="しぬ - morir" class="popup">死ぬ</span></td><td>shinu</td></tr>
+<tr align="center"><td><span title="かう - comprar" class="popup">買う</span></td><td>kau</td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>No son ni verbos -ru ni verbos-u</caption>
+<tr align="center"><td><b>Verbo</b></td><td><b>ローマ字</b></td></tr>
+<tr align="center"><td><span title="する - hacer" class="popup">する</span></td><td>suru</td></tr>
+<tr align="center"><td><span title="くる - llegar" class="popup">くる</span></td><td>kuru</td></tr>
+</table>
+</center>
+
+<h3>Ejemplos</h3>
+Aquí tienes algunas frases de ejemplo en las que aparecen verbos-ru, verbos-u y excepciones.
+<br />
+（１）　アリスは<em><span title="たべる - comer" class="popup">食べる</span></em>。- Alicia come.
+<br />
+（２）　ジムが<em><span title="あそぶ - jugar" class="popup">遊ぶ</span></em>。- Jim es el que juega.
+<br />
+（３）　ボブも<em><span title="する - hacer" class="popup">する</span></em>。- Bob también lo hace.
+<br />
+（４）　<span title="おかね - money" class="popup">お金</span>が<em><span title="ある - to exist (inanimate)" class="popup">ある</span></em>。- Hay dinero. (lit: Con respecto al dinero, existe.)
+<br />
+（５）　<span title="わたし - yo, yo mismo" class="popup">私</span>は<em><span title="かう - comprar" class="popup">買う</span></em>。- Con respecto a mí, compra.<br />
+（６）　<span title="ねこ - gato" class="popup">猫</span>は<em><span title="いる- existir (animado)" class="popup">いる</span></em>。- Hay gato. (lit: Con respecto al gato,  existe.)
+
+<h2 id="part3">Apéndice: iru/eru verbos -u </h2>
+<p>Aquí hay una lista de verbos -u de uso corriente que terminan por -iru y por -eru. En esta lista los verbos aparecen por niveles para que puedas centrarte    en los verbos que necesites aprenderte. No se pretende que  esta lista incluya todos los verbos del mundo. <br />
+  <br />
+</p>
+<center>
+<table border="1" cellpadding="5">
+<caption>
+verbos -u iru/eru agrupados (aproximadamente) por nivel
+</caption>
+<tr align="center">
+  <th>Básico</th>
+  <th>Intermedio</th>
+  <th>Avanzado</th>
+</tr>
+
+<tr align="center">
+<td><span title="いる - necesitar" class="popup">要る</span></td>
+<td><span title="あせる - tener prisa" class="popup">焦る</span></td>
+<td><span title="あざける - ridiculizar, insultar" class="popup">嘲る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="かえる - volver a casa" class="popup">帰る</span></td>
+<td><span title="かぎる - limitar, restringir" class="popup">限る</span></td>
+<td><span title="くつがえる - desbordarse" class="popup">覆る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="きる - cortar" class="popup">切る</span></td>
+<td><span title="ける - golpear" class="popup">蹴る</span></td>
+<td><span title="さえぎる - interrumpir" class="popup">遮る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="しゃべる - hablar" class="popup">しゃべる</span></td>
+<td><span title="すべる - estar adormilado" class="popup">滑る</span></td>
+<td><span title="ののしる - abusar verbalmente" class="popup">罵る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="しる - saber" class="popup">知る</span></td>
+<td><span title="にぎる - agarrar, pillar" class="popup">握る</span></td>
+<td><span title="ひねる - torcer, retorcer" class="popup">捻る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="はいる - poner algo dentro de..." class="popup">入る</span></td>
+<td><span title="ねる - amasar, frotar, trabajar con algo" class="popup">練る</span></td>
+<td><span title="ひるがえる - dar la vuelta, agitar o mover algo" class="popup">翻る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="はしる - correr" class="popup">走る</span></td>
+<td><span title="まいる (hum.)  - ir, venir" class="popup">参る</span></td>
+<td><span title="めいる - sentirse deprimido" class="popup">滅入る</span></td>
+</tr>
+
+<tr align="center">
+<td><span title="へる - disminuir, decrecer" class="popup">減る</span></td>
+<td><span title="まじる - mezclarse, alternar" class="popup">交じる</span></td>
+<td><span title="よみがえる - ser devuelto a la vida, ser resucitado" class="popup">蘇る</span></td>
+</tr>
+
+</table>
+</center>
+</body>

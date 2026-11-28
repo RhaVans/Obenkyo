@@ -1,0 +1,101 @@
+<body>
+<title>Wprowadzenie do partykuł （は、も、が）</title>
+<h1>Praktyczne partykularne partykuły</h1>
+<h2 id="part1">Definiowanie funkcji gramatycznych za pomocą partykuł</h2>
+Nauczymy się teraz robić dobry użytek z wiadomości poznanych w poprzedniej lekcji łącząc rzeczownik z innym rzeczownikiem. Będziemy potrzebować do tego czegoś, co nazywamy partykułami.
+Partykuły w języku japońskim składają się z jednej lub dwu głosek zapisywanych w hiraganie. Dołącza się je na końcu wyrazu by określić jego funkcję gramatyczną w zdaniu.
+Używanie właściwych partykuł jest bardzo istotne ponieważ znaczenie zdania może się diametralnie zmienić po zmianie jednej z nich. Na przykład zdanie "Jem rybę." może przekształcić się w "Ryba je." przy użyciu innej partykuły.
+
+<h2 id="part2">Partykuła tematu - 「は」</h2>
+Pierwszą partykułą, którą poznamy będzie partykuła tematu. Odpowiada ona za określanie tego o czym aktualnie mówimy. Powiedzmy, że dana osoba mówi "Nie uczeń.". Jest to całkowicie poprawne zdanie po japońsku, ale nie mówi nam ono wiele czego samo zdanie dotyczy.
+Partykuła tematu pozwoli nam wyrazić o czym mówi dane zdanie. Partykułę tą zapisujemy za pomocą znaku 「は」. Zazwyczaj znak ten wymawia się jako /ha/, jednak gdy używany jest jako partykuła tematu wymowa brzmi /ła/.
+
+<h3>Przykład 1</h3>
+ボブ：　アリス<em>は</em><span title="がくせい - student" class="popup">学生</span>？- Alicjo, czy (jesteś) uczennicą?
+<br />アリス：　<span title="うん - tak, mhm" class="popup">うん</span>、<span title="がくせい - uczeń" class="popup">学生</span>。- Tak, (jestem) uczennicą.
+
+<p>
+Tutaj Bob oznajmia, że pytanie dotyczy Alicji. Zauważ, że choć w zdaniu nie występuje 「だ」 w polskim tłumaczeniu używamy opowiednich form czasownika być. Ponieważ wiemy, że tematem rozmowy jest Alicja, nie potrzebujemy dodawać do pytania nic więcej żeby odgadnąć iż dotyczy ono kwestii bycia uczennicą przez Alicję. Właściwie to, ponieważ Bob zadaje pytanie, <i>nie może</i> on użyć 「だ」 na końcu. To by było jak jednoczesne oznajmienie i pytanie.
+</p>
+
+
+<h3>Przykład 2</h3>
+ボブ）　ジム<em>は</em><span title="あした - jutro" class="popup">明日</span>？ - Czy Jim jutro?
+<br />アリス）　<span title="あした - jutro" class="popup">明日</span>じゃない。- Jutro nie.
+
+<p>
+Ponieważ rozmowa jest wyrwana z kontekstu, nie mamy wystarczających informacji by dowiedzieć o czym rozmawiają Alicja i Bob. Oczywiście nie miało by wiele sensu założenie, że Bob pyta czy Jim <b>jest</b> jutrem. Wiemy tylko, że rozmowa dotyczy Jima oraz jutra. Dopiero gdy poznamy kontekst, dowiemy się o czym tak naprawdę mówili oboje. Mogli na przykład rozmawiać o jutrzejszym egzaminie.
+</p>
+
+<h3>Przykład 3</h3>
+アリス）　<span title="きょう - dziś" class="popup">今日</span>は<span title="しけん - egzamin" class="popup">試験</span>だ。- Dziś egzamin.
+<br />ボブ）　ジムは？ - A Jim?
+<br />アリス）　ジムは<span title="あした - jutro" class="popup">明日</span>。 - Jim (ma egzamin) jutro. 
+
+<p>
+Musimy uzmysłowić sobie jak rozległy może być temat. Może on dotyczyć dowolnego działania, lub obiektu wziętego skądkolwiek, również z innego zdania. Na przykład w rozmowie powyżej, pomimo że ostatnie zdanie dotyczy egzaminu Jima, słowo egzamin wcale się w nim nie pojawia.
+</p>
+
+<p>
+Pod koniec tego rozdziału poznamy partykułę podmiotu, która jest mozniej związana ze zdaniem, w którym występuje.
+</p>
+
+<h2 id="part3">Partykuła dołączonego tematu -「も」</h2>
+Kolejną partykułą, bardzo podobną do partykuły 「は」 jest partykuła dołączonego tematu. W skrócie jest to tak jakby partykuła tematu którą tłumaczy się jako polskie słowo "również". Służy ona do dołączenia czegoś do tematu rozmowy. Partykułe tę zapisujemy jako 「も」. Jej użycie poznamy najlepiej za pomocą przykładu.
+
+<h3>Przykład 1</h3>
+ボブ：　アリスは<span title="がくせい - uczeń" class="popup">学生</span>？- Czy Alicjo (jesteś) uczennicą?
+<br />アリス：　うん、トム<em>も</em><span title="がくせい - uczeń" class="popup">学生</span>。- Tak, Tom  również (jest) uczniem.
+
+<p>
+Zauważ, że Alicja musi zachować spójność w dołączaniu tematu. Nie miało by sensu zdanie "Tak (jestem), Tom również nie jest.". Gdyby chciała powiedzieć że Tom uczniem nie jest, powinna użyć partykuły 「は」 by usunąć dodatkowe znaczenie dołączania Toma do tematu "bycia uczniem". Poniższy przykład ilustruje ten przypadek.
+</p>
+
+<h3>Przykład 2</h3>
+ボブ：　アリスは<span title="がくせい - uczeń" class="popup">学生</span>？- Czy (jesteś) Alicjo uczennicą?
+<br />アリス：　うん、でもトム<em>は</em><span title="がくせい - uczeń" class="popup">学生</span>じゃない。- Tak, ale Tom nie jest uczniem.
+
+
+<h3>Przykład 3</h3>
+Jest jeszcze jedna możliwość.
+<br />ボブ：　アリスは<span title="がくせい - uczeń" class="popup">学生</span>？- Czy (jesteś) Alicjo uczennicą?
+<br />アリス：　ううん、トム<em>も</em><span title="がくせい - uczeń" class="popup">学生</span>じゃない。- Nie, Tom również nie jest uczniem.
+
+
+<p>Ale dlaczego nagle Alicja zaczyna mówić o Tomie, skoro Bob pytał tylko o nią. Możliwe na przykład, że Tom stoi obok a ona chce włączyć go do rozmowy.</p>
+
+<h2 id="part4">Partykuła podmiotu 「が」</h2>
+W porządku, do tej pory nauczyliśmy się tworzyć temat za pomocą partykuł 「は」 oraz 「も」. A co jeśli nie wiemy czego dotyczy temat? Co jeśli chcemy zapytać "Kto jest uczniem?"?
+Tym czego potrzebujemy jest jakiś sposób na określenie co w zdaniu jest podmiotem. Nie możemy w tym celu użyć partykuły tematu ponieważ pytanie przekształciłoby się w "Czy kto jest uczniem?". Oczywiście takie zdanie nie ma sensu ponieważ "kto" nie określa żadnej osoby.
+<p>
+W tym miejscu partykuła 「が」 wchodzi do gry. Osobiście wolę używać nazwy partykuła identyfikacji, ponieważ jest ona stosowana do rozpoznawania pewnych nieokreślonych 
+</p>
+
+
+<h3>Przykład 1</h3>
+ボブ：　<span title="だれ - kto" class="popup">誰</span><em>が</em><span title="がくせい - uczeń" class="popup">学生</span>？- Kto (jest) uczniem?
+<br />アリス：　ジム<em>が</em><span title="がくせい - uczeń" class="popup">学生</span>。- Jim (jest) uczniem.
+<p>
+Bob chce dowiedzieć się kto spośród wszystkich możliwych osób jest uczniem. Alicja odpowiada, że Jim nim jest. Zauważmy, że Alicja mogła by w tym przypadku użyć partykuły tematu. Znaczyłoby to jednak, że jeśli chodzi o Jima to Alicja wie, że jest on uczniem (niekoniecznie tym uczniem). Kolejny przykład ilustruje tę różnicę.
+</p>
+
+<h3>Przykład 2</h3>
+（１）　<span title="だれ - kto" class="popup">誰</span><em>が</em><span title="がくせい - uczeń" class="popup">学生</span>？ - Kto (jest) uczniem?
+<br />（２）　<span title="がくせい - student" class="popup">学生</span>は<span title="だれ - who" class="popup">誰</span>？- (Ten) uczeń to kto? (Jeśli mówimy o uczniu to kim on jest?)
+<p>
+Widzimy tutaj, że w （１） chcemy zidentyfikować kogoś kto jest uczniem podczas gdy w （２） mówimy o jakimś uczniu.
+Nie możemy natomiast w（１） zastąpić 「が」 przez 「は」 ponieważ "kto" stałoby się tematem i pytanie brzmiałoby "Czy kto jest studentem?".
+</p>
+
+<p>Obie partykuły 「は」 oraz 「が」 mogą wydawać się podobne ponieważ bardzo trudno jest przetłumaczyć różnice pomiędzy nimi na język polski. Na przykład zarówno
+「<span title="わたし - ja" class="popup">私</span>は<span title="がくせい - uczeń" class="popup">学生</span>」 jak i
+「<span title="わたし - ja" class="popup">私</span>が<span title="がくせい - uczeń" class="popup">学生</span>」 tłumaczy się jako "Jestem uczniem."* Mimo to te dwa zdania tylko pozornie są identyczne, wynika to z faktu, że w języku polskim nie da się przedstawić informacji o kontekście w tak zwięzły sposób. W pierwszym zdaniu
+「<span title="わたし - ja" class="popup">私</span>は<span title="がくせい - uczeń" class="popup">学生</span>」,
+ponieważ 「<span title="わたし - ja" class="popup">私</span>」 jest tematem, dokładniejsze tłumaczenie powinno brzmieć "Jeśli o mnie mówimy, jestem uczniem.".  Podczas gdy w drugim zdaniu 「<span title="わたし - ja" class="popup">私</span>」 ozdnacza osobę, którą jest 「<span title="がくせい - uczeń" class="popup">学生</span>」.  Jeśli chcemy się dowiedzieć kim jest uczeń, partykuła 「が」 mówi nam że to 「<span title="わたし - ja" class="popup">私</span>」.
+</p>
+
+<p>Można również myśleć o partykule 「が」 jako o czymś co zawsze odpowiada na pewne nie wypowiedziane pytanie. Na przykład, jeśli mamy 「ジムが<span title="さかな - ryba" class="popup">魚</span>だ」, odpowiadamy na pytanie w stylu: "Kto jest rybą?", "Który z nich to ryba?" ablo i nawet "Jaka jest ulubiona potrawa Jima?". Albo mając zdanie 「<span title="これ - to" class="popup">これ</span>が<span title="くるま - samochód" class="popup">車</span>」, możemy odpowiadać na pytanie "Czyj to samochód?" lub "Co to jest samochód?". W rzeczywistości partykuły 「は」 i 「が」 znacznie się od siebie różnią, jeśli tylko myślisz o nich w odpowiedni sposób. Partykuła 「が」 identyfikuje pewną określoną właściwość czegoś, podczas gdy partykuła 「は」 jest używana wyłącznie do wprowadzenia nowego tematu rozmowy. Dlatego, w dłuższych zdaniach, oddzielanie tematu przecinkami jest całkiem powszechne. Usuwa to niejednoznaczności dotyczące wyboru zdania, do którego temat się odnosi.
+</p>
+
+<p><font size="-1">*Technicznie rzecz biorąć jest to najbardziej prawdopodobne tłumaczenie, jeśli weźmiemy pod uwagę brak informacji o kontekście.</font></p>
+</body>

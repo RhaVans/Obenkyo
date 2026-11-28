@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lines>
+  <line read="yo - Emphasier particle" tag="よ">
+    <meaning case="y1y2y3" sentence="449039">
+      Yo comes at the end of the sentence, and is used to make assertions. 
+      <exercice case="y1">
+        <response tag="も" value="MO ('also ') is not a sentence-final particle." />
+        <response tag="を" value="O is not a sentence-final particle" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'" />
+        <response tag="よ" value="YO assures the listener of something" />
+      </exercice>
+      <exercice case="y2">
+        <response tag="*" value="Try again" />
+        <response tag="よ" value="YO assures the listener of something" />
+      </exercice>
+      <exercice case="y3">
+        <response tag="*" value="Try again" />
+        <response special="false" tag="ね" />
+        <response tag="よ" value="YO assures the listener of something" />
+      </exercice>
+    </meaning>
+    <meaning>Yo is also sometimes used after nouns, and functions as a vocative marker. This is especially used in older speech, poetry, and songs.</meaning>
+  </line>
+  <line read="no - Possession indicator" tag="の">
+    <meaning case="n1n3n5" sentence="17108">
+      Possession indicator 
+      <exercice case="n1">
+        <response tag="か" value="KA is a question marker." />
+        <response tag="ね" value="NE is used at the sentence-final position." />
+        <response tag="の" value="Noun 1 specifies Noun 2." />
+        <response tag="よ" value="YO is used at the sentence-final position." />
+        <response tag="X" value="You need a particle." />
+      </exercice>
+      <exercice case="n3">
+        <response tag="の" value="The word for 'whose' is 'dare NO' in Japanese" />
+        <response tag="ね" value="NE is used at the sentence-final position." />
+        <response tag="か" value="KA is a question marker." />
+        <response tag="よ" value="YO is used at the sentence-final position." />
+      </exercice>
+    </meaning>
+    <meaning case="" sentence="">Subject marker in subordinate clauses (see also: ga)</meaning>
+    <meaning case="n2" sentence="55000,576040">Indicate position </meaning>
+  </line>
+  <line read="ka - Question marker - alternatives" tag="か">
+    <meaning case="k5" sentence="241548,173386">
+      listing alternatives 
+      <exercice case="k5">
+        <response tag="か" value="Listing alternatives." />
+        <response tag="*" value="Try again." />
+      </exercice>
+    </meaning>
+    <meaning case="k6" sentence="17702">
+      \"whether (or not)\" 
+      <exercice case="k6">
+        <response tag="か" value="Wether (or not)." />
+        <response tag="*" value="Try again." />
+      </exercice>
+    </meaning>
+    <meaning case="k1k2k3k4" sentence="64077,64741">
+      Question marker 
+      <exercice case="k1">
+        <response tag="か" value="Question marker." />
+        <response special="false" tag="ね" />
+        <response special="false" tag="よ" />
+        <response tag="*" value="Try again." />
+      </exercice>
+      <exercice case="k2">
+        <response tag="か" value="Question marker." />
+        <response tag="ね" value="What does 'oikutsu' mean?" />
+        <response tag="よ" value="What does 'oikutsu' mean?" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+      <exercice case="k3">
+        <response tag="か" value="Question marker." />
+        <response tag="ね" value="What does 'nanji' mean?" />
+        <response tag="よ" value="What does 'nanji' mean?" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+      <exercice case="k4">
+        <response tag="か" value="Question marker." />
+        <response tag="ね" value="What does 'nani' mean?" />
+        <response tag="よ" value="What does 'nani' mean?" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="wa - Topic marker" tag="は">
+    <meaning case="a1" sentence="753253,251576">
+      wa is a topic marker. It is written with the hiragana は ha, rather than the hiragana わ, wa. Not to be confused with the particle が. 
+      <exercice case="a1">
+        <response tag="は" value="" />
+        <response tag="の" value="Noun1 does not specify Noun2" />
+        <response tag="も" value="MO indicates similarity." />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="a2" sentence="">
+      Contrastive 
+      <exercice case="a2">
+        <response tag="は" value="WA is used to mark the contrastive element" />
+        <response tag="を" value="" />
+        <response tag="も" value="" />
+        <response tag="に" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="ne - Confirmation agreement" tag="ね">
+    <meaning case="e1" sentence="753253">
+      Confirmation agreement, Similar to English \"hey\", \"eh?\", French \"non?\" and Spanish \"no?\" Asks or shows agreement and reflection at phrase-end, also used before sentences to catch listener's attention (informal). 
+      <exercice case="e1">
+        <response tag="ね" value="NE is used to seek confirmation or agreement." />
+        <response tag="を" value="O is not a sentence-final particle" />
+        <response tag="も" value="MO ('also ') is not a sentence-final particle" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+    </meaning>
+    <meaning case="e2" sentence="">
+      Casual exclamation 
+      <exercice case="e2">
+        <response tag="ね" value="NE is used to express casual exclamation." />
+        <response tag="を" value="" />
+        <response tag="も" value="MO ('also ') is not a sentence-final particle." />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="mo - Similarity indicator" tag="も">
+    <meaning case="m1" sentence="1520">
+      Similarity 
+      <exercice case="m1">
+        <response tag="X" value="" />
+        <response tag="か" value="" />
+        <response tag="も" value="MO indicates similarity." />
+        <response tag="の" value="Noun1 does not specify Noun2." />
+      </exercice>
+    </meaning>
+    <meaning case="m3" sentence="19364,17678">
+      Also 
+      <exercice case="m3">
+        <response tag="ね" value="" />
+        <response tag="を" value="" />
+        <response tag="も" value="MO means Also" />
+        <response tag="の" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="m2" sentence="255874,537811">
+      Emphasis 
+      <exercice case="m2">
+        <response tag="ね" value="" />
+        <response tag="は" value="" />
+        <response tag="も" value="MO is used for emphasis" />
+        <response tag="の" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="ga - Subject indicator" tag="が">
+    <meaning case="g1g2" sentence="36872,792535">
+      Identifier (answers a silent or asked question) 
+      <exercice case="g1">
+        <response tag="が" value="To review see GA (QW GA)." />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+      <exercice case="g2">
+        <response tag="が" value="(someone) WA (something) GA wakaru" />
+        <response tag="を" value="" />
+        <response tag="に" value="" />
+        <response tag="X" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+    </meaning>
+    <meaning case="g3" sentence="73582">
+      Contrast conjunction (\"but\") 
+      <exercice case="g3">
+        <response tag="が" value="Contrast conjunction" />
+        <response tag="ね" value="NE is used to express casual exclamation." />
+        <response tag="は" value="" />
+        <response tag="も" value="MO ('also ') is not a sentence-final particle" />
+        <response tag="の" value="NO connects two nouns as in 'Noun1 NO Noun2'." />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="to - Conjonction" tag="と">
+    <meaning case="t4" sentence="182292">Conjunction particle </meaning>
+    <meaning case="t2" sentence="418192">
+      Any phrase: quotation 
+      <exercice case="t2">
+        <response tag="と" value="Quotation" />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="t5" sentence="41415">
+      Meaning of \"if\" 
+      <exercice case="t5">
+        <response tag="と" value="Meaning of 'if'" />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="t3" sentence="1654">
+      Preposition: Partner (Together with) 
+      <exercice case="t3">
+        <response tag="と" value="(person) TO' = 'together with (a person)" />
+        <response tag="よ" value="How do you say 'together with (a person)' in Japanese?" />
+        <response tag="の" value="How do you say 'together with (a person)' in Japanese?" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="o - Direct Object indicator" tag="を">
+    <meaning case="o1o2o3o6" sentence="53400,25076">
+      Direct object 
+      <exercice case="o1">
+        <response tag="を" value="(item) O + {kudasai/ onegaishimasu /doozo}." />
+        <response tag="の" value="NO connects two nouns, as in 'Noun1 NO Noun2'" />
+        <response tag="か" value="KA is a question marker." />
+        <response tag="ね" value="NE is used at the sentence-final position." />
+      </exercice>
+      <exercice case="o2">
+        <response tag="を" value="O marks the direct object." />
+        <response tag="で" value="DE marks the place of action." />
+        <response tag="に" value="NI marks the goal of movement or a specific point in time." />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="o4o5" sentence="">Through, etc. (motion) </meaning>
+  </line>
+  <line read="de - Action indicator" tag="で">
+    <meaning case="d4" sentence="35386,51123">
+      Instrument of action 
+      <exercice case="d4">
+        <response tag="で" value="Instrument of action" />
+        <response tag="" value="" />
+        <response tag="" value="" />
+        <response tag="" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="d1d2" sentence="395387,70119">
+      Location of an action 
+      <exercice case="d1">
+        <response tag="で" value="DE marks the place of action." />
+        <response tag="に" value="NI, after a place word, marks the goal of movement/ destination" />
+        <response tag="を" value="O marks the direct object" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="d9" sentence="281644">Language</meaning>
+    <exercice case="d9">
+      <response tag="で" value="Use of language" />
+      <response tag="*" value="Try Again" />
+    </exercice>
+    <meaning case="d6" sentence="326434">
+      Use with \"alone\" 
+      <exercice case="d6">
+        <response tag="で" value="'hitori DE' = 'alone'" />
+        <response tag="と" value="How do you say 'alone' in Japanese?" />
+        <response tag="を" value="How do you say 'alone' in Japanese?" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="ni - Indirect object indicator" tag="に">
+    <meaning case="i3" sentence="39601,339719">Indicate location at a point in time </meaning>
+    <meaning case="i2i4" sentence="133489,30021">Indicate direction </meaning>
+    <meaning case="i6" sentence="">indirect object </meaning>
+    <meaning case="i5" sentence="325074,263962">
+      Noun, verbs (stem only): purpose, intent 
+      <exercice case="i5">
+        <response tag="に" value="" />
+        <response tag="*" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="i1" sentence="325123">
+      Specific point in time 
+      <exercice case="i1">
+        <response tag="に" value="NI, after a time word, marks a specific point in time." />
+        <response tag="で" value="DE marks the place of action" />
+        <response tag="を" value="O marks the direct object" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+</lines>

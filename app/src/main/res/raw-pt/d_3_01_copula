@@ -1,0 +1,99 @@
+<body>
+<title>Expressando o Estado-de-ser</title>
+<h1>Porquê eu disse que é isso!</h1>
+<h2 id="part1">Usando 「だ」 para declarar algo</h2>
+Uma das partes mais difíceis do Japonês é que não há um verbo para o estado-de-ser como o "Ser" em Português. O que acontece é que,
+existe uma maneira de declarar a existência de algo anexando o caractere de hiragana
+「だ」 <strong>somente</strong> em um substantivo ou em um <span title="3_03" class="link">adjetivo-na</span>.  Você saberá o que isto significa
+quando aprendermos sobre substantivos e adjetivos.
+
+<div class="sumbox">
+<span class="summary">Declarando a existência de algo usando 「だ」</span>
+<ul class="plain">
+<li>Anexe 「だ」 ao substantivo ou ao <span title="3_03" class="link">adjetivo-na</span></li>
+<li>（１）　<span title="さかな - peixe" class="popup">魚</span>。 - Peixe.</li>
+<li>（２）　<span title="さかな - peixe" class="popup">魚</span><em>だ</em>。 - É peixe.</li>
+</ul>
+</div>
+
+
+<center>
+<p>Parece muito fácil.  Aqui está o verdadeiro problema.</p>
+<table class="note">
+<tr><td><strong><b>Um estado-de-ser pode ser declarado sem o uso do 「だ」!</b></strong></td></tr>
+</table>
+</center>
+
+<p>Por padrão, （１） é simplesmente a palavra 'peixe' e não significa nada além disto.  Porém, veremos na próxima seção que com a
+partícula de tópico, podemos pressupor que algo é um peixe pelo contexto sem declarar nada.
+Então a pergunta que deve estar passando na sua cabeça é, "Se você pode dizer que algo é [X] sem usar 「だ」,
+então, qual o motivo de isto existir?". Bem, a maior diferença é que em uma declaração afirmativa faz o som parecer
+mais enfático e forçado de modo a torná-la mais... bem, afirmativa.  Portanto, é mais comum você ouvir homens usando 「だ」 no fim das sentenças.
+Este é o porquê de você não poder usar 「だ」 ao fazer uma pergunta, porquê parecerá que você está fazendo uma afirmação e uma pergunta
+ao mesmo tempo.
+</p>
+
+<p>
+O 「だ」 declarativo também é necessário em várias estruturas gramáticais onde um estado-de-ser precisa ser declarado explicitamente.
+Ainda há o caso onde você não deve anexá-lo.  Isto é muito incômodo realmente, mas você não deve se preocupar com isto ainda.
+</p>
+
+<h2 id="part2">Conjugação negativa do estado de ser</h2>
+Em Japonês, o negativo e o pretérito são expressos por conjugação.  Podemos conjugar o estado-de-ser tanto para a forma negativa quanto para a passada
+dizendo que algo <i>não</i> é [X] ou que algo <i>era</i> [X].  Isto pode ser meio difícil de aceitar logo de primeira mas nenhuma destas conjugações do estado-de-ser
+afirmam algo como o 「だ」 faz. Aprenderemos, em uma <span title="3_10" class="link">outra lição</span>, como criar estas 
+declarações afirmativas anexando  「だ」 ao fim da frase.
+
+<p>Primeiro, para a forma negativa, simplesmente anexa-se 「じゃない」 ao substantivo ou adjetivo-na.</p>
+
+<div class="sumbox">
+<span class="summary">Regras de conjugação para a negação do estado de ser</span>
+<ul>
+<li>Anexe 「じゃない」 ao substantivo ou  <span title="3_03" class="link">adjetivo-na</span>
+<br />（例） <span title="ともだち - amigo(a)" class="popup">友達</span>　→　<span title="ともだち - amigo(a)" class="popup">友達</span><em>じゃない</em> (não é amigo(a))</li>
+</ul>
+</div>
+
+<h3>Exemplos</h3>
+（１）　<span title="さかな - peixe" class="popup">魚</span><em>じゃない</em>。- Não é peixe.
+<br />（２）　<span title="がくせい - estudante" class="popup">学生</span><em>じゃない</em>。- Não é estudante.
+<br />（３）　<span title="しずか - quieto" class="popup">静か</span><em>じゃない</em>。- Não é quieto.
+
+<h2 id="part3">Conjulgação passada do estado-de-ser</h2>
+Aprenderemos agora a forma passada do estado-de-ser.  Para dizer que algo <i>era</i> alguma coisa, 「だった」 anexa-se ao substantivo ou ao adjetivo-na.
+A negação pode ser transformada para a negação passada por simplesmente se retirar  o 「い」 de 「じゃない」 e adicionar 「かった」.
+
+<div class="sumbox">
+<span class="summary">Conjulgação passada do estado de ser</span>
+<ol>
+<li><b>O Pretérito do estado de ser</b>: Anexe 「だった」 ao substantivo ou <span title="3_03" class="link">adjetivo-na</span>
+<br />（例） <span title="ともだち - amigo(a)" class="popup">友達</span>　→　<span title="ともだち - amigo(a)" class="popup">友達</span><em>だった</em> (era amigo(a))</li>
+<li><b>Pretérito negativo do estado de ser</b>: Conjugue o substantivo ou <span title="3_03" class="link">adjetivo-na</span> para a forma negativa primeiro substitua 「い」 
+de 「じゃない」 com 「かった」
+<br />（例） <span title="ともだち - amigo(a)" class="popup">友達</span>　→　<span title="ともだち - amigo(a)" class="popup">友達</span><em>じゃない</em>
+→　<span title="ともだち - amigo(a)" class="popup">友達</span>じゃな<em>かった</em> (não era amigo(a))
+</li>
+</ol>
+</div>
+
+<p /> （１）　<span title="さかな - peixe" class="popup">魚</span><em>だった</em>。- Era peixe.
+<br />（２）　<span title="がくせい - estudante" class="popup">学生</span>じゃな<em>かった</em>。- Não era estudante.
+<br />（３）　<span title="しずか - quieto" class="popup">静か</span>じゃな<em>かった</em>。- Não era quieto.
+
+<h2 id="part4">Resumo</h2>
+ Aprendemos agora como expressar o estado-de-ser em todas as quatro formas(presente afimativo, presente negativo, pretérito afirmativo e pretérito negativo).  Agora aprenderemos algumas partículas que nos permitirão relacionar  
+dois substantivos.  Aqui vai um quadro de resumo das conjugações que aprendemos nesta seção.
+
+<p />    
+<center>
+<table border="1" cellpadding="5">
+<caption>Resumo do Estado-de-ser</caption>
+<tr align="center"><td></td><td colspan="2"><b>Afirmativo</b></td></tr>
+<tr align="center"><td><b>Não-Passado</b></td><td><span title="さかな - peixe" class="popup">魚</span>（だ）</td><td>É peixe</td></tr>
+<tr align="center"><td><b>Passado</b></td><td><span title="さかな - peixe" class="popup">魚</span>だった</td><td>Era peixe</td></tr>
+<tr align="center"><td></td><td colspan="2"><b>Negativo</b></td></tr>
+<tr align="center"><td><b>Não-Passado</b></td><td><span title="さかな - peixe" class="popup">魚</span>じゃない</td><td>Não é peixe</td></tr>
+<tr align="center"><td><b>Passado</b></td><td><span title="さかな - peixe" class="popup">魚</span>じゃなかった</td><td>Não era peixe</td></tr>
+</table>
+</center>
+</body>

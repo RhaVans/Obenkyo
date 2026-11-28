@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d streck</item>
+        <item quantity="one">%d streck</item>
+        <item quantity="other">%d streck</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">&gt;JLPT-nivå %d</item>
+        <item quantity="other">JLPT-nivå %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">Skolnivå %d</item>
+        <item quantity="other">Skolnivå %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">School %d</item>
+        <item quantity="other">School %d</item>
+    </plurals>
+</resources>

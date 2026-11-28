@@ -1,0 +1,525 @@
+<body>
+<title>Numerot ja laskeminen</title><h1>3 lipaisun päässä tikkarin ytimestä</h1>
+<h2 id="part1">Numerot ja määrät</h2>
+
+Japanin numerot ja laskeminen ovat tarpeeksi hankala asia saadakseen aivan oman lukunsa. Ensinnäkin numerojärjestelmä jakautuu neljän yksiköihin suomalaisen kolmeen jaottelun sijasta ja tämä vaikeuttaa japanilaisten numeroiden muuntamista suomeksi. Sen lisäksi japanissa on järjestelmä nimeltä laskusuffiksit, joita täytyy käyttää kun lasketaan erilaisia esineitä, eläimiä tai ihmisiä. Opimme yleispätevimmät ja laajimmiten käytetyt laskusuffiksit, jotta pääset alkuun ja voit opetella itseksesi lisää. Jos rehellisiä ollaan, niin laskusuffiksit saattavat olla ainoa asia, jonka takia saatat harkita japanin opiskelujesi lopettamista, ne ovat oikeasti niin hirveitä. Suosittelen, että sulattelet tätä kappaletta pieni pala kerrallaan, koska nyt tulee todella paljon asiaa, joka on vain opeteltava ulkoa.
+
+<h2 id="part2">Numerojärjestelmä</h2>
+
+Japanin numerojärjestelmä on jaettu neljän yksiöihin, joten esimerkiksi luku 10.000.000 on oikeasti jaettu seuraavasti: 1000.0000. Kiitos vahvan länsimaisen vaikutuksen ja numeroiden standardisoinnin, kun numerot oikeasti kirjoitetaan, niin jaottelu on kuitenkin kolmen numeron sarjoissa. Tässä kymmennen ensimmäistä numeroa.<br/>
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center">
+   	<th>Numerot</th><th><span title="かんじ - kanji" class="popup">漢字</span></th><th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+   </tr>
+   <tr align="center">
+   	<td>1</td><td><span title="いち - yksi" class="popup">一</span></td><td><span title="いち - yksi" class="popup">いち</span></td>
+   </tr>
+   <tr align="center">
+   	<td>2</td><td><span title="に - kaksi" class="popup">二</span></td><td><span title="に - kaksi" class="popup">に</span></td>
+   </tr>
+   <tr align="center">
+   	<td>3</td><td><span title="さん - kolme" class="popup">三</span></td><td><span title="さん - kolme" class="popup">さん</span></td>
+   </tr>
+   <tr align="center">
+   	<td>4</td><td><span title="し、よん - neljä" class="popup">四</span></td><td><span title="し - neljä" class="popup">し</span>／<span title="よん - neljä" class="popup">よん</span></td>
+   </tr>
+   <tr align="center">
+   	<td>5</td><td><span title="ご - viisi" class="popup">五</span></td><td><span title="ご - viisi" class="popup">ご</span></td>
+   </tr>
+   <tr align="center">
+   	<td>6</td><td><span title="ろく - kuusi" class="popup">六</span></td><td><span title="ろく - kuusi" class="popup">ろく</span></td>
+   </tr>
+   <tr align="center">
+   	<td>7</td><td><span title="しち、なな - seitsemän" class="popup">七</span></td><td><span title="しち - seitsemän" class="popup">しち</span>／<span title="なな - seitsemän" class="popup">なな</span></td>
+   </tr>
+   <tr align="center">
+   	<td>8</td><td><span title="はち - kahdeksan" class="popup">八</span></td><td><span title="はち - kahdeksan" class="popup">はち</span></td>
+   </tr>
+   <tr align="center">
+   	<td>9</td><td><span title="きゅう - yhdeksän" class="popup">九</span></td><td><span title="きゅう - yhdeksän" class="popup">きゅう</span></td>
+   </tr>
+   <tr align="center">
+   	<td>10</td><td><span title="じゅう - kymmenen" class="popup">十</span></td><td><span title="じゅう - kymmenen" class="popup">じゅう</span></td>
+   </tr>   
+</table>
+</center>
+
+<p>Kuten taulukosta näkyy, numero 4 voi olla joko 「<span title="し - neljä" class="popup">し</span>」 tai 「<span title="よん - neljä" class="popup">よん</span>」 ja numero 7 voi olla joko 「<span title="しち - seitsemän" class="popup">しち</span>」 tai 「<span title="なな - seitsemän" class="popup">なな</span>」. Periaatteessa molemmat ovat hyväksyttäviä lukutapoja kymmeneen saakka. Kymmenen jälkeen lukutavat ovat kuitenkin melkeinpä aina 「<span title="よん - neljä" class="popup">よん</span>」 ja 「<span title="なな - seitsemän" class="popup">なな</span>」. Yleisesti ottaen 「<span title="よん - neljä" class="popup">よん</span>」:ia ja 「<span title="なな - seitsemän" class="popup">なな</span>」:a suositaan 「<span title="し - neljä" class="popup">し</span>」:n ja 「<span title="しち - seitsemän" class="popup">しち</span>」:n sijasta melkein kaikissa tilanteissa.</p>
+
+<p>Näitä kymmentä numeroa hyödyntäen voidaan laskea 1:stä 99:ään. Japani on suomea helpompi siinä mielessä, ettei tarvitse opetella ulkoa erillisiä sanoja tai taivutusmuotoja, kuten "yksitoista" tai "kahdeksankymmentä". Japaniksi nämä ilmaistaan yksinkertaisesti "kymmenen yksi" ja "kahdeksan kymmenen".</p>
+
+<p>（１）　三十一 （さんじゅういち） = 31<br />
+（２）　五十四 （ごじゅうよん）= 54<br />
+（３）　七十七 （ななじゅうなな）= 77<br />
+（４）　二十 （にじゅう） = 20</p>
+
+<p>Huomaa, että luvut kirjoitetaan aina joko kanjeilla tai numeraaleilla, koska hiraganalla kirjoitettuna ne voivat käydä varsin pitkiksi ja olla sitten melko vaikeatajuisia.</p>
+
+<h3>Numerot 99: jälkeen</h3>
+Tässä suuremmat luvut:<br />
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center"><th>Numerot</th><td>100</td><td>1.000</td><td>10.000</td><td>10^8</td><td>10^12</td>
+   </tr>
+   <tr align="center">
+	<th><span title="かんじ - kanji" class="popup">漢字</span></th>
+	<td><span title="ひゃく - satojen yksikkö" class="popup">百</span></td>
+	<td><span title="せん - tuhansien yksikkö" class="popup">千</span></td>
+	<td><span title="まん - kymmenientuhansien yksikkö" class="popup">万</span></td>
+	<td><span title="おく - satojenmiljoonien yksikkö" class="popup">億</span></td>
+	<td><span title="ちょう - biljoonien yksikkö" class="popup">兆</span></td>
+   </tr>
+   <tr align="center">
+	<th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+	<td><span title="ひゃく - satojen yksikkö" class="popup">ひゃく</span></td>
+	<td><span title="せん - tuhansien yksikkö" class="popup">せん</span></td>
+	<td><span title="まん - kymmenientuhansien yksikkö" class="popup">まん</span></td>
+	<td><span title="おく - satojenmiljoonien yksikkö" class="popup">おく</span></td>
+	<td><span title="ちょう - biljoonien yksikkö" class="popup">ちょう</span></td>
+   </tr>
+</table>
+</center>
+
+<p>Huomasiko kuinka luvut lisääntyivät neljällä numerolla mentäessä 10^4:stä 10^8:aan eli <span title="まん - kymmenientuhansien yksikkö" class="popup">万</span>:in ja  <span title="おく - satojenmiljoonien yksikkö" class="popup">億</span>:n välillä? Tämä johtuu siitä, että japanissa luvut jaetaan neljän yksiköihin. Kun ensin lasketaan <span title="いちまん - kymmenentuhatta" class="popup">1万</span>:iin (10.000) saakka, niin aloitetaan uudestaan alusta kunnes päästään lukuun <span title="きゅうせんきゅうはくきゅうじゅうきゅうまん - 99.990.000" class="popup">9,999万</span>, jolloin vaihdetaan <span title="まん - kymmenientuhansien yksikkö" class="popup">万</span> <span title="いちおく - yksi satamiljoonaa" class="popup">1億</span>:uun (100.000.000). 100 on muuten <span title="ひゃく - sata" class="popup">百</span> ja 1.000 on <span title="せん - tuhat" class="popup">千</span>, mutta kaikkiin lukuihin näiden jälkeen täytyy liittää eteen 1 eli lopuista yksiköistä tulee <span title="いちまん - kymmenenntuhatta" class="popup">一万</span> (10^4)、<span title="いちおく - satamiljoonaa" class="popup">一億</span> (10^8) ja <span title="いっちょう - triljoona" class="popup">一兆</span> (10^12).</p>
+
+<p>Nyt osaat laskea 9.999.999.999.999.999:ään tai 9.999兆:hun asti yksinkertaisesti vaihtamalla numeroita kuten edellä. Nyt kuitenkin alkavat ongelmat. Yritä sanoa 「いちちょう」 、「ろくひゃく」 tai 「さんせん」 todella nopeasti, huomaat varmaankin, että se on vaikeaa, koska sanoissa toistetaan samankaltaisia konsonanttiäänteitä. Sen takia japanilaiset ovat päättäneet tehdä asiat itselleen helpoiksi ääntämällä kyseiset luvut 「<span title="いっちょう - triljoona" class="popup">いっちょう</span>」、 「<span title="ろっぴゃく - kuusisataa" class="popup">ろっぴゃく</span>」 ja 「<span title="さんぜん - kolmetuhatta" class="popup">さんぜん</span>」. Tätä asiaa käytiin alustavasti läpi <span title="2_03" class="link">Kanji</span>-osion loppupäässä. Valitettavasti tämä vaikeuttaa eri lukutapojen muistamista. Seuraavaksi kaikki pienet äännemuutokset.</p>
+
+<center>
+<table border="1" cellpadding="5">
+<tr align="center">
+	<th>Numerals</th>
+	<th><span title="かんじ - kanji" class="popup">漢字</span></th>
+	<th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+</tr>
+<tr align="center"><td>300</td><td><span title="さんびゃく - kolmesataa" class="popup">三百</span></td><td><span title="さんびゃく - kolmesataa" class="popup">さんびゃく</span></td>
+</tr>
+<tr align="center"><td>600</td><td><span title="ろっぴゃく - kuusisataa" class="popup">六百</span></td><td><span title="ろっぴゃく - kuusisataa" class="popup">ろっぴゃく</span></td>
+</tr>
+<tr align="center"><td>800</td><td><span title="はっぴゃく - kahdeksansataa" class="popup">八百</span></td><td><span title="はっぴゃく - kahdeksansataa" class="popup">はっぴゃく</span></td>
+</tr>
+<tr align="center"><td>3000</td><td><span title="さんぜん - kolmetuhatta" class="popup">三千</span></td><td><span title="さんぜん - kolmetuhatta" class="popup">さんぜん</span></td>
+</tr>
+<tr align="center"><td>8000</td><td><span title="はっせん - kahdeksantuhatta" class="popup">八千</span></td><td><span title="はっせん - kahdeksantuhatta" class="popup">はっせん</span></td>
+</tr>
+<tr align="center"><td>10^12</td><td><span title="いっちょう - triljoona" class="popup">一兆</span></td><td><span title="いっちょう - triljoona" class="popup">いっちょう</span></td>
+</tr>
+</table>
+</center>
+
+<p>（１）　四万三千七十六 （よんまんさんぜんななじゅうろく） = 43.076<br />
+（２）　七億六百二十四万九千二百二十二 （ななおくろっぴゃくにじゅうよんまんきゅうせんにひゃくにじゅうに） = 706.249.222<br />
+（３）　五百兆二万一 （ごひゃくちょうにまんいち） = 500.000.000.020.001</p>
+
+<p>Huomaa, että tavan mukaan suuret luvut kirjoitetaan numeroin, sillä kanjeista voi tulla hyvin vaikeatulkintaisia.</p>
+
+<p>Jotkut teistä voivat kaivata tietoa vielä tätä suuremmista luvuista, mutta tuskinpa tulet edes koskaan käyttämään lukua 「<span title="おく - satojenmiljoonien yksikkö" class="popup">億</span>」, saatika sitten 「<span title="ちょう - biljoonien yksikkö" class="popup">兆</span>」:ta. Takaan, ettet tule tarvitsemaan tätä, mutta etsinpä kuitenkin <a href="http://macky0625.hp.infoseek.co.jp/ookazukokazu.htm">tällaisen listan</a> ihan vaan mielenkiinnon takia.</p>
+
+<h3>Ykköstä pienemmät numerot</h3>
+
+Nolla on japaniksi 「<span title="れい - nolla" class="popup">零</span>」, mutta myös 「<span title="ゼロ - nolla" class="popup">ゼロ</span>」 ja 「<span title="マル - 'O' tai nolla" class="popup">マル</span>」 ovat yleisiä nykyjapanissa. Desimaalien lukemisessa ei ole mitään erikoistekniikkaa, pilkku sanotaan yksinkertaisesti 「<span title="てん - piste, pilkku" class="popup">点</span>」 ja desimaalipilkun perään luetaan jokainen numero erikseen. Tässä esimerkki:<br />
+（１） 0.0021 - <span title="ゼロ - nolla" class="popup">ゼロ</span>、<span title="てん - piste, pilkku" class="popup">点</span>、<span title="ゼロ - nolla" class="popup">ゼロ</span>、<span title="ゼロ - nolla" class="popup">ゼロ</span>、<span title="に - kaksi" class="popup">二</span>、<span title="いち - yksi" class="popup">一</span>。
+
+<p>Negatiivisia numeroita ja lukuja käsitellään samoin kuin positiivisiakin, paitsi että luvun eteen sanotaan 「<span title="マイナス - miinus" class="popup">マイナス</span>」.<br />
+（１） <span title="マイナス - miinus" class="popup">マイナス</span>二十九 = -29</p>
+
+<h2 id="part3">Laskeminen ja laskusuffiksit</h2>
+
+No niin, nyt pääsemmekin sitten siihen hauskaan osaan. Kun lasketaan japaniksi numeroita, kaikki menee niin kuin voisi olettaakin eli <span title="いち - yksi" class="popup">一</span>、<span title="に - kaksi" class="popup">二</span>、<span title="さん - kolme" class="popup">三</span> ja niin pois päin. Jos kuitenkin halutaan laskea minkä tahansa sorttisia esineitä tai asioita, niin numeron perässä on käytettävä laskusuffiksiksi kutsuttua liitettä, joka taas riippuu siitä minkälaista asiaa ollaan laskemassa ja vielä kaiken hyvän lisäksi niitä käytettäessä tapahtuu usein äännemuutoksia, kuten edellä nähdyssä <span title="ろっぴゃく - kuusisataa" class="popup">六百</span>:ssa jne... Laskusuffiksit ovat tavallisesti yksittäisiä kanji-merkkejä, joilla on usein erityinen lukutapa vain laskusuffiksia varten. Ensimmäiseksi opimme päivämäärissä käytettävät laskusuffiksit.
+
+<h3>Päivämäärät</h3>
+
+Vuoden ilmaiseminen on helppoa, täytyy vain sanoa luku ja lisätä sen perään 「<span title="ねん - laskusuffiksi vuosille" class="popup">年</span>」, jonka ääntämys on tässä tapauksessa 「<span title="ねん - laskusuffiksi vuosille" class="popup">ねん</span>」. Esimerkiksi vuodesta 2003 tulee <span title="にせんさんねん - vuosi 2003" class="popup">2003年</span> (にせんさんねん）. Knoppi onkin siinä, että Japanissa on käytössä toinen kalenteri, joka alkaa alusta aina kuin uusi keisari astuu valtaan. Vuosilukua edeltää kauden nimi, esimerkiksi tämä vuosi on: <span title="へいせい - Heisei-kausi" class="popup">平成</span><span title="じゅうきゅうねん - vuosi 19" class="popup">19年</span>. Syntymävuoteni, 1981, on <span title="しょうわ - Showa-kausi" class="popup">昭和</span><span title="ごじゅうろく - vuosi 56" class="popup">56年</span> (Showa-kausi kesti vuodesta 1926 vuoteen 1989). Voisi luulla, ettei tällä tiedolla tee mitään, mutta jos aiot täyttää lomakkeita Japanissa, niin sinulta kysytään usein syntymäpäivääsi tai kuluvaa päivämäärää japanilaisen kalenterin （<span title="われき - japanilainen kalenteri" class="popup">和暦</span>） mukaan. Joten tässäpä <a href="http://www.japan-guide.com/e/e2272.html">siisti muunnin</a>, jonka avulla voit muuntaa gregoriaanisen kalenterin vuodet japanilaisen kalenterin mukaisiksi ja toisin päin.
+
+<p>Kuukausien sanominen japaniksi on itseasiassa helpompaa kuin suomeksi, koska ei tarvitse tehdä muuta kuin kirjoittaa kuukauden numero (joko numeroin tai kanjein) ja lisätä 「<span title="がつ - laskusuffiksi kuukausille" class="popup">月</span>」, jonka lukutapa on 「<span title="がつ - laskusuffiksi kuukausille" class="popup">がつ</span>」. Kiinnitä kuitenkin huomiosi huhtikuuhun （<span title="しがつ - huhtikuu" class="popup">４月</span>）, heinäkuuhun （<span title="しちがつ - heinäkuu" class="popup">７月</span>） ja syyskuuhun （<span title="くがつ - syyskuu" class="popup">９月</span>）, joiden ääntämykset ovat 「<span title="しがつ - huhtikuu" class="popup">しがつ</span>」、「<span title="しちがつ - heinäkuu" class="popup">しちがつ</span>」 ja 「<span title="くがつ - syyskuu" class="popup">くがつ</span>」 tässä järjestyksessä.</p>
+
+<p>Lopuksi pääsemmekin kuukauden päiviin, joissa päänsärky sitten alkaakin. Kuukauden ensimmäinen päivä on 「<span title="ついたち - kuun esinmmäinen päivä" class="popup">ついたち</span>」 （<span title="ついたち - kuun esinmmäinen päivä" class="popup">一日</span>）; <i>eri asia</i> kuin 「<span title="いちにち - yksi päivä" class="popup">いちにち</span>」　（<span title="いちにち - yksi päivä" class="popup">一日</span>）, joka tarkoittaa "yksi päivä". Lukuunottamatta tätä ja joitakin muita kohta läpikäytäviä poikkeuksia, voidaan päivämäärät muodostaa sanomalla numero ja lisäämällä sen perään 「<span title="にち - laskusuffiksi päiville" class="popup">日</span>」, jonka ääntämys on tässä tapauksessa 「<span title="にち - laskusuffiksi päiville" class="popup">にち</span>」. Esimerkiksi, 26. päivästä tulee <span title="にじゅうろくにち - kuun 26. päivä" class="popup">26日</span> （<span title="にじゅうろくにち - kuun 26. päivä" class="popup">にじゅうろくにち</span>）. Melko simppeliä, mutta <i>kuitenkin</i> ensimmäiset 10 päivää, 14., 19. 20. ja 29. päivä ovat poikkeuksia, joiden erityiset lukutavat on opeteltava erikseen ulkoa. Jos pidät ulkoaopettelusta, niin sinulla on valttikortit kädessäsi. Huomaa, että kanjit eivät muutu, ainoastaan lukutapa.</p>
+
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center">
+	<th><span title="えいご - English" class="popup">英<br />語</span></th>
+	<td>1. päivä</td>
+	<td>2. päivä</td>
+	<td>3. päivä</td>
+	<td>4. päivä</td>
+	<td>5. päivä</td>
+	<td>6. päivä</td>
+	<td>7. päivä</td>
+	<td>8. päivä</td>
+	<td>9. päivä</td>
+	<td>10. päivä</td>
+	<td>14. päivä</td>
+	<td>19. päivä</td>
+	<td>20. päivä</td>
+	<td>24. päivä</td>
+	<td>29. päivä</td>
+   </tr>
+   <tr align="center">
+	<th><span title="かんじ - kanji" class="popup">漢<br />字</span></th>
+	<td><span title="ついたち - kuun esinmmäinen päivä" class="popup">一<br />日</span></td>
+	<td><span title="ふつか - kuun toinen päivä" class="popup">二<br />日</span></td>
+	<td><span title="みっか - kuun kolmas päivä" class="popup">三<br />日</span></td>
+	<td><span title="よっか - kuun neljäs päivä" class="popup">四<br />日</span></td>
+	<td><span title="いつか - kuun viides päivä" class="popup">五<br />日</span></td>
+	<td><span title="むいか - kuun kuudes päivä" class="popup">六<br />日</span></td>
+	<td><span title="ないか - kuun seitsemäs päivä" class="popup">七<br />日</span></td>
+	<td><span title="ようか - kuun kahdeksas päivä" class="popup">八<br />日</span></td>
+	<td><span title="ここのか - kuun yhdeksäs päivä" class="popup">九<br />日</span></td>
+	<td><span title="とおか - kuun kymmenes päivä" class="popup">十<br />日</span></td>
+	<td><span title="じゅうよっか - kuun neljästoista päivä" class="popup">十<br />四<br />日</span></td>
+	<td><span title="じゅうくにち - kuun yhdeksästoista päivä" class="popup">十<br />九<br />日</span></td>
+	<td><span title="はつか - kuun kahdeskymmenes päivä" class="popup">二<br />十<br />日</span></td>
+	<td><span title="にじゅうよっか - kuun kahdeskymmenesneljäs päivä" class="popup">二<br />十<br />四<br />日</span></td>
+	<td><span title="にじゅうくにち - kuun kahdeskymmenesyhdeksäs päivä" class="popup">二<br />十<br />九<br />日</span></td>
+   </tr>
+   <tr align="center">
+	<th><span title="ひらがな - hiragana" class="popup">ひ<br />ら<br />が<br />な</span></th>
+	<td><span title="ついたち - kuun esinmmäinen päivä" class="popup">つ<br />い<br />た<br />ち</span></td>
+	<td><span title="ふつか - kuun toinen päivä" class="popup">ふ<br />つ<br />か</span></td>
+	<td><span title="みっか - kuun kolmas päivä" class="popup">み<br />っ<br />か</span></td>
+	<td><span title="よっか - kuun neljäs päivä" class="popup">よ<br />っ<br />か</span></td>
+	<td><span title="いつか - kuun viides päivä" class="popup">い<br />つ<br />か</span></td>
+	<td><span title="むいか - kuun kuudes päivä" class="popup">む<br />い<br />か</span></td>
+	<td><span title="ないか - kuun seitsemäs päivä" class="popup">な<br />の<br />か</span></td>
+	<td><span title="ようか - kuun kahdeksas päivä" class="popup">よ<br />う<br />か</span></td>
+	<td><span title="ここのか - kuun yhdeksäs päivä" class="popup">こ<br />こ<br />の<br />か</span></td>
+	<td><span title="とおか - kuun kymmenes päivä" class="popup">と<br />お<br />か<br /></span></td>
+	<td><span title="じゅうよっか - kuun neljästoista päivä" class="popup">じ<br />ゅ<br />う<br />よ<br />っ<br />か</span></td>
+	<td><span title="じゅうくにち - kuun yhdeksästoista päivä" class="popup">じ<br />ゅ<br />う<br />く<br />に<br />ち</span></td>
+	<td><span title="はつか - kuun kahdeskymmenes päivä" class="popup">は<br />つ<br />か</span></td>
+	<td><span title="にじゅうよっか - kuun kahdeskymmenesneljäs päivä" class="popup">に<br />じ<br />ゅ<br />う<br />よ<br />っ<br />か</span></td>
+	<td><span title="にじゅうくにち - kuun kahdeskymmenesyhdeksäs päivä" class="popup">に<br />じ<br />ゅ<br />う<br />く<br />に<br />ち</span></td>
+   </tr>
+</table>
+</center>
+
+<p>Japanissa päivämäärän esitystapa on kansaivälisen esitystavan mukainen ja näyttää seuraavalta: VVVV年KK月PP日. Esimerkiksi tänään on: <span title="にせんさんねん - vuosi 2003" class="popup">2003年</span><span title="じゅうにがつ - joulukuu" class="popup">12月</span><span title="ふつか - kuukauden toinen päivä" class="popup">2日</span></p>
+
+<h3>Aika</h3>
+
+Nyt opitaan kuinka kellonajat sanotaan. Tasatunnit ilmoitetaan sanomalla numero ja liittämällä sen perään 「<span title="じ - laskusuffiksi tunneille" class="popup">時</span>」, joka luetaan tässä tapauksessa 「<span title="じ - laskusuffiksi tunneille" class="popup">じ</span>」. Seuraavaksi taulukko poikkeuksista.<br />
+
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center"><th><span title="フィンご - Suomi" class="popup">フィン語</span></th><td>kello 4</td><td>kello 7</td><td>kello 9</td>
+   </tr>
+   <tr align="center">
+	<th><span title="かんじ - kanji" class="popup">漢字</span></th>
+	<td><span title="よじ - kello 4" class="popup">四時</span></td>
+	<td><span title="しちじ - kello 7" class="popup">七時</span></td>
+	<td><span title="くじ - kello 9" class="popup">九時</span></td>
+   </tr>
+   <tr align="center">
+	<th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+	<td><span title="よじ - kello 4" class="popup">よじ</span></td>
+	<td><span title="しちじ - kello 7" class="popup">しちじ</span></td>
+	<td><span title="くじ - kello 9" class="popup">くじ</span></td>
+   </tr>
+</table>
+</center><br />
+Huomaatko kuinka kiusankappalenumerot 4, 7 ja 9 putkahtelevat koko ajan esiin? Niinpä, niitä, ja joskus myös numeroita 1, 6 ja 8, täytyykin pitää silmällä.
+
+<p>Minuutit ilmaistaan lisäämällä numeron perään 「<span title="ふん - laskusuffiksi minuuteille" class="popup">分</span>」, joka yleensä luetaan 「<span title="ふん - laskusuffiksi minuuteille" class="popup">ふん</span>」, paitsi seuraavissa poikkeustapauksissa:</p>
+
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center">
+	<th><span title="フィンご - Suomi" class="popup">フィン語</span></th>
+	<td>1 min</td><td>3 min</td><td>4 min</td><td>6 min</td><td>8 min</td><td>10 min</td>
+   </tr>
+   <tr align="center">
+	<th><span title="かんじ - kanji" class="popup">漢字</span></th>
+	<td><span title="いっぷん - 1 minuutti" class="popup">一分</span></td>
+	<td><span title="さんぷん - 3 minuuttia" class="popup">三分</span></td>
+	<td><span title="よんぷん - 4 minuuttia" class="popup">四分</span></td>
+	<td><span title="ろっぷん - 6 minuuttia" class="popup">六分</span></td>
+	<td><span title="はっぷん - 8 minuuttia" class="popup">八分</span></td>
+	<td><span title="じゅっぷん - 10 minuuttia" class="popup">十分</span></td>
+   </tr>
+   <tr align="center">
+	<th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+	<td><span title="いっぷん - 1 minuutti" class="popup">いっぷん</span></td>
+	<td><span title="さんぷん - 3 minuuttia" class="popup">さんぷん</span></td>
+	<td><span title="よんぷん - 4 minuuttia" class="popup">よんぷん</span></td>
+	<td><span title="ろっぷん - 6 minuuttia" class="popup">ろっぷん</span></td>
+	<td><span title="はっぷん - 8 minuuttia" class="popup">はっぷん</span></td>
+	<td><span title="じゅっぷん - 10 minuuttia" class="popup">じゅっぷん</span></td>
+   </tr>
+</table>
+</center>
+
+<p>Tätä suurempien lukujen tapauksessa käytetään normaalia isompien lukujen lukutapaa ja kierrätetään luvun päättävän numeron (1-10) lukutapaa. Esimerkiksi 24 minuuttia on 「<span title="にじゅうよんぷん - 24 minuuttia" class="popup">にじゅうよんぷん</span>」 （<span title="にじゅうよんぷん - 24 minuuttia" class="popup">二十四分</span>） kun taas 30 minuuttia on 「<span title="さんじゅっぷん - 30 minuuttia" class="popup">さんじゅっぷん</span>」 （<span title="さんじゅっぷん - 30 minuuttia" class="popup">三十分</span>）. On myös olemassa muita vähemmän yleisiä mutta silti kelpoisia ääntämyksiä, kuten 「<span title="はちふん - 8 minuuttia" class="popup">はちふん</span>」 「<span title="はっぷん - 8 minuuttia" class="popup">八分</span>」:lle ja 「<span title="じっぷん - 10 minuuttia" class="popup">じっぷん</span>」 「<span title="じゅっぷん - 10 minuuttia" class="popup">十分</span>」:lle (tätä ei käytetä juuri koskaan).</p>
+
+<p>Kaikki sekuntien lukutavat koostuvat numerosta plus laskusuffiksista 「<span title="びょう - laskusuffiksi sekunneille" class="popup">秒</span>」, joka luetaan 「<span title="びょう - laskusuffiksi sekunneille" class="popup">びょう</span>」. Sekunneille ei ole poikkeuksellisia lukutapoja.</p>
+
+<p>Joitain esimerkkejä kellonajoista.<br />
+（１） 1時24分（いちじ・にじゅうよんぷん） - 1:24<br />
+（２） <span title="ごご - keskipäivän jälkeen, iltapäivä" class="popup">午後</span>4時10分 （ごご・よじ・じゅっぷん） - 4:10 päivällä<br />
+（３） <span title="ごぜん - ennen keskipäivää, aamulla" class="popup">午前</span>9時16分 （ごぜん・くじ・じゅうろっぷん） - 9:16 aamulla<br />
+（４） 13時16分 （じゅうさんじ・じゅうろっぷん） - 13:16<br />
+（５） 2時18分13秒 （にじ・じゅうはっぷん・じゅうさんびょう） - 2:18:13</p>
+
+<p>(Suom. huom. <span title="ごぜん - ennen keskipäivää, aamulla" class="popup">午前</span> tarkoittaa "ennen keskipäivää" ja vastaa englannin ilmaisua "AM". <span title="ごご - keskipäivän jälkeen, iltapäivä" class="popup">午後</span> tarkoittaa vastaavasti "keskipäivän jälkeen" ja vastaa englannin ilmaisua "PM")</p>
+
+<h3>Aikajaksot</h3>
+
+Hah! Lyön vetoa, että luulit ajanilmaisujen olevan jo käsitelty, mutta arvaapa uudestaan. Tällä kertaan opetellaan laskusuffikseja eripituisten aikajaksojen laskemiseksi. Peruslaskusuffiksi ajanjaksoille on  「<span title="かん - määrittää aikaväliä tai tilan välimatkaa" class="popup">間</span>」, joka luetaan 「<span title="かん - määrittää aikaväliä tai tilan välimatkaa" class="popup">かん</span>」. Tämä laskusuffiksi voidaan liittää tuntien, päivien, viikkojen ja vuosien perään. Minuutit (yleisesti ottaen) ja sekunnit eivät tarvitse tätä laskusuffiksia ja kuukausilla on oma laskusuffiksinsa, jonka käymme läpi tämän jälkeen.
+
+<p>（１）　二時間四十分 （にじかん・よんじゅっぷん） - 2 tuntia 40 minuuttia<br />
+（２）　二十日間 （はつかかん） - 20 päivää<br />
+（３）　十五日間 （じゅうごにちかん） - 15 päivää<br />
+（４）　二年間 （にねんかん） - kaksi vuotta<br />
+（５）　三週間 （さんしゅうかん） - kolme viikkkoa<br />
+（６） 　一日 （いちにち） - 1 päivä<br />
+Kuten edellä mainitsin, yhden päivän mittainen aika on 「<span title="いちにち - yksi päivä" class="popup">一日</span>」 （<span title="いちにち - yksi päivä" class="popup">いちにち</span>）, joka on eri asia kuin kuun 1. päivä: 「<span title="ついたち - kuun ensimmäinen päivä" class="popup">ついたち</span>」.</p>
+
+<p>Poikkeukselliset lukutavat viikkoja laskettaessa ovat yksi viikko: 「<span title="いっしゅうかん - yksi viikko" class="popup">一週間</span>」
+（<span title="いっしゅうかん - yksi viikko" class="popup">いっしゅうかん</span>） ja 8 viikkoa: 「<span title="はっしゅうかん - kahdeksan viikkoa" class="popup">八週間</span>」 （<span title="はっしゅうかん - kahdeksan viikkoa" class="popup">はっしゅうかん</span>）.</p>
+
+<p>Kuukausien lukumäärää laskettaessa käytetään yksinkertaisesti tavallista numeroa ja lisätään sen perään 「か」 ja 「<span title="げつ - laskusuffiksi kuukausien lukumäärälle" class="popup">月</span>」, jonka ääntämys on tässä tapauksessa 「<span title="げつ - laskusuffiksi kuukausien lukumäärälle" class="popup">げつ</span>」 <i>eikä</i> 「<span title="がつ - laskusuffiksi kuukausille" class="popup">がつ</span>」. Tässä laskusuffiksissa käytettävä 「か」 kirjoitetaan yleensä kuten pieni katakana 「ヶ」, mikä saattaa olla varsin hämmentävää, koska se luetaan silti 「か」 eikä 「け」. Tämä pikku 「ヶ」 on oikeasti aivan täysin eri asia kuin katakana 「ケ」, sillä se on oikeasti lyhenne kanjista 「箇」, alunperin laskusuffiksina käytetystä kanjista. Tätä samaista pikku 「ヶ」:tä käytetään myös joissain paikannimissä, kuten 「<span title="せんだがや - Sendagaya" class="popup">千駄<em>ヶ</em>谷</span>」 ja muisssa laskusuffikseissa, kuten alla olevassa "Muut laskusuffiksit"-kappaleessa esiteltävässä paikkojen määrän laskusuffiksissa.</p>
+
+<p>Kuukausia laskettaessa kiinnitä huomiosi seuraaviin äännemuutoksiin:</p>
+
+<center>
+<table border="1" cellpadding="5">
+   <tr align="center"><th><span title="フィンご - Suomi" class="popup">フィン語</span></th><td>1 kuukausi</td><td>6 kuukautta</td><td>10 kuukautta</td>
+   </tr>
+   <tr align="center">
+	<th><span title="かんじ - kanji" class="popup">漢字</span></th>
+	<td><span title="いっかげつ - yhden kuukauden mittainen ajanjakso" class="popup">一ヶ月</span></td>
+	<td><span title="ろっかげつ - kuuden kuukauden mittainen ajanjakso" class="popup">六ヶ月</span></td>
+	<td><span title="じゅっかげつ - kymmenen kuukauden mittainen ajanjakso" class="popup">十ヶ月</span></td>
+   </tr>
+   <tr align="center">
+	<th><span title="ひらがな - hiragana" class="popup">ひらがな</span></th>
+	<td><span title="いっかげつ - yhden kuukauden mittainen ajanjakso" class="popup">いっかげつ</span></td>
+	<td><span title="ろっかげつ - kuuden kuukauden mittainen ajanjakso" class="popup">ろっかげつ</span></td>
+	<td><span title="じゅっかげつ - kymmenen kuukauden mittainen ajanjakso" class="popup">じゅっかげつ</span></td>
+   </tr>
+</table>
+</center>
+
+<p>Juuri kuten minuuttejakin laskiessa, suuria lukuja laskettaessa palataan aina takaisin käyttämään samaa lukutapaa kuin numeroissa 1-10.<br />
+（１）　十一ヶ月 （じゅういっかげつ） - Yksitoista kuukautta<br />
+（２）　二十ヶ月 （にじゅっかげつ） - Kaksikymmentä kuukautta<br />
+（３）　三十三ヶ月 （さんじゅうさんかげつ） - Kolmekymmentäkolme kuukautta</p>
+
+
+<h3>Muut laskusuffiksit</h3>
+
+<p>Käymme läpi joitain yleisimpiä laskusuffikseja, että tiedät kuinka laskusuffiksit yleisesti toimivat. Toivottavasti tämä auttaa sinut alkuun muiden laskusuffiksien opettelussa itseksesi, koska laskusuffikseja on yksinkertaisesti niin paljon, etten voi edes harkita käyväni niitä kaikkia lävitse. Tärkeä muistettava asia on se, että väärän laskusuffiksin käyttö on kieliopillisesti väärin. Jos siis lasket ihmisiä, niin silloin <b>on käytettävä</b> ihmisten laskusuffiksia jne. Joskus on myös hyväksyttävää käyttää yleispätevämpää laskusuffiksia kun oikeasti pitäisi käyttää jotain harvemmin käytettyä. Sitten joitakin laskusuffikseja.</p>
+
+<p>
+<center>
+<table border="1" cellpadding="5">
+<tr align="center"><th><span title="にほんご - japani" class="popup">日本語</span></th><th>Käytetään</th></tr>
+<tr align="center"><td><span title="にん - laskusuffiksi ihmisille" class="popup">人</span></td><td>Ihmismäärän laskemisessa</td></tr>
+<tr align="center"><td><span title="ほん - laskusuffiksi pitkille, sylinterinmuotoisille esineille" class="popup">本</span></td><td>Pitkien, sylinterinmallisten esineiden, kuten pullojen ja syömäpuikkojen, laskemisessa</td></tr>
+<tr align="center"><td><span title="まい - laskusuffiksi ohuille esineille" class="popup">枚</span></td><td>Ohuiden asioiden ja esineiden, kuten paperien tai paitojen, laskemisessa</td></tr>
+<tr align="center"><td><span title="さつ - laskusuffiksi sidotuille esineille" class="popup">冊</span></td><td>Sidottujen esineiden eli yleensä kirjojen laskemisessa</td></tr>
+<tr align="center"><td><span title="ひき - laskusuffiksi pienille eläimille" class="popup">匹</span></td><td>Pienten eläinten, esim. kissojen ja koirien, laskemisessa</td></tr>
+<tr align="center"><td><span title="さい - laskusuffiksi iälle" class="popup">歳</span></td><td>Elävien olentojen iän (ihmisten ym.) laskemisessa</td></tr>
+<tr align="center"><td><span title="こ - laskusuffiksi pienille (usein pyöreille) esineille" class="popup">個</span></td><td>Pienten (usein pyöreiden) esineiden laskemisessa</td></tr>
+<tr align="center"><td><span title="かい - laskusuffiksi kertojen lukumäärälle" class="popup">回</span></td><td>Kertojen lukumäärän laskemisessa</td></tr>
+<tr align="center"><td><span title="かしょ - laskusuffiksi paikkojen lukumäärälle" class="popup">ヶ所（箇所）</span></td><td>Paikkojen lukumäärän laskemisessa</td></tr>
+<tr align="center"><td><span title="つ - yleispätevä laskusuffiksi" class="popup">つ</span></td><td>Minkätahansa esineen tai asian, jolla on harvinainen tai ei ole ollenkaan laskusuffiksia, laskemisessa</td></tr>
+</table>
+</center>
+</p>
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Laskeminen 1:stä 10:een (joitain muunnoksia saattaa olla)</caption>
+   <tr align="center">
+	<td></td>
+	<th><span title="にん - laskusuffiksi ihmisille" class="popup">人</span></th>
+	<th><span title="ほん - laskusuffiksi pitkille, sylinterinmuotoisille esineille" class="popup">本</span></th>
+	<th><span title="まい - laskusuffiksi ohuille esineille" class="popup">枚</span></th>
+	<th><span title="さつ - laskusuffiksi sidotuille esineille" class="popup">冊</span></th>
+	<th><span title="ひき - laskusuffiksi pienille eläimille" class="popup">匹</span></th>
+</tr>
+<tr align="center">
+<th>1</th>
+<td><em>ひとり</em></td>
+<td><em>いっぽん</em></td>
+<td>いちまい</td>
+<td><em>いっさつ</em></td>
+<td><em>いっぴき</em></td>
+</tr>
+<tr align="center">
+<th>2</th>
+<td><em>ふたり</em></td>
+<td>にほん</td>
+<td>にまい</td>
+<td>にさつ</td>
+<td>にひき</td>
+</tr>
+<tr align="center">
+<th>3</th>
+<td>さんにん</td>
+<td><em>さんぼん</em></td>
+<td>さんまい</td>
+<td>さんさつ</td>
+<td><em>さんびき</em></td>
+</tr>
+<tr align="center">
+<th>4</th>
+<td>よにん</td>
+<td>よんほん</td>
+<td>よんまい</td>
+<td>よんさつ</td>
+<td>よんひき</td>
+</tr>
+<tr align="center">
+<th>5</th>
+<td>ごにん</td>
+<td>ごほん</td>
+<td>ごまい</td>
+<td>ごさつ</td>
+<td>ごひき</td>
+</tr>
+<tr align="center">
+<th>6</th>
+<td>ろくにん</td>
+<td><em>ろっぽん</em></td>
+<td>ろくまい</td>
+<td>ろくさつ</td>
+<td><em>ろっぴき</em></td>
+</tr>
+<tr align="center">
+<th>7</th>
+<td><em>しちにん</em></td>
+<td>ななほん</td>
+<td>ななまい</td>
+<td>ななさつ</td>
+<td>ななひき</td>
+</tr>
+<tr align="center">
+<th>8</th>
+<td>はちにん</td>
+<td>はちほん</td>
+<td>はちまい</td>
+<td><em>はっさつ</em></td>
+<td><em>はっぴき</em></td>
+</tr>
+<tr align="center">
+<th>9</th>
+<td>きゅうにん</td>
+<td>きゅうほん</td>
+<td>きゅうまい</td>
+<td>きゅうさつ</td>
+<td>きゅうひき</td>
+</tr>
+<tr align="center">
+<th>10</th>
+<td>じゅうにん</td>
+<td><em>じゅっぽん</em></td>
+<td>じゅうまい</td>
+<td><em>じゅっさつ</em></td>
+<td><em>じゅっぴき</em></td>
+</tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Laskeminen 1:stä 10:een (joitain muunnoksia saattaa olla)</caption>
+   <tr align="center">
+	<td></td>
+	<th><span title="さい - laskusuffiksi iälle" class="popup">歳</span></th>
+	<th><span title="こ - laskusuffiksi pienille (usein pyöreille) esineille" class="popup">個</span></th>
+	<th><span title="かい - laskusuffiksi kertojen lukumäärälle" class="popup">回</span></th>
+	<th><span title="かしょ - laskusuffiksi paikkojen lukumäärälle" class="popup">ヶ所（箇所）</span></th>
+	<th><span title="つ - yleispätevä laskusuffiksi" class="popup">つ</span></th>
+</tr>
+<tr align="center">
+<th>1</th>
+<td><em>いっさい</em></td>
+<td><em>いっこ</em></td>
+<td><em>いっかい</em></td>
+<td><em>いっかしょ</em></td>
+<td><em>ひとつ</em></td>
+</tr>
+<tr align="center">
+<th>2</th>
+<td>にさい</td>
+<td>にこ</td>
+<td>にかい</td>
+<td>にかしょ</td>
+<td><em>ふたつ</em></td>
+</tr>
+<tr align="center">
+<th>3</th>
+<td>さんさい</td>
+<td>さんこ</td>
+<td>さんかい</td>
+<td>さんかしょ</td>
+<td><em>みっつ</em></td>
+</tr>
+<tr align="center">
+<th>4</th>
+<td>よんさい</td>
+<td>よんこ</td>
+<td>よんかい</td>
+<td>よんかしょ</td>
+<td><em>よっつ</em></td>
+</tr>
+<tr align="center">
+<th>5</th>
+<td>ごさい</td>
+<td>ごこ</td>
+<td>ごかい</td>
+<td>ごかしょ</td>
+<td><em>いつつ</em></td>
+</tr>
+<tr align="center">
+<th>6</th>
+<td>ろくさい</td>
+<td><em>ろっこ</em></td>
+<td><em>ろっかい</em></td>
+<td><em>ろっかしょ</em></td>
+<td><em>むっつ</em></td>
+</tr>
+<tr align="center">
+<th>7</th>
+<td>ななさい</td>
+<td>ななこ</td>
+<td>ななかい</td>
+<td>ななかしょ</td>
+<td><em>ななつ</em></td>
+</tr>
+<tr align="center">
+<th>8</th>
+<td><em>はっさい</em></td>
+<td><em>はっこ</em></td>
+<td>はちかい</td>
+<td><em>はっかしょ</em></td>
+<td><em>やっつ</em></td>
+</tr>
+<tr align="center">
+<th>9</th>
+<td>きゅうさい</td>
+<td>きゅうこ</td>
+<td>きゅうかい</td>
+<td>きゅうかしょ</td>
+<td><em>ここのつ</em></td>
+</tr>
+<tr align="center">
+<th>10</th>
+<td><em>じゅっさい</em></td>
+<td><em>じゅっこ</em></td>
+<td><em>じゅっかい</em></td>
+<td><em>じゅっかしょ</em></td>
+<td><em>とお</em></td>
+</tr>
+</table>
+</center>
+
+<p>Muuttuneet äänteet on korostettu. Nollaa ei lasketa, koska siinä ei ole mitään laskemista. Sen sijaan voidaan käyttää yksinkertaisesti 「<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">ない</span>」:ta tai 「<span title="いる - olla olemassa (elolliset ja/tai liikkuvat olennot)" class="popup">いない</span>」:ta. Taulukossa on käytetty hiraganaa osoittamaan sanojen ääntämystä, mutta kuten aikaisemminkin, ne kirjoitetaan yleensä joko numero tai kanji + laskusuffiksi, paitsi yksi poikkeus, 「<span title="とお - kymmenen asiaa" class="popup">とお</span>」, joka kirjoitetaan pelkällä 「<span title="とお - kymmenen asiaa" class="popup">十</span>」-kanjilla.<br />
+Suurempiin lukuihin pätee sama asia kuin aikaisemminkin eli käytä suurempien lukujen normaalia ääntämystä ja kierrätä numeroiden 1-10 lukutapoja, paitsi 「<span title="ひとり - yksi henkilö" class="popup">一人</span>」 ja 「<span title="ふたり - kaksi henkilöä" class="popup">二人</span>」, jotka muuttuvat normaaleihin 「<span title="いち - yksi" class="popup">いち</span>」- ja 「<span title="に - kaksi" class="popup">に</span>」-muotoihin kun ensimmäiset kaksi on ohitettu. Siispä 「<span title="ひとり - yksi henkilö" class="popup">一人</span>」 on 「<span title="ひとり - yksi henkilö" class="popup">ひとり</span>」 kun taas 「<span title="じゅういちにん - yksitoista henkilöä" class="popup">11人</span>」 on 「<span title="じゅういちにん - yksitoista henkilöä" class="popup">じゅういちにん</span>」. Sen lisäksi, yleislaskusuffiksia 「～つ」 voidaan käyttää vain tarkalleen kymmeneen asiaan asti. Sen jälkeen voidaan käyttää tavallisia numeroita.</p>
+
+<p>Huoma: Iän laskusuffiksi kirjoitetaan usein 「<span title="さい - yksikertaistettu laskusuffiksi iäelle" class="popup">才</span>」, koska aina ei ole aikaa kirjoittaa monimutkaisempaa kanjia 「<span title="さい - laskusuffiksi iälle" class="popup">歳</span>」. Lisäksi, ikä 20 luetaan yleensä 「<span title="はたち - 20 vuotta vanha" class="popup">はたち</span>」 eikä 「にじゅっさい」.</p>
+
+<h2 id="part4">「<span title="め - laskusuffiksi järjestysluvuille; silmä" class="popup">目</span>」:n käyttäminen järjestyksen ilmaisemisessa</h2>
+
+「<span title="め - laskusuffiksi järjestysluvuille; silmä" class="popup">目</span>」 (luetaan: 「<span title="め - laskusuffiksi järjestysluvuille; silmä" class="popup">め</span>」) voidaan liittää useisiin laskusuffikseihin osoittamaan järjestystä. Yleisin esimerkki on  「<span title="ばん - laskusuffiksi sijoille tai paremmuusjärjestykselle" class="popup">番</span>」-laskusuffiksi. Esimerkiksi 「<span title="いちばん - numero yksi" class="popup">一番</span>」, joka tarkoittaa "numero yksi", muuttuu muotoon "ensimmäinen" kun sen perään lisätään 「<span title="め - laskusuffiksi järjestysluvuille; silmä" class="popup">目</span>」 （<span title="いちばんめ - ensimmäinen" class="popup">一番目</span>）. Samalla tavalla 「<span title="いっかいめ - ensimmäinen kerta" class="popup">一回目</span>」 on ensimmäinen kerta, 「<span title="にかいめ - toinen kerta" class="popup">二回目</span>」 on toinen kerta, 「<span title="よにんめ - neljäs henkilö" class="popup">四人目</span>」 on neljäs henkilö ja niin edes päin.
+</body>

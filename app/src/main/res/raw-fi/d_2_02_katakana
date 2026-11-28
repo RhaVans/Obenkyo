@@ -1,0 +1,105 @@
+<body>
+<title>Katakana</title>
+<h1>アイ・ラブ・カタカナ！</h1>
+<h2 id="part1">Mitä katakana on?</h2>
+Kuten aikaisemmin jo mainittiinkin, <i>katakana</i>a käytetään lähinnä lainasanojen kirjoittamisessa. Sitä voidaan käyttää myös tiettyjen sanojen painottamisessa ja tällöin se vastaa <i>kursivointia</i>. Täydelliset käyttötiedot löytyvät englanninkielisen Wikipedian <a href="http://en.wikipedia.org/wiki/Katakana#Usage">katakana-artikkelista</a> (Suom. huom. Suomenkielisen Wikipedian aiheeseen liittyvä <a href="http://fi.wikipedia.org/wiki/Katakana">artikkeli</a> ei ole kovin laaja).
+
+Katakana koostuu samoista foneettisistä äänteistä kuin hiraganakin, paitse että kirjoitusmerkit ovat tietysti erilaisia. Koska vieraskielisten sanojen pitäisi sopia tähän suppeaan [konsonantti+vokaali]-äänneyhdistelmävalikoimaan, käyvät lainasanat läpi useita radikaaleja muutoksia ja usein englannin osaajat eivät tajua lainkaan sanoja, joiden pitäisi olla peräisin englannista!
+
+Tästä seuraa se, että katakanan käyttö on erittäin vaikeaa englantia äidinkielenään puhuville, koska he odottavat englannin kielisten sanojen kuulostavan... tuota... englannilta. (Suom. huom. Edellinen koskee osittain myös englannin kielen taitoisia suomalaisia.) Siksi onkin parempi unohtaa alkuperäiset englanninkieliset sanat ja käsitellä sanoja erillisinä japanin kielisinä sanoina. Muutoin saattaa ajautua sellaiseen tottumukseen, että lausuu englannista lainatut sanat englanin ääntämyksen mukaan (jolloin japanilainen henkilö saattaa ymmärtää mitä sanot, tai sitten ei.)
+
+<center>
+<table border="1" cellpadding="8" class="bigger">
+<caption>Katakana-taulukko</caption>
+<tr align="center"><th> </th><th>a</th><th>i</th><th>u</th><th>e</th><th>o</th></tr>
+<tr align="center"><td> </td><td>ア</td><td>イ</td><td>ウ</td><td>エ</td><td>オ</td></tr>
+<tr align="center"><td>k</td><td>カ</td><td>キ</td><td>ク</td><td>ケ</td><td>コ</td></tr>
+<tr align="center"><td>s</td><td>サ</td><td>シ</td><td>ス</td><td>セ</td><td>ソ</td></tr>
+<tr align="center"><td>t</td><td>タ</td><td>チ</td><td>ツ</td><td>テ</td><td>ト</td></tr>
+<tr align="center"><td>n</td><td>ナ</td><td>ニ</td><td>ヌ</td><td>ネ</td><td>ノ</td></tr>
+<tr align="center"><td>h</td><td>ハ</td><td>ヒ</td><td>フ</td><td>ヘ</td><td>ホ</td></tr>
+<tr align="center"><td>m</td><td>マ</td><td>ミ</td><td>ム</td><td>メ</td><td>モ</td></tr>
+<tr align="center"><td>y</td><td>ヤ</td><td class="empty"> </td><td>ユ</td><td class="empty"> </td><td>ヨ</td></tr>
+<tr align="center"><td>r</td><td>ラ</td><td>リ</td><td>ル</td><td>レ</td><td>ロ</td></tr>
+<tr align="center"><td>w</td><td>ワ</td><td>ヰ*</td><td class="empty"></td><td>ヱ*</td><td>ヲ*</td></tr>
+<tr align="center"><td>n</td><td>ン</td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td></tr>    
+</table>
+* = käytöstä pois jäänyt tai tarpeeton
+</center>
+
+<p>Katakanan oppiminen on huomattavasti vaikeampaa kuin hiraganan, koska sitä käytetään vain tietyissä sanoissa eikä siitä siten saa läheskään niin paljon harjoitusta kuin hiraganasta. Oppiaksesi oikean vetojärjestyksen (ja, kyllä, on aivan pakko) mene taas samalle nettisivulle kuin hiraganan yhteydessä, mutta tällä kertaa on tietysti  kyseessä <a href="http://www.geocities.com/Tokyo/Shrine/7047/kboth.htm">katakana-osio</a>.</p>
+
+<p>Koska japanin kirjoittamisessa ei käytetä välilyöntiä, käytetään 「・」-merkkiä joskus näyttämään sanavälejä, kuten 「ロック・アンド・ロール」 eli "rock and roll". Merkin käyttäminen on täysin vapaaehtoista, joten silloin tällöin sanavälien erottamiseen ei käytetä minkäännäköistä merkkiä.</p>
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Kaikki äänteet ovat identtisiä hiraganaan verrattuna.</li>
+<li>Kuten myöhemmin huomataan, koska hiragana-tavua 「を」 käytetään vain partikkelina ja kaikki partikkelit kirjoitetaan hiraganalla, tavua 「ヲ」 ei oikeastaan tulla tarvitsemaan, joten sen voi jättää turvallisesti huomioimatta. (Paitsi jos aiot lukea todella vanhoja sähkeitä tai jotain sellaista.)</li>
+<li>Tavut 「シ」、「ン」、「ツ」 ja 「ソ」 ovat pirullisen samannäköisiä. Perusero on se, että kaksi ensimmäistä ovat  "vaakatasoisempia" kuin seuraavat kaksi. Lyhyet viivat on kallistettu ennemminkin vaakasuorasti ja pitkä viiva vedetään kaarena alhaalta ylös. Seuraavissa kahdessa on melkein pystysuorat lyhyet viivat ja pitkä viiva ei ole niin kaareva ja se vedetään ylhäältä alas. Se on melkein kuin kenoviiva kun taas edellinen on ennemminkin kaari. Nämä merkit on melko hankala oppia erottamaan toisistaan ja niiden oppiminen vaattii hieman kärsivällisyyttä ja harjoittelua.</li>
+<li>Merkkeihin 「ノ」、「メ」 ja 「ヌ」 kannattaa myös kiinnittää erityistä huomiota, kuten myös merkkeihin 「フ」、「ワ」 ja 「ウ」. Kyllä, ne näyttävät hyvin samanlaisilta. Ja ei, en voi tehdä asialla yhtään mitään.</li>
+<li><u>Merkkien oikea vetojärjestys ja -suunta on opittava!</u> Mene tälle <a href="http://www.geocities.com/Tokyo/Shrine/7047/kboth.htm">nettisivulle</a> opettelemaan.</li>
+<li>Merkkiä 「・」 käytetään joskus merkitsemään sanaväliä.</li>
+</ol>
+</div>
+
+<h2 id="part2">Pitkät vokaalit</h2>
+Kaikki muu toimii täsmälleen samalla tavalla kuin hiraganassakin, hiragana-merkit korvataan vain vastaavilla katakana-merkeillä. Yksi eroava seikka on kuitenkin se, että pitkiä vokaaleita on yksinkertaistettu katakanassa todella radikaalisti. Sen sijaan, että tohottaa ympäriinsä vokaaliäänteitä miettien, kaikki vokaaliäänteet pidennetään yksinkertaisella ajatusviivan tapaisella merkillä:ー.
+
+<div class="sumbox">
+<span class="summary">Yhteenveto</span>
+<ol>
+<li>Kaikki vokaalit pidennetään katakanalla kirjoitettaessa ajatusviivalla (Suom. huom. tavuviivaa pidempi viiva). Esimerkiksi "cute" (söpö) kirjoitetaan katakanalla 「キュート」.</li>
+</ol>
+</div>
+
+<h2 id="part3">Pienet 「ア、イ、ウ、エ、オ」</h2>
+Hiraganan äännevalikoiman rajoittuneisuuden takia joitain uusia yhdistelmiä on kehitelty vuosien aikana kuvaamaan niitä äänteitä, jotka eivät ole alunperin japanilaisia. Huomattavimmat puutteet ovat / ti / di /- ja / tu / du /-äänteiden uupuminen (koska äänteet ovat japanissa / chi / ja / tsu /) se konsonantin / f / uupuminen lukuun ottamatta tavua 「ふ」. Konsonantesta / sh / j / ja / ch / puuttuu vokaali / e /-yhdistelmä. Päätös näiden puutteellisuuksien korjaamiseksi oli lisätä tavujen loppuun pieni versio vastaavista viidestä vokaalista. Näin on tehty myös konsonantille / w / käytöstä pois jääneiden merkkien korvaamiseksi. Sen lisäksi on vakiinnutettu käytäntö lisätä tavun ウ oikeaan yläreunaan kaksi pientä viivaa (ヴ) ja yhdistetään tulos pikku 「ア、イ、エ、オ」-tavuihin / v /-alkuisten tavujen kirjoittamiseksi, mutta tätä ei käytetä usein johtuen siitä, että japanilasilla on edelleenkin vaikeuksia äänteen / v / lausumisessa. Esimerkiksi voidaan arvella, että sana "volume" lausuttaisiin äänteellä / v /, mutta japanilaiset ovatkin päätyneet itselleen helpompaan ratkaisuun ja lausuvat sanan "bolume" （ボリューム）. Samalla tapaan, "vodka" kirjoitetaan "wokka" （ウォッカ） eikä 「ヴォッカ」. Sana "violin" (viulu) voidaan kirjoittaa joko 「バイオリン」 tai 「ヴァイオリン」. Ei ole juurikaan väliä kumpaa tapaa käyttää, sillä japanilaiset lausuvat sanan joka tapausessa / b /-äännettä käyttäen. Seuraavassa taulukossa on merkitty puuttuvat äänteet punaisella. Kuten soveliasta on, myös jo käsitellyt äänteet on otettu mukaan.
+
+(Suom. huom. vokaali / ä / voidaan ilmaista esimerkiksi yhdistelmällä アェ ja vokaali / ö / yhdistelmällä オェ. Tavu / je / (Hepburn: ye) voidaan kirjoittaa イェ ja tavu / ji / (Hepburn: yi) käyttämällä pelkkää tavua イ. Suomen vokaali / y / voidaan korvata tavulla ウ. Esimerkkejä: ヤェニス = jänis, ヨェロェ = jörö, イッポ = jippo, ウラェマェキ = ylämäki)
+
+<table align="center" border="1" cellpadding="8" class="bigger">
+<caption>Lisä-äänteet</caption>
+<tr align="center"><th> </th> <th>a</th> <th>i</th> <th>u</th> <th>e</th><th>o</th></tr>
+<tr align="center"><th>sh</th><td>シャ</td><td>シ</td><td>シュ</td><td><em>シェ</em></td><td>ショ</td></tr>
+<tr align="center"><th>j</th><td>ジャ</td><td>ジ</td><td>ジュ</td><td><em>ジェ</em></td><td>ジョ</td></tr>
+<tr align="center"><th>t</th><td>タ</td><td><em>ティ</em></td><td><em>トゥ</em></td><td>テ</td><td>ト</td></tr>
+<tr align="center"><th>d</th><td>ダ</td><td><em>ディ</em></td><td><em>ドゥ</em></td><td>デ</td><td>ド</td></tr>
+<tr align="center"><th>ch</th><td>チャ</td><td>チ</td><td>チュ</td><td><em>チェ</em></td><td>チョ</td></tr>
+<tr align="center"><th>f</th> <td><em>ファ</em></td><td><em>フィ</em></td><td>フ</td><td><em>フェ</em></td><td><em>フォ</em></td></tr>
+<tr align="center"><th>w</th><td>ワ</td><td><em>ウィ</em></td><td>ウ</td><td><em>ウェ</em></td><td><em>ウォ</em></td></tr>
+<tr align="center"><th>v</th><td><em>ヴァ</em></td><td><em>ヴィ</em></td><td><em>ヴ</em></td><td><em>ヴェ</em></td><td><em>ヴォ</em></td></tr>
+</table>
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Huomaa, ettei ole olemassa äännettä / wu /. Esimerkiksi englannin sana "woman" kirjoitetaan "u-man" （ウーマン）.</li>
+<li>Äänne / tu / voidaan teknisesti ottaen ääntää ja kirjoittaa 「トゥ」, mutta lainasanat, jotka ovat tulleet käyttöön ennen kuin tämä äänne on tullut saataville, kirjoitetaan yksinkertaisesti tavulla / tsu /. Esimerkiksi sana "tool" (työkalu) on yhä 「ツール」 ja "tour" (kiertue) on vastaavasti 「ツアー」.</li>
+<li>Ennen vanhaan, kun näitä uusia äänteitä ei vielä ollut, ei ollut muuta mahdollisuutta kuin ottaa merkit tavallisesta taulukosta huolimatta varsinaisistä ääntämyksistä. Vanhoissa rakennuksissa voikin nähdä nykyaikaisen tavutuksen 「ビル<em>ディ</em>ング」 sijasta vanhan tavan mukaisen 「ビル<em>ヂ</em>ング」. Sivumennen sanottuna, juuri tällainen tapaus on Tokion asemaa vastapäätä oleva vanha Shin-Maru -rakennus, jossa työskentelen. Se pistetään kuitenkin pian päreiksi täydellisen uudelleen rakentamisen takia ja me muutamme pian muihin tiloihin. Ironista kyllä, nimen Shin-Maru （新丸） ensimmäinen merkki tarkoittaa "uusi" (alkuperäinen rakennus laitettiin uusiksi ja se on nyt uudempi).
+ </li>
+</ol>
+</div>
+
+<h2 id="part4">Joitakin esimerkkejä katakana-sanoista</h2>
+Englanninkielisten sanojen kääntäminen japaniin on kyky, joka vaatii hieman harjoittelua ja onnea. Jotta tajuaisit kuinka englanninkieliset sanat "japanistetaan", tässä on muutamia esimerkkisanoja katakanalla kirjoitettuna. Joskus katakana sanat eivät edes ole oikeaa englantia tai niiden merkitys on eri kuin mitä englannin sanalla, jota japaninkielisen sanan olisi tarkoitus vastata. Kaikki katakana-sanat eivät tietenkään ole vain englannista omaksuttuja lainasanoja.
+
+<center>
+<table border="1" cellpadding="8">
+<caption>Esimerkki katakana-sanat</caption>
+<tr><td><b>Suomi</b></td><td><b>Japani (englanti)</b></td></tr>
+<tr><td>Amerikka</td><td>アメリカ</td></tr>
+<tr><td>Venäjä</td><td>ロシア (Russia)</td></tr>
+<tr><td>huijaaminen</td><td>カンニング (cunning)</td></tr>
+<tr><td>kiertue</td><td>ツアー (tour)</td></tr>
+<tr><td>binesmies</td><td>サラリーマン (salary man)</td></tr>
+<tr><td>Mozart</td><td>モーツァルト</td></tr>
+<tr><td>auton äänitorvi</td><td>クラクション (klaxon)</td></tr>
+<tr><td>sohva</td><td>ソファ tai ソファー</td></tr>
+<tr><td>halloween</td><td>ハロウィーン</td></tr>
+<tr><td>ranskalaiset perunat</td><td>フライドポテト (fried potato)</td></tr>
+<tr><td>sauna</td><td>サウナ</td></tr>
+<tr><td>Muumi</td><td>ムーミン (Moomin)</td></tr>
+</table>
+</center>
+</body>

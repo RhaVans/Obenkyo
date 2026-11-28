@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Common -->
+    <string name="ui_nav_home">Home</string>
+    <string name="ui_nav_courses">Courses</string>
+    <string name="ui_nav_stats">Stats</string>
+    <string name="ui_nav_settings">Settings</string>
+    <string name="ui_skip">Skip</string>
+    <string name="ui_back">Back</string>
+    <string name="ui_done">Done</string>
+    <string name="ui_cancel">Cancel</string>
+    <string name="ui_save">Save</string>
+    <string name="ui_create">Create</string>
+    <string name="ui_retry">Retry</string>
+    <string name="ui_play">Play</string>
+    <string name="ui_pause">Pause</string>
+    <string name="ui_replay">Replay</string>
+    <string name="ui_next_stroke">Next Stroke</string>
+    <string name="ui_flashcards">Flashcards</string>
+    <string name="ui_quiz">Quiz</string>
+    <string name="ui_previous">Previous</string>
+    <string name="ui_clear">Clear</string>
+    <string name="ui_undo">Undo</string>
+    <string name="ui_hint">Hint</string>
+    <string name="ui_hide">Hide</string>
+    <string name="ui_check">Check</string>
+
+    <!-- Language Names -->
+    <string name="ui_lang_system">System Default</string>
+    <string name="ui_lang_id">Indonesia</string>
+    <string name="ui_lang_en">English</string>
+    <string name="ui_lang_ja">日本語</string>
+    <string name="ui_lang_code_short_id">ID</string>
+    <string name="ui_lang_code_short_en">EN</string>
+    <string name="ui_lang_code_short_ja">日本語</string>
+
+    <!-- Enums / Modes -->
+    <string name="ui_mod_hiragana">Hiragana</string>
+    <string name="ui_mod_katakana">Katakana</string>
+    <string name="ui_mod_kanji">Kanji</string>
+    <string name="ui_mod_vocab">Vocabulary</string>
+    <string name="ui_mod_particles">Particles</string>
+    <string name="ui_mod_numbers">Numbers &amp; Time</string>
+    <string name="ui_mod_flashcards">Flashcards</string>
+    <string name="ui_mod_grammar">Grammar</string>
+
+    <string name="ui_algo_weighted">Weighted Random</string>
+    <string name="ui_algo_random">Random</string>
+    <string name="ui_algo_every_once">Every Item Once</string>
+    <string name="ui_algo_every_correct">Every Item Correct</string>
+    <string name="ui_algo_continuous">Continuous</string>
+
+    <string name="ui_input_mc">Multiple Choice</string>
+    <string name="ui_input_kana_kb">Kana Table Keyboard</string>
+    <string name="ui_input_draw">Handwriting Draw</string>
+
+    <string name="ui_group_jlpt">JLPT</string>
+    <string name="ui_group_school">School Grade</string>
+    <string name="ui_group_heisig">Heisig (RTK)</string>
+    <string name="ui_group_maniette">Maniette</string>
+    <string name="ui_group_personal">Personal Lists</string>
+
+    <string name="ui_led_new">New</string>
+    <string name="ui_led_mastered">Mastered</string>
+    <string name="ui_led_learning">Learning</string>
+    <string name="ui_led_review">Review</string>
+    <string name="ui_led_priority">Priority</string>
+
+    <!-- Bootstrap -->
+    <string name="ui_boot_eyebrow">Obenkyo Reference Database</string>
+    <string name="ui_boot_checking">Verifying study library...</string>
+    <string name="ui_boot_extracting">Preparing Kanji, Vocab &amp; Tatoeba library...</string>
+    <string name="ui_boot_extracting_detail" formatted="false">Unpacking 2,494 Kanji, 16,725 words, and 10,676 stroke entries into private storage (%1$d%%).</string>
+    <string name="ui_boot_error">Database Setup Failed</string>
+    <string name="ui_boot_retry">Retry Extraction</string>
+
+    <!-- Home (Iteration 2 Action-First) -->
+    <string name="ui_greeting_morning">Good morning</string>
+    <string name="ui_greeting_afternoon">Good afternoon</string>
+    <string name="ui_greeting_evening">Good evening</string>
+    <string name="ui_home_eyebrow">Obenkyo · Japanese Workspace</string>
+    <string name="ui_home_title">Study Dashboard</string>
+    <string name="ui_home_search_hint">Search kanji, words, kana, grammar...</string>
+    <string name="ui_home_goal_progress" formatted="false">%1$d / %2$d today</string>
+    <string name="ui_home_hero_eyebrow_weak">Smart Review Ready</string>
+    <string name="ui_home_hero_eyebrow_daily">Daily Study</string>
+    <string name="ui_home_hero_eyebrow_done">Daily Goal Complete</string>
+    <string name="ui_home_hero_title_weak" formatted="false">%1$d weak items need a quick drill</string>
+    <string name="ui_home_hero_title_fresh">Start your 3-minute Japanese drill</string>
+    <string name="ui_home_hero_title_track" formatted="false">Continue %1$s</string>
+    <string name="ui_home_hero_title_done">Goal met · Keep exploring</string>
+    <string name="ui_home_hero_sub_weak" formatted="false">3-min adaptive review · Prioritizes %1$d items that need focus</string>
+    <string name="ui_home_hero_sub_fresh">Pick up a quick session matched to your level</string>
+    <string name="ui_home_hero_sub_today" formatted="false">%1$d / %2$d today · Stay steady with your active deck</string>
+    <string name="ui_home_hero_sub_done" formatted="false">%1$d items completed today · Browse courses or flashcards</string>
+    <string name="ui_home_hero_cta_drill">Drill Weak Items</string>
+    <string name="ui_home_hero_cta_start">Start Practice</string>
+    <string name="ui_home_hero_cta_bonus">Bonus Practice</string>
+    <string name="ui_home_wotd_eyebrow">Character of the Day</string>
+    <string name="ui_home_wotd_word_eyebrow">Word of the Day</string>
+    <string name="ui_home_wotd_flip_hint">Tap to flip</string>
+    <string name="ui_home_wotd_practice_similar">Practice similar</string>
+    <string name="ui_home_wotd_saved">Saved to Favorites</string>
+    <string name="ui_home_active_tracks">Active Tracks</string>
+    <string name="ui_home_see_all">See all</string>
+    <string name="ui_home_track_practiced" formatted="false">%1$d / %2$d practiced</string>
+    <string name="ui_home_quick_actions">Quick Actions</string>
+    <string name="ui_home_qa_flashcards">Flashcards</string>
+    <string name="ui_home_qa_quiz">Quick Quiz</string>
+    <string name="ui_home_qa_stroke">Stroke Practice</string>
+    <string name="ui_stat_kanji_mastered">Kanji Mastered</string>
+    <string name="ui_stat_kanji_sub" formatted="false">of %1$d total characters</string>
+    <string name="ui_stat_streak">Daily Streak</string>
+    <string name="ui_stat_streak_suffix">d</string>
+    <string name="ui_stat_today_sub" formatted="false">Today: %1$d/%2$d items</string>
+    <string name="ui_stat_accuracy">Accuracy</string>
+    <string name="ui_stat_no_sessions">No sessions logged yet</string>
+    <string name="ui_stat_sessions_sub" formatted="false">Across %1$d sessions</string>
+    <string name="ui_stat_due_weak">Due / Weak</string>
+    <string name="ui_stat_all_healthy">All reviewed items healthy</string>
+    <string name="ui_stat_tap_drill_weak">Tap to drill weak items</string>
+    <string name="ui_home_library_progress">Library Progress</string>
+    <string name="ui_home_total_mastery" formatted="false">%1$d%% Total Mastery</string>
+    <string name="ui_home_vocab_kana">Vocab &amp; Kana</string>
+    <string name="ui_home_sessions">Sessions</string>
+    <string name="ui_home_shortcuts">Quick Shortcuts</string>
+    <string name="ui_home_draw_test">Draw Test</string>
+    <string name="ui_home_tae_kim">Tae Kim</string>
+    <string name="ui_home_recent_sessions">Recent Sessions</string>
+    <string name="ui_session_items" formatted="false">%1$s · %2$d items</string>
+
+    <!-- Practice Launcher -->
+    <string name="ui_launcher_eyebrow">Practice Session</string>
+    <string name="ui_launcher_title">Configure Study Session</string>
+    <string name="ui_launcher_test_drill">Test Drill</string>
+    <string name="ui_launcher_subject">Subject</string>
+    <string name="ui_launcher_level_scope">Level Scope</string>
+    <string name="ui_launcher_input_mode">Input Mode</string>
+    <string name="ui_launcher_algorithm">Algorithm</string>
+    <string name="ui_launcher_question_count">Question Count</string>
+    <string name="ui_launcher_items_chip" formatted="false">%1$d items</string>
+    <string name="ui_launcher_open_deck">Open Flashcard Deck</string>
+    <string name="ui_launcher_start_drill" formatted="false">Start %1$d-Item Drill</string>
+
+    <!-- Courses (Iteration 2 Split) -->
+    <string name="ui_courses_eyebrow">Study Catalog</string>
+    <string name="ui_courses_title">Courses &amp; Library</string>
+    <string name="ui_courses_sub">Guided study tracks &amp; complete offline dictionary</string>
+    <string name="ui_courses_flashcard_deck">Flashcard Deck</string>
+    <string name="ui_courses_configure_test">Custom Quiz</string>
+    <string name="ui_courses_mastered_count" formatted="false">%1$d / %2$d mastered</string>
+    <string name="ui_courses_section_tracks">Study Tracks</string>
+    <string name="ui_courses_section_library">Reference Library</string>
+    <string name="ui_courses_search_inline">Search kanji, reading, or meaning...</string>
+    <string name="ui_courses_status_active">Active</string>
+    <string name="ui_courses_status_not_started">Not Started</string>
+    <string name="ui_courses_jlpt_title">JLPT Kanji Tracks</string>
+    <string name="ui_courses_jlpt_sub">Guided levels N5 through N1 · Tap to expand</string>
+    <string name="ui_courses_grammar_track_title">Core Grammar &amp; Particles</string>
+    <string name="ui_courses_grammar_track_sub" formatted="false">%1$d chapters + particle sentence drills</string>
+    <string name="ui_m1_eyebrow">Track 01 · Phonetics</string>
+    <string name="ui_m1_sub">46 basic syllabary charts, voiced sounds &amp; stroke drills</string>
+    <string name="ui_m2_eyebrow">Track 02 · Loanwords</string>
+    <string name="ui_m2_sub">Phonetic twin script for foreign words + stroke &amp; quiz drills</string>
+    <string name="ui_m3_eyebrow">Library 01 · Characters</string>
+    <string name="ui_m3_title">Kanji Dictionary</string>
+    <string name="ui_m3_sub">2,494 Kanji by JLPT, School Grade, Heisig RTK &amp; Maniette</string>
+    <string name="ui_m4_eyebrow">Library 02 · Lexicon</string>
+    <string name="ui_m4_title">Vocabulary Dictionary</string>
+    <string name="ui_m4_sub">16,725 words across JLPT N5 to N1 &amp; daily topics</string>
+    <string name="ui_m5_eyebrow">Track 04 · Syntax</string>
+    <string name="ui_m5_title">Particles &amp; Sentences</string>
+    <string name="ui_m5_sub">yo, no, ka, ga, wa, mo, to, o, de, ni sentence drills</string>
+    <string name="ui_m5_progress">Interactive fill-in exercises</string>
+    <string name="ui_m6_eyebrow">Library 03 · Reference</string>
+    <string name="ui_m6_title">Grammar Reference (Tae Kim)</string>
+    <string name="ui_m6_sub">Complete offline chapters &amp; examples</string>
+    <string name="ui_m6_progress" formatted="false">%1$d readable lessons</string>
+    <string name="ui_m7_eyebrow">Library 04 · Counting</string>
+    <string name="ui_m7_sub">Kanji/Kana numeral generator, euphonic forms &amp; time drills</string>
+    <string name="ui_m7_progress">Interactive composer + tests</string>
+    <string name="ui_courses_personal_lists_sub">Saved bookmarks and custom study decks</string>
+
+    <!-- Search & Lists -->
+    <string name="ui_search_placeholder">Kanji, SKIP (e.g. 4-1-4), Romaji, English...</string>
+    <string name="ui_search_all">All</string>
+    <string name="ui_search_intro_eyebrow">Offline Dictionary</string>
+    <string name="ui_search_intro_desc">Search across 2,494 Kanji, 16,725 words, Kana tables, and 61 grammar chapters.</string>
+    <string name="ui_search_empty" formatted="false">No matching entries found for "%1$s".</string>
+    <string name="ui_list_save_title" formatted="false">Save %1$s</string>
+    <string name="ui_list_save_to_title" formatted="false">Save %1$s to List</string>
+    <string name="ui_list_added" formatted="false">Added to %1$s</string>
+    <string name="ui_list_removed" formatted="false">Removed from %1$s</string>
+    <string name="ui_list_saved_status">Saved</string>
+    <string name="ui_list_add_status">Add</string>
+    <string name="ui_list_create_label">Create new list</string>
+    <string name="ui_list_create_save">Create &amp; Save</string>
+
+    <!-- Kana / Kanji / Vocab / Particles / Grammar / Numbers -->
+    <string name="ui_kana_eyebrow">Kana Syllabary</string>
+    <string name="ui_kana_gojuon">Gojuon (Basic)</string>
+    <string name="ui_kana_dakuten">Dakuten (Voiced)</string>
+    <string name="ui_kana_yoon">Yoon (Digraphs)</string>
+    <string name="ui_kana_practice_quiz">Practice Quiz</string>
+    <string name="ui_kana_guide_hira">Hiragana Stroke Guide</string>
+    <string name="ui_kana_guide_kata">Katakana Stroke Guide</string>
+    <string name="ui_kana_strokes_count" formatted="false">%1$d stroke(s)</string>
+    <string name="ui_kana_drill_btn" formatted="false">Drill %1$s</string>
+    <string name="ui_strokes_unavailable">Stroke order diagram unavailable for this variant character.</string>
+
+    <string name="ui_kanji_eyebrow">2,494 Bundled Characters</string>
+    <string name="ui_kanji_chars_count" formatted="false">%1$d chars</string>
+    <string name="ui_kanji_unlisted">Unlisted</string>
+    <string name="ui_kanji_secondary">Secondary</string>
+    <string name="ui_kanji_jinmeiyo">Jinmeiyo</string>
+    <string name="ui_kanji_grade" formatted="false">Grade %1$d</string>
+    <string name="ui_kanji_empty_personal">No personal Kanji lists yet. Open any Kanji card and tap Bookmark, or create one in Stats.</string>
+    <string name="ui_kanji_filter_hint">Filter in level by kanji, meaning, or SKIP</string>
+    <string name="ui_kanji_draw_quiz">Draw / Quiz</string>
+    <string name="ui_kanji_no_gloss">No gloss</string>
+    <string name="ui_kanji_loading" formatted="false">Loading Kanji %1$s...</string>
+    <string name="ui_kanji_practice_writing" formatted="false">Practice Writing %1$s</string>
+    <string name="ui_kanji_readings">Readings</string>
+    <string name="ui_kanji_on_kun_note">Onyomi (Kunyomi below)</string>
+    <string name="ui_kanji_no_on">No On readings listed</string>
+    <string name="ui_kanji_components">Components &amp; Radicals</string>
+    <string name="ui_kanji_ref_indices">Reference Indices</string>
+    <string name="ui_kanji_meaning_unavailable">Meaning unavailable</string>
+
+    <string name="ui_vocab_eyebrow">Japanese Lexicon · 16,725 Words</string>
+    <string name="ui_vocab_title">Vocabulary Explorer</string>
+    <string name="ui_vocab_words_count" formatted="false">%1$d words</string>
+    <string name="ui_vocab_general">General Vocabulary</string>
+    <string name="ui_vocab_filter_hint">Filter kanji, reading, or meaning...</string>
+    <string name="ui_vocab_drill">Vocab Drill</string>
+    <string name="ui_vocab_empty_personal">No words in personal lists yet. Tap the bookmark icon on any word card.</string>
+    <string name="ui_vocab_empty_filter">No words match filter.</string>
+
+    <string name="ui_particles_eyebrow">Particle Usage &amp; Tatoeba</string>
+    <string name="ui_particles_title">Japanese Particles</string>
+    <string name="ui_particles_selected">Selected Particle</string>
+    <string name="ui_particles_quick_check" formatted="false">Quick Check (%1$s): choose matching particle</string>
+    <string name="ui_particles_none">None</string>
+
+    <string name="ui_grammar_eyebrow">Tae Kim\'s Guide to Japanese</string>
+    <string name="ui_grammar_title">Grammar Chapters</string>
+    <string name="ui_grammar_filter_hint">Search chapter title (e.g. te-form, particles)...</string>
+    <string name="ui_grammar_reader_eyebrow">Grammar Reader</string>
+    <string name="ui_grammar_audio">Audio</string>
+    <string name="ui_grammar_stop">Stop</string>
+    <string name="ui_grammar_next">Next Chapter</string>
+
+    <string name="ui_numbers_eyebrow">Counting &amp; Clock</string>
+    <string name="ui_numbers_tab_composer">Composer</string>
+    <string name="ui_numbers_tab_clock">Clock</string>
+    <string name="ui_numbers_tab_table">Reference Table</string>
+    <string name="ui_numbers_quiz">Number Quiz</string>
+    <string name="ui_numbers_value" formatted="false">Value: %1$d</string>
+    <string name="ui_numbers_try_euphonic">Try Sound Changes</string>
+    <string name="ui_numbers_random">Random (0..99k)</string>
+    <string name="ui_numbers_hour" formatted="false">Hour: %1$d</string>
+    <string name="ui_numbers_minute" formatted="false">Minute: %1$d</string>
+    <string name="ui_numbers_irregular_time">Sample Irregular Time Readings (4/7/9 o\'clock, -ppun)</string>
+
+    <!-- Flashcard Deck -->
+    <string name="ui_deck_eyebrow" formatted="false">%1$s Deck</string>
+    <string name="ui_deck_progress" formatted="false">%1$d of %2$d</string>
+    <string name="ui_deck_loading">Loading flashcard deck...</string>
+    <string name="ui_deck_complete_eyebrow">Session Complete</string>
+    <string name="ui_deck_empty">No items in this deck</string>
+    <string name="ui_deck_finished">Deck Finished</string>
+    <string name="ui_deck_stats" formatted="false">%1$d Got It · %2$d Again (%3$d%% mastery pass)</string>
+    <string name="ui_deck_drill_missed" formatted="false">Drill %1$d Missed Cards</string>
+    <string name="ui_deck_badge_got_it">GOT IT</string>
+    <string name="ui_deck_badge_again">AGAIN</string>
+    <string name="ui_deck_got_it">Got It</string>
+    <string name="ui_deck_again">Again</string>
+    <string name="ui_deck_hint_back">Swipe or tap Again / Got It</string>
+    <string name="ui_deck_hint_front">Tap card to flip · Swipe to grade</string>
+    <string name="ui_deck_strokes">Strokes</string>
+    <string name="ui_deck_prefs_eyebrow">Deck Preferences</string>
+    <string name="ui_deck_prefs_title">Flashcard Options</string>
+    <string name="ui_deck_face_jp_first">Japanese -> Meaning</string>
+    <string name="ui_deck_face_meaning_first">Meaning -> Japanese</string>
+    <string name="ui_deck_show_romaji">Show Romaji hints</string>
+    <string name="ui_deck_sort_weak">Sort weakest items first</string>
+    <string name="ui_deck_reshuffle">Reshuffle Current Deck</string>
+
+    <!-- Active Test -->
+    <string name="ui_test_question" formatted="false">Question %1$d / %2$d</string>
+    <string name="ui_test_correct_count" formatted="false">%1$d/%2$d correct</string>
+    <string name="ui_test_preparing">Preparing weighted quiz questions...</string>
+    <string name="ui_test_complete">Quiz Complete</string>
+    <string name="ui_test_no_questions">No matching questions</string>
+    <string name="ui_test_score" formatted="false">Score: %1$d / %2$d (%3$d%%)</string>
+    <string name="ui_test_missed_note" formatted="false">Missed items queued for adaptive weighting: %1$s</string>
+    <string name="ui_test_drill_missed">Drill Missed Items in Flashcards</string>
+    <string name="ui_test_verify_strokes" formatted="false">Verify Strokes (%1$d/%2$d)</string>
+    <string name="ui_test_appeal">Accept My Drawing Anyway</string>
+    <string name="ui_test_kana_placeholder">Tap Kana keys below...</string>
+    <string name="ui_test_finish_save">Finish &amp; Save Session</string>
+    <string name="ui_test_next_q">Next Question</string>
+    <string name="ui_test_exit_title">Exit Practice Quiz?</string>
+    <string name="ui_test_exit_msg" formatted="false">Save %1$d/%2$d answered items to your study log before leaving?</string>
+    <string name="ui_test_save_exit">Save &amp; Exit</string>
+    <string name="ui_test_keep_going">Keep Going</string>
+    <string name="ui_test_verdict_perfect" formatted="false">Exact match! %1$s</string>
+    <string name="ui_test_verdict_order" formatted="false">Good shape, wrong stroke order (%1$s)</string>
+    <string name="ui_test_verdict_dir" formatted="false">Correct order, check stroke direction (%1$s)</string>
+    <string name="ui_test_verdict_count" formatted="false">Expected %1$d strokes, drew %2$d (%3$s)</string>
+    <string name="ui_test_verdict_shape" formatted="false">Shape did not match %1$s</string>
+
+    <!-- Stats (Iteration 2) -->
+    <string name="ui_progress_eyebrow">Analytics &amp; Decks</string>
+    <string name="ui_progress_title">Study Stats</string>
+    <string name="ui_progress_sub">Your offline study history &amp; mastery</string>
+    <string name="ui_stats_recovery_eyebrow">Adaptive Recovery</string>
+    <string name="ui_stats_recovery_title" formatted="false">Weak Items (%1$d)</string>
+    <string name="ui_stats_recovery_sub">Practice missed characters and words right now</string>
+    <string name="ui_stats_drill_now">Drill Now</string>
+    <string name="ui_stats_empty_chart_title">No study activity yet</string>
+    <string name="ui_stats_empty_chart_sub">Complete a quick 3-minute drill or flashcard session to start your chart.</string>
+    <string name="ui_stats_start_3min">Start a 3-min Session</string>
+    <string name="ui_progress_all_subjects">All Subjects</string>
+    <string name="ui_progress_answered_sub" formatted="false">%1$d items answered</string>
+    <string name="ui_progress_weak_sub" formatted="false">%1$d weak items due</string>
+    <string name="ui_progress_chart_eyebrow">Activity Chart</string>
+    <string name="ui_progress_chart_sub">Tap bars for daily breakdown</string>
+    <string name="ui_progress_chart_empty">No activity recorded in this period yet. Start any drill or flashcard deck to chart your sessions.</string>
+    <string name="ui_progress_chart_tooltip" formatted="false">%1$s: %2$d items (%3$d sessions, %4$d%% accuracy)</string>
+    <string name="ui_progress_cat_mastery">Category Mastery</string>
+    <string name="ui_progress_personal_lists">Personal Study Lists</string>
+    <string name="ui_progress_new">New</string>
+    <string name="ui_progress_lists_empty">Create custom Kanji or Vocabulary decks to focus weak items or textbook chapters.</string>
+    <string name="ui_progress_create_list">Create Study List</string>
+    <string name="ui_progress_new_list_title">New Study List</string>
+    <string name="ui_progress_list_name_label">List name</string>
+    <string name="ui_progress_rename_list_title">Rename List</string>
+    <string name="ui_progress_deck_kanji">Kanji Deck</string>
+    <string name="ui_progress_deck_vocab">Vocab Deck</string>
+
+    <!-- Settings (Iteration 2 Reorder + Diagnostics Accordion) -->
+    <string name="ui_settings_eyebrow">Preferences &amp; Data</string>
+    <string name="ui_settings_title">Settings</string>
+    <string name="ui_settings_sub">Study pace, appearance &amp; offline backups</string>
+    <string name="ui_settings_study_eyebrow">Study Preferences</string>
+    <string name="ui_settings_romaji_hints">Show Romaji reading hints</string>
+    <string name="ui_settings_help_eyebrow">Help &amp; Onboarding</string>
+    <string name="ui_settings_replay_tour">Replay Quick Tour</string>
+    <string name="ui_settings_replay_tour_sub">Highlights key workspace tools on the Home screen</string>
+    <string name="ui_settings_change_level">Change Starting Level</string>
+    <string name="ui_settings_level_updated">Starting level updated cleanly.</string>
+    <string name="ui_settings_diag_eyebrow">Advanced &amp; Diagnostics</string>
+    <string name="ui_settings_diag_title">Offline Library Health &amp; Storage</string>
+    <string name="ui_settings_diag_sub">Tap to inspect storage verification and table counts</string>
+    <string name="ui_settings_db_eyebrow">Database Integrity (Internal App Storage)</string>
+    <string name="ui_settings_db_verify">Verify</string>
+    <string name="ui_settings_db_verified">Verified</string>
+    <string name="ui_settings_db_reextract">Re-extract DB</string>
+    <string name="ui_settings_db_reextracted">Reference database re-extracted cleanly.</string>
+    <string name="ui_settings_appearance_eyebrow">Appearance &amp; Feedback</string>
+    <string name="ui_settings_theme_light">Warm Light</string>
+    <string name="ui_settings_theme_dark">Obsidian Dark</string>
+    <string name="ui_settings_theme_system">Follow System</string>
+    <string name="ui_settings_enable_motion">Enable motion &amp; transitions</string>
+    <string name="ui_settings_enable_haptics">Tactile haptics</string>
+    <string name="ui_settings_font_default">Japanese Font: System Default</string>
+    <string name="ui_settings_font_custom" formatted="false">Japanese Font: %1$s</string>
+    <string name="ui_settings_font_load">Load .ttf/.otf</string>
+    <string name="ui_settings_font_reset">Reset Font</string>
+    <string name="ui_settings_lang_eyebrow">App Language (Indonesia · English · 日本語)</string>
+    <string name="ui_settings_lang_gloss_note">Dictionary meanings fall back to bundled English/Japanese readings when unavailable in Indonesian.</string>
+    <string name="ui_settings_default_algo">Default Study Selection</string>
+    <string name="ui_settings_default_input">Default Test Input</string>
+    <string name="ui_settings_daily_goal">Daily Goal (Items / Day)</string>
+    <string name="ui_settings_backup_eyebrow">Backup &amp; Transfer (SAF)</string>
+    <string name="ui_settings_export">Export</string>
+    <string name="ui_settings_import">Import</string>
+    <string name="ui_settings_reset_weights">Reset Learning Weights</string>
+    <string name="ui_settings_reset_dialog_title">Reset Statistical Weights?</string>
+    <string name="ui_settings_reset_dialog_msg">All character and vocabulary mastery LEDs will return to unseen state. Personal lists stay intact.</string>
+    <string name="ui_settings_reset_confirm">Reset Weights</string>
+    <string name="ui_settings_reset_done">Learning weights reset cleanly.</string>
+    <string name="ui_settings_about_eyebrow">Credits &amp; Sources</string>
+    <string name="ui_settings_play_clip">Play Clip</string>
+    <string name="ui_settings_stop_clip">Stop Clip</string>
+    <string name="ui_credits_contributors_eyebrow">Contributors · v4.0 Modernization</string>
+    <string name="ui_credits_rhavans_role">GitHub @RhaVans · Project Lead &amp; Architecture</string>
+    <string name="ui_credits_hydro_role">Gemini (Gemini 4 Hydrogen) · AI Co-Developer, UI &amp; Motion</string>
+    <string name="ui_credits_author_eyebrow">Original Author</string>
+    <string name="ui_credits_atomusk_role">Atomusk · Creator of legacy Obenkyo (v3.x)</string>
+    <string name="ui_credits_sources_eyebrow">Open Data &amp; Creative Commons Sources</string>
+    <string name="ui_credits_src_kanjivg">Kanji stroke-order paths &amp; radical decomposition</string>
+    <string name="ui_credits_src_kanjidic">Kanji readings, stroke counts &amp; multilingual meanings</string>
+    <string name="ui_credits_src_edict">Japanese vocabulary corpus &amp; French glosses (JFrench)</string>
+    <string name="ui_credits_src_tatoeba">Example sentences &amp; particle usage drills</string>
+    <string name="ui_credits_src_taekim">Japanese grammar guide chapters (CC BY-NC-SA 3.0)</string>
+    <string name="ui_credits_src_tanos">JLPT N5–N1 kanji &amp; vocabulary classifications</string>
+    <!-- Collapsed Diagnostics Accordion Only -->
+    <string name="ui_db_healthy" formatted="false">Healthy · PRAGMA quick_check: %1$s</string>
+    <string name="ui_db_error" formatted="false">Error: %1$s</string>
+    <string name="ui_db_summary" formatted="false">INFO: %1$d Kanji · EDICT: %2$d words · KANJIVG: %3$d strokes · TATOEBA: %4$d sentences</string>
+
+    <!-- Onboarding & Spotlight Tour -->
+    <string name="ui_onb_welcome_title">Learn Japanese at your own pace, completely offline.</string>
+    <string name="ui_onb_welcome_body">2,494 Kanji with guided stroke order, 16,725 vocabulary words, interactive flashcards, and spaced-repetition drills—all offline.</string>
+    <string name="ui_onb_get_started">Get Started</string>
+    <string name="ui_onb_continue">Continue</string>
+    <string name="ui_onb_place_title">Where are you starting from?</string>
+    <string name="ui_onb_place_sub">We will tailor your first practice track and review cards.</string>
+    <string name="ui_onb_opt_hira_title">Complete Beginner</string>
+    <string name="ui_onb_opt_hira_sub">Start with Hiragana &amp; Katakana</string>
+    <string name="ui_onb_opt_n5_title">I Know Kana</string>
+    <string name="ui_onb_opt_n5_sub">Jump into JLPT N5 Kanji &amp; Words</string>
+    <string name="ui_onb_opt_n4_title">Returning / Intermediate</string>
+    <string name="ui_onb_opt_n4_sub">Continue from JLPT N4 Vocabulary &amp; Kanji</string>
+    <string name="ui_onb_pace_title">Set your daily goal</string>
+    <string name="ui_onb_pace_sub">Small daily wins build lasting recall. You can adjust this anytime.</string>
+    <string name="ui_onb_pace_casual">Casual · 10</string>
+    <string name="ui_onb_pace_steady">Steady · 20</string>
+    <string name="ui_onb_pace_focused">Focused · 40</string>
+    <string name="ui_onb_pace_items_hint" formatted="false">%1$d items / day</string>
+    <string name="ui_onb_trial_title">Let\'s try your first 3 cards</string>
+    <string name="ui_onb_trial_sub">Tap a card to reveal the reading, then rate your recall.</string>
+    <string name="ui_onb_trial_progress" formatted="false">Card %1$d of %2$d</string>
+    <string name="ui_onb_trial_flip_prompt">Tap to reveal meaning</string>
+    <string name="ui_onb_trial_flip_btn">Flip Card</string>
+    <string name="ui_onb_win_title">You\'re off to a great start!</string>
+    <string name="ui_onb_win_sub" formatted="false">Day 1 streak unlocked · %1$d/%2$d items studied today</string>
+    <string name="ui_onb_win_cta">Go to Home</string>
+    <string name="ui_tour_next">Next</string>
+    <string name="ui_tour_done">Done</string>
+    <string name="ui_tour_s1_title">Your Daily Smart Session</string>
+    <string name="ui_tour_s1_body">Tap here anytime for a quick drill tailored to your weak items and starting track.</string>
+    <string name="ui_tour_s2_title">Word &amp; Kanji of the Day</string>
+    <string name="ui_tour_s2_body">Tap to flip for readings and meaning, or bookmark favorites directly into a study list.</string>
+    <string name="ui_tour_s3_title">Browse Full Library</string>
+    <string name="ui_tour_s3_body">Explore structured tracks, 2,494 Kanji, full offline dictionary, grammar chapters, and stroke guides.</string>
+    <string name="ui_kana_twin_label" formatted="false">%1$s (%2$s) · Twin: %3$s</string>
+    <string name="ui_list_detail_eyebrow" formatted="false">%1$s Personal List</string>
+    <string name="ui_rename">Rename</string>
+    <string name="ui_delete">Delete</string>
+    <string name="ui_cat_kanji_jlpt" formatted="false">JLPT N%1$d Kanji</string>
+    <string name="ui_cat_vocab_jlpt" formatted="false">JLPT N%1$d Vocab</string>
+</resources>

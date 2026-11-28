@@ -1,0 +1,67 @@
+<body>
+<title>Verbos Transitivos e Intransitivos</title>
+<h1>¡Transitivo, no Travestido!</h1>
+<h2 id="part1">Verbos Transitivos e Intransitivos</h2>
+Algunos verbos japoneses presentan dos modalidades a las que se les denomina <i>verbos transitivos e intransitivos</i>.  La diferencia entre ambos verbos es que uno de ellos es una acción ejecutada por un agente activo, mientras que el otro es una acción que se produce sin agente directo. En español a veces se pueden expresar ambos tipos de acción mediante el mismo verbo: “La pelota se ha soltado” vs. “solté la pelota”  que en japonés sería:
+「<span title="ボール - pelota" class="popup">ボール</span>が<span title="おちる - ser soltada" class="popup">落<em>ちた</em></span>」 vs. 
+「<span title="ボール - pelota" class="popup">ボール</span>を<span title="おとす - soltar" class="popup">落<em>とした</em></span>」.
+Hay veces en que, al poner las frases en español, hay que utilizar verbos diferentes: "Poner en la caja" 
+(<span title="はこ - caja" class="popup">箱</span>に<span title="いれる - meter" class="popup">入れる</span>） vs. "Meterse en la caja" 
+（<span title="はこ - caja" class="popup">箱</span>に<span title="はいる - entrar" class="popup">入る</span>）. Son  diferencias idiomáticas.
+ Desde el punto de vista del japonés, los verbos transitivos e intransitivos tienen el mismo significado, solo que uno indica que 
+ alguien ejerce una acción directa sobre 
+la acción (objeto directo) mientras que el otro no. Aunque el saberse la terminología no es importante, sí  es útil saber cual es
+ cual para poder utilizar la partícula correcta en cada caso.
+
+<p>
+Como tanto el significado del verbo como el kanji son los mismos ¡podemos aprender dos verbos al precio de un solo kanji! Veamos una muestra de verbos transitivos e intransitivos.
+</p>
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Verbos transitivos e intransitivos</caption>
+<tr align="center"><td colspan="2"><b>Transitivo</b></td><td colspan="2"><b>Intransitivo</b></td></tr>
+
+<tr align="center"><td><span title="おとす - soltar" class="popup">落とす</span></td><td>soltar</td><td><span title="おちる - caerse" class="popup">落ちる</span></td><td>caerse</td></tr>
+
+<tr align="center"><td><span title="だす - sacar" class="popup">出す</span></td><td>sacar</td><td><span title="でる - salirse, marcharse" class="popup">出る</span></td><td> marcharse</td>
+</tr>
+
+<tr align="center"><td><span title="いれる - meter" class="popup">入れる</span></td>
+<td>poner</td>
+<td><span title="はいる - meterse" class="popup">入る</span></td><td>meterse</td></tr>
+
+<tr align="center"><td><span title="あける - abrir" class="popup">開ける</span></td><td>abrir</td><td><span title="あく - abrirse" class="popup">開く</span></td><td>abrirse</td></tr>
+
+<tr align="center"><td><span title="しめる - cerrar" class="popup">閉める</span></td><td>cerrar</td><td><span title="しまる - cerrarse" class="popup">閉まる</span></td><td>cerrarse</td></tr>
+
+<tr align="center"><td><span title="つける - encender" class="popup">付ける</span></td><td>encender</td><td><span title="つく - encenderse" class="popup">付く</span></td><td>encenderse</td></tr>
+
+<tr align="center"><td><span title="けす - apagar" class="popup">消す</span></td><td>apagar</td><td><span title="きえる - apagarse" class="popup">消える</span></td><td>apagarse</td></tr>
+
+<tr align="center"><td><span title="ぬく - sacar" class="popup">抜く</span></td><td>sacar</td><td><span title="ぬける - salirse" class="popup">抜ける</span></td><td>salirse</td></tr>
+</table>
+</center>
+
+<h2 id="part2">¡Cuidado con las partículas!</h2>
+Lo más importante de esta lección es aprender a utilizar la partícula correcta con el verbo correcto. Como, 
+desgraciadamente, el WWWJDIC no hace distinción entre los dos tipos de verbo, cuando nos  encontremos con  verbos nuevos nos va a 
+resultar difícil saber cual es cual, o si dicho verbo presenta las formas transitivo/intransitivo. Lo único que puedo aconsejar es 
+fijarse bien en las frases de ejemplo del [EX] link. Otra opción es  conseguir una lista completa de verbos transitivos/intransitivos 
+de alguna parte ¡y memorizarlos!
+
+<p>（１）　<span title="わたし - yo, yo mismo" class="popup">私</span>が<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em>を</em><span title="つける - encender" class="popup">付けた</span>。- Yo soy el que encendió las luces. 
+<br />（２）　<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em>が</em><span title="つく - encenderse" class="popup">付いた</span>。- Se encendieron las luces. 
+<br />（３）　<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em>を</em><span title="けす - borrar" class="popup">消す</span>。- Apaga las luces. 
+<br />（４）　<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em>が</em><span title="きえる - desaparecer" class="popup">消える</span>。- Las luces se apagan. 
+<br />（５）　<span title="だれ - quién" class="popup">誰</span>が<span title="まど - ventana" class="popup">窓</span><em>を</em><span title="あける - abrir" class="popup">開けた</span>？- ¿Quien ha abierto la ventana? 
+<br />（６）　<span title="どうして - por qué" class="popup">どうして</span><span title="まど - ventana" class="popup">窓</span><em>が</em><span title="あく - abrirse" class="popup">開いた</span>？- ¿Por qué se ha abierto la ventana?
+</p>
+
+<p>Lo que hay que recordar principalmente es que los verbos intransitivos <b>no pueden</b> tener  objeto directo. Las frases que vienen a continuación son gramaticalmente incorrectas. 
+<br />
+<br />（誤）　<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em><strike>を</strike></em><span title="つく - encenderse" class="popup">付いた</span>。- （「を」 habría que sustituirlo por 「が」 o 「は」）
+<br />（誤）　<span title="でんき - electricidad, luz (eléctrica)" class="popup">電気</span><em><strike>を</strike></em><span title="きえる - desaparecer" class="popup">消える</span>。- （「を」　habría que sustituirlo por 「が」 o 「は」） 
+<br />（誤）　<span title="どうして - por qué" class="popup">どうして</span><span title="まど - ventana" class="popup">窓</span><em><strike>を</strike></em><span title="あく - abrirse" class="popup">開いた</span>？- （「を」habría que sustituirlo por 「が」 o 「は」）</p>
+</body>

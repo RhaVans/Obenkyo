@@ -1,0 +1,127 @@
+<body>
+<title>Verbeihin liittyvät partikkelit （を、に、へ、で）</title>
+<h1>Partikkelien paluu</h1>
+<h2 id="part1">Verbien kanssa käytettävät partikkelit</h2>
+
+Tässä osiossa opitaan joitakin uusia, verbien käyttöön olennaisesti liittyviä partikkeleita. Yleisesti ottaen siis opitaan kuinka määritellään verbin suora objekti ja verbin tapahtumapaikka (joko fyysinen tai abstrakti).
+
+<h2 id="part2">Suoran objektin partikkeli 「を」</h2>
+Ensimmäinen opittava partikkeli on objekti partikkeli 「を」, koska sen käyttö on hyvin yksinkertaista. Tavu 「を」liitetään sanan loppuun merkitsemään, että sana on verbin suoran objekti. Tätä merkkiä ei oikeastaan käytetään mihinkään muuhun. Sen takia katakana vastinetta 「ヲ」 ei käytetä juuri koskaan, sillä partikkelit kirjoitetaan aina hiraganalla. Partikkelin 「を」 ääntämys on teknisesti ottaen / wo / mutta oikeassa puheessa se kuulostaa pelkältä tavulta / o /. Seuraavaksi muutama esimerkki suorasta objektista tosi toimissa.
+
+<p>（１）　<span title="さかな - kala" class="popup">魚</span><em>を</em><span title="たべる - syödä" class="popup">食べる</span>。- Syödä kalaa.<br/>
+（２）　<span title="ジュース - mehu" class="popup">ジュース</span><em>を</em><span title="のむ - juoda" class="popup">飲んだ</span>。- Joi mehua.
+</p>
+
+<p>Vaikka se aina ei näytäkään siltä suoralta objektilta, johon olemme tottuneet suomessa, myös paikat voivat olla liikettä kuvaavien verbien, kuten 「<span title="あるく - kävellä" class="popup">歩く</span>」 and 「<span title="はしる - juosta" class="popup">走る</span>」, suorana objektina. Liikeverbit suoritetaan kohden jotain paikka<i>a</i>. Kuten esimerkeistä tullaan huomaamaan, suomenkielisissä käännöksissä ei voida aina käyttää suoraa objektia johtuen suomen ja japanin erilaisista suoran objektin käsitteistä.</p>
+
+<p>（３）　<span title="まち - kaupunki" class="popup">街</span><em>を</em><span title="ぶらぶら - heilua edestakaisin, päämäärättömästi" class="popup">ぶらぶら</span><span title="あるく - kävellä" class="popup">歩く</span>。- Kävellä kaupunkia päämäärättömästi. (kävellä läpi kaupungin ilman päämäärää.)
+<br />
+（４）　<span title="こうそく - pika-, nopea" class="popup">高速</span><span title="どうろ - tie, reitti" class="popup">道路</span><em>を</em><span title="はしる - juosta" class="popup">走る</span>。 - Juosta pikatietä. (juosta pitkin pikatietä.)
+
+</p>
+
+<p>Kun 「<span title="する - tehdä" class="popup">する</span>」-verbiä käytetään substantiivin kanssa, on partikkelin 「を」 käyttö vapaaehtoista ja koko substantiivia [substantiivi+「<span title="する - tehdä" class="popup">する</span>」] voidaan käsitellä yhtenä verbinä. (Suom. huom. Tätä ilmiötä kutsutaan nimellä nominaaliverbi.)<br />
+（１）　<span title="まいにち - joka päivä" class="popup">毎日</span>、<span title="にほんご - japanin kieli" class="popup">日本語</span>を<em><span title="べんきょう - opiskelu" class="popup">勉強</span><span title="する - tehdä" class="popup">する</span></em>。- Opiskella japania joka päivä.<br />
+
+（２）　<span title="メールアドレス - sähköpostiosoite" class="popup">メールアドレス</span>を<em><span title="とうろく - rekisteröinti" class="popup">登録</span><span title="する - tehdä" class="popup">した</span></em>。- Rekisteröi sähköpostiosoitteen.</p>
+
+<h2 id="part3">Kohde partikkeli 「に」</h2>
+Partikkelin 「に」 avulla voidaan määrittää verbin kohde. Tämä eroaa partikkelista 「を」 siinä, että partikkeli 「を」 ilmaisee, että verbi tekee jotain suoralle objekti<i>lle</i>. Partikkeli 「に」 taas kertoo, että verbi tekee  jotain <i>kohti</i> sanaa, jota partikkeli 「に」 määrittää. Esimerkiksi minkä tahansa liikeverbin kohde määritetään partikkelilla 「に」.
+
+<p>（１）　ペッカは<span title="にほん - Japani" class="popup">日本</span><em>に</em><span title="いく - mennä" class="popup">行った</span>。- Mitä tulee Pekkaan, meni Japaniin. (Pekka meni Japaniin.)<br/>
+
+（２）　<span title="いえ - talo; うち - koti" class="popup">家</span><em>に</em><span title="かえる - palata, mennä kotiin" class="popup">帰らない</span>。- Ei mennä takaisin kotiin.<br />
+（３）　<span title="へや - huone" class="popup">部屋</span><em>に</em><span title="くる - tulla" class="popup">くる</span>。- Tuolla huoneeseen.
+</p>
+
+<p>Koska liike verbi 'tulla' ei kohdistu kohden jotain vaan se kertoo ennemmin mistä joku tulee, verbin käyttö partikkeli 「に」 kanssa tarkoittaa 'tulla johonkin'. Jos taasen halutaan sanoa 'tulla jostain', käytetään 「に」-partikkelin sijasta partikkelia 「から」 ( tarkoittaa 'lähtien, jostain saakka'). 「から」 muodostaa usein parin partikkelin 「まで」 kanssa, joka tarkoittaa '(johonkin) asti, saakka'.<br/>
+（１）　リーサは、<span title="フィンランド - Suomi" class="popup">フィンランド</span><em>から</em><span title="くる - to come" class="popup">きた</span>。 - Mitä tulee Liisaan, tuli Suomesta. (Liisa tuli Suomesta.)<br/>
+
+（２）　<span title="しゅくだい - läksyt" class="popup">宿題</span>を<span title="きょう - tänään, tämä päivä" class="popup">今日</span><em>から</em><span title="あした - huominen" class="popup">明日</span><em>まで</em><span title="する - tehdä" class="popup">する</span>。- Tehdä läksyjä tästä päivästä lähtien huomiseen saakka. (esim. [Minä] teen läksyjä tästä päivästä lähtien huomiseen asti.)</p>
+
+<p>Kohteen käsite japanissa on hyvin yleinen eikä se rajoitu pelkästään liikeverbeihin. Esimerkiksi objektin sijainti määritetään olemassa oloa kuvaavien verbien （<span title="ある - olla olemassa (eloton ja/tai liikkumaton asia)" class="popup">ある</span> and <span title="いる - olla olemassa (elollinen ja/tai liikkuva asia)" class="popup">いる</span>） kanssa kohdepartikkelia 「に」 käyttäen. Aika on myös yleinen kohde. Seuraavaksi muutamia esimerkkejä ei-liikeverbeistä ja niiden kohteista.</p>
+
+<p>（１）　<span title="ねこ - kissa" class="popup">猫</span>は<span title="へや - huone" class="popup">部屋</span><em>に</em><span title="いる - olla olemassa (elollinen ja/tai liikkuva asia)" class="popup">いる</span>。- Kissa on huoneessa.<br/>
+（２）　<span title="いす - tuoli" class="popup">椅子</span>が<span title="だいどころ - keittiö" class="popup">台所</span><em>に</em><span title="ある - olla olemassa (eloton ja/tai liikkumaton asia)" class="popup">あった</span>。- Tuoli oli keittiössä.<br/>
+
+（３）　<span title="いい - hyvä" class="popup">いい</span><span title="ともだち - ystävä" class="popup">友達</span><em>に</em><span title="あう - tavata" class="popup">会った</span>。- Tapasi hyvän ystävän.<br/>
+（４）　ユッシは<span title="いしゃ - lääkäri" class="popup">医者</span><em>に</em><span title="なる - tulla joksikin" class="popup">なる</span>。- Mitä tulee Jussiin, tulee lääkäriksi. (Jussista tulee lääkäri.)<br/>
+（５）　<span title="せんしゅう - viime viikko" class="popup">先週</span><em>に</em><span title="としょかん - kirjasto" class="popup">図書館</span><em>に</em><span title="いく - mennä" class="popup">行った</span>。- Meni kirjastoon viime viikolla.<br/>
+
+Älä unohda käyttää verbiä 「<span title="ある - olla olemassa (eloton ja/tai liikkumaton asia)" class="popup">ある</span>」 elottomien ja/tai liikkumattomien esineisiin, kuten tuoliin, viitatessa ja verbiä 「<span title="いる - olla olemassa (elollinen ja/tai liikkuva asia)" class="popup">いる</span>」 viitatessa elollisiin ja/tai liikkuviin olentoihin, kuten kissaan.
+</p>
+
+<p>Siinä, käyttääkö ajanimaisujen kanssa kohde partikkelia vai ei, on hienoinen ero.<br/>
+（１）　<span title="ともだち - ystävä" class="popup">友達</span>は、<span title="らいねん - seuraava vuosi" class="popup">来年</span>、<span title="にほん - Japani" class="popup">日本</span>に<span title="いく - mennä" class="popup">行く</span>。 - Ystävä menee ensi vuonna Japaniin.<br/>
+
+（２）　<span title="ともだち - friend" class="popup">友達</span>は、<span title="らいねん - next year" class="popup">来年</span><em>に</em><span title="にほん - Japan" class="popup">日本</span>に<span title="いく - to go" class="popup">行く</span>。 - Ensi vuonna, ystävä menee Japaniin.<br/>
+Kohdepartikkeli tekee ajanilmauksesta erityisen kohteen ja korostaa sitä, että ystävä Japaniin nimenomaan juuri silloin. Jos partikkelin jättää pois, ajanilmaisussa ei ole erityistä korostusta.</p>
+
+<h2 id="part4">Suunta partikkeli 「へ」</h2>
+「へ」 äännetään normaalisti / he /, mutta silloin kun sitä käytetään partikkelina, se äännetään aina / e / （え）. Pääasiallinen ero partikkelien 「に」 ja 「へ」 välillä on se, että 「に」 tekee kohteesta lopullisen, ennalta suunnitellun päämäärän (sekä fyysisen että abstraktin), mutta 「へ」 partikkelin avulla ilmaistaan taas sitä, että ollaan menossa päämäärän <i>suuntaan</i>. Tästä seuraten sitä voidaan käyttää ainoastaan niiden liikeverbien kanssa, jotka ilmaisevat suuntaa. Sitä käyttämällä ei voida antaa myöskään varmuutta siitä, että kohde, johon mennään, olisi lopullinen ja ennalta suunniteltu päämäärä, vain että ollaan suuntamassa kohti päämäärää. Toisin sanoen, 「に」-partikkeli tähtää ja tarttuu itse päämäärään kun taas 「へ」-partikkeli on perimmäisen päämäärän suhteen epätarkka. Jos esimerkiksi päätetään korvata 「に」 partikkelilla 「へ」 edellisen osan kolmessa ensimmäisessä esimerkissä, niiden sävy muuttuu hieman.
+
+
+<p>（１）　ペッカは<span title="にほん - Japani" class="popup">日本</span><em>へ</em><span title="いく - mennä" class="popup">行った</span>。- Pekka <em>suuntasi kohti</em> Japania.<br/>
+（２）　<span title="いえ - talo; うち - koti" class="popup">家</span><em>へ</em><span title="かえる - palata, mennä kotiin" class="popup">帰らない</span>。- Ei mennä takaisin kotia <em>kohti</em>.<br/>
+
+（３）　<span title="へや - huone" class="popup">部屋</span><em>へ</em><span title="くる - tulla" class="popup">くる</span>。- Tulla huonetta <em>kohti</em>.</p>
+
+<p>Huomaa, että partikkelia 「へ」ei voida käyttää niiden verbien kanssa, joihin ei liity fyysistä suuntaa. Esimerkiksi seuraava lause on väärin.<br/>
+（<span title="ご - virhe" class="popup">誤</span>）　<span title="いしゃ - lääkäri" class="popup">医者</span><em><strike>へ</strike></em><span title="なる - tulla" class="popup">なる</span>。- （Kieliopillisesti väärä versio lauseesta 「<span title="いしゃ - lääkäri" class="popup">医者</span>に<span title="なる - tulla joksikin" class="popup">なる</span>」.）
+
+</p>
+
+<p>Tämä ei tarkoita sitä, että 「へ」-partikkelia ei voisi käyttää abstrakteihin käsiteisiin suuntaamisessa. Itse asiassa johtuen tämän partikkelin epätarkasta suunnallisesta tarkoituksesta, patikkelia 「へ」 voidaan käyttää myös kun puhutaan tulevaisuuden tavoitteiden ja päämäärien suuntaan lähtemisestä.<br/>
+（１）　<span title="かち - voitto" class="popup">勝ち</span><em>へ</em><span title="むかう - kohdata, mennä kohti" class="popup">向かう</span>。 - Mennä kohti voittoa.</p>
+
+<h2 id="part5">Konteksti partikkeli 「で」</h2>
+「で」-partikkeli sallii sen kontekstin (eli asiayhteyden) määrittämisen, jossa tietty teko tapahtuu. Esimerkiksi jos henkilö söi kalaa, niin missä hän sitä söi? Jos henkilö meni kouluun, niin millä keinoilla hän sinne meni? Millä syöt keittoa? Kaikkiin näihin kysymyksiin vastataan 「で」-partikkelin avulla. Seuraavaksi joitakin esimerkkejä.
+
+<p>（１）　<span title="えいがかん - elokuvateatteri" class="popup">映画館</span><em>で</em><span title="みる - nähdä" class="popup">見た</span>。- Näki elokuvateatterissa.<br/>
+
+（２）　<span title="バス - bussi" class="popup">バス</span><em>で</em><span title="かえる - palata, mennä kotiin" class="popup">帰る</span>。- Mennä kotiin bussilla.<br/>
+（３）　<span title="レストラン - ravintola" class="popup">レストラン</span><em>で</em><span title="ひるごはん - lounas" class="popup">昼ご飯</span>を<span title="たべる - syödä" class="popup">食べた</span>。- Söi lounasta ravintolassa.</p>
+
+<p>Voi olla avuksi, jos ajattelee 「で」:n tarkoittavan "avulla". Tällä tapaa sama merkitys kääntyy tavallaan siten mikä sen merkitys alkukielisessäkin lauseessa on. Esimerkkien suomennokset olisivat siten: "Nähdä elokuvateatterin avulla", "Mennä kotiin bussin avulla" ja "Syödä lounasta ravintolan avulla".</p>
+
+<h3>「で」-partikkelin käyttäminen sanan 「<span title="なに - mikä" class="popup">何</span>」kanssa</h3>
+Sana "mikä" （<span title="なに - mikä" class="popup">何</span>） on melko ärsyttävä, koska se luetaan yleensä 「なに」, mutta riippuen käyttötilanteesta, se voidaan lukea myös 「なん」. Ja koska sana kirjoitetaan aina kanjilla, on mahdotonta erottaa kumpi lukutapa on oikea. Suosittelen pysyttelemään ääntämyksessä 「なに」 kunnes joku huomauttaa siitä milloin se täytyy sanoa 「なん」. 「で」-partikkela ennen sana luetaan 「なに」. (Siirrä hiiren osoitin sanan päälle tarkistaaksesi sen ääntämyksen.)<br/>
+（１）　<span title="なに - mikä" class="popup">何</span><em>で</em><span title="くる - tulla" class="popup">きた</span>？ - Minkä avulla tuli?<br/>
+（２）　<span title="バス - bussi" class="popup">バス</span><em>で</em><span title="くる - tulla" class="popup">きた</span>。 - Tuli bussin avulla.
+
+
+<p>Nyt sitten tuleekin sekaannusta aiheuttava kohta. Sanasta "miksi" on olemassa paljon useammin käytetty versio, kuin vähemmän puhekielinen sana 「<span title="どうして - miksi" class="popup">どうして</span>」tai painokkaampi 「<span title="なぜ - miksi" class="popup">なぜ</span>」. Myös tämä sana kirjoitetaan 「<span title="なんで - miksi" class="popup">何で</span>」, mutta se luetaan 「なんで」. Tämä on aivan oma sanansa eikä sillä ole mitään tekemistä 「で」 partikkelin kanssa.<br/>
+（１）　<em><span title="なんで - miksi" class="popup">何で</span></em><span title="くる - tulla" class="popup">きた</span>？ - Miksi tuli? (Miksi [sinä] tulit?)<br/>
+（２）　<span title="ひま - joutilas, olla luppoaikaa" class="popup">暇</span>だから。 - Koska on joutilas. (Koska [minulla] ei ole muutakaan tekemistä.)</p>
+
+<p>Tässä esiintyvä 「から」, joka tarkoittaa "koska", on taas eri kuin juuri opittu 「から」-partikkeli, ja se käsitellään myöhemmin <span title="4_04" class="link">yhdistetyt lauseet</span> osiossa. Jutun juju on se, että nämä kaksi lausetta kirjoitetaan samalla tavalla, mutta luetaan erilailla ja ne tarkoittavat aivan eri asioita. Ei kuitenkaan syytä huoleen. Tästä seuraa vähemmän sekaannuksia kuin voisi luulla, koska lukutapa on 95 %:ssa tapauksista jälkimmäinen vaihtoehto. Ja vaikka se olisikin tarkoitus sanoa 「なにで」, niin se selviää aivan varmasti kontektista. Jopa tämän lyhyen tekstipätkän perusteella voidaan vertaamalla vastausta kysymykseen sanoa kumpi lukutapa on kyseessä.</p>
+
+<h2 id="part6">Kun sijainti on teema</h2>
+Aika ajoin toiminnan tapahtumapaikka on myös lauseen teema. Teema-partikkelit （「は」 ja 「も」） on mahdollista liittää kolmeen sijaintia ilmaisevaan partikkeliin （「に」、「へ」 ja 「で」） silloin kun tapahtumapaikka on myös lauseen puheenaihe. Seuraavissa esimerkeissä nähdään kuinka sijainti voi tulla lauseen teemaksi.
+
+<h3>Esimerkki 1</h3>
+ペッカ：　<span title="がっこう - koulu" class="popup">学校</span>に<span title="いく - mennä" class="popup">行った</span>？- Meni(t)kö kouluun?<br/>
+
+リーサ：　<span title="いく - mennä" class="popup">行かなかった</span>。- Ei mennyt. (En mennyt.)<br/>
+ペッカ：　<span title="としょかん - kirjasto" class="popup">図書館</span><em>には</em>？ - Entä kirjastoon?<br/>
+リーサ：　<span title="としょかん - kirjasto" class="popup">図書館</span><em>にも</em><span title="いく - mennä" class="popup">行かなかった</span>。 - Ei mennyt kirjastoonkaan. (En mennyt kirjastoonkaan.)<br/>
+Tässä esimerkissä Pekka ottaa puheeksi uuden teeman (kirjasto), joten sijainnista tulee teema. Lause on itse asiassa lyhennetty versio lauseesta 「<span title="としょかん - kirjasto" class="popup">図書館</span>には<span title="いく - mennä" class="popup">行った</span>？」, minkä voi vahvistaa kontekstista.
+
+
+<h3>Esimerkki 2</h3>
+ペッカ：　<span title="どこ - missä" class="popup">どこ</span>で<span title="たべる - syödä" class="popup">食べる</span>？- Missä syödä?
+<br />リーサ：　<span title="イタリア - Italia" class="popup">イタリア</span><span title="レストラン - ravintola" class="popup">レストラン</span><em>では</em><span title="どう - kuinka, millainen" class="popup">どう</span>？ - Kuinka olisi italialainen ravintola?<br/>
+Pekka kysyy "missä söisimme?" ja Liisa ehdottaa italialaista ravintolaa. Lauseen "Kuinka olisi..." kaltaiset lauseet tuovat keskusteluun yleensä uuden teeman, koska henkilö ehdottaa jotain uutta. Tässä tapauksessa ehdotetaan sijaintia (ravintola), joten siitä tulee uusi teema.
+
+<h2 id="part7">Kun suora objekti on teema</h2>
+
+Suoran objektin partikkeli on siitä erilainen kuin sijaintiin liittyvät partikkelit, että sen kanssa ei voi käyttää samanaikaisesti muita partikkeleita. Esimerkiksi edellisen perusteella olisi voinut arvella, että voisi sanoa 「をは」, jos täytyisi ilmaista suoraa objektia, joka on myös teema, mutta tämä ei pidä paikkaansa. Teema voi olla suora objekti ilman 「を」-partikkeliakin. Toisin sanoa 「を」-partikkelin käyttö tällaisessa tilanteessa tekee lauseesta virheellisen.
+
+<p>（１）　<span title="にほんご - japanin kieli" class="popup">日本語</span><em>を</em><span title="ならう - oppia" class="popup">習う</span>。 - Oppia japania.<br/>
+（２）　<span title="にほんご - japanin kieli" class="popup">日本語</span><em>は</em>、<span title="ならう - oppia" class="popup">習う</span>。 - Mitä tulee japaniin, opin (sitä).</p>
+
+<p>Ethän tee seuraavanlaista virhettä.<br/>
+
+（<span title="ご - virhe" class="popup">誤</span>）　<span title="にほんご - japanin kieli" class="popup">日本語</span><em><strike>をは</strike></em>、<span title="ならう - oppia" class="popup">習う</span>。(Tämä ei ole oikein.)</p>
+
+</body>

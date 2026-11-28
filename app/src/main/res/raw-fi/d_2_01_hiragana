@@ -1,0 +1,162 @@
+<body>
+<title>Hiragana</title>
+<h1>ひらがな</h1>
+<h2 id="part1">Mitä hiragana on?</h2>
+<i>Hiragana</i>-merkit ovat japanin foneettiset perusakkoset. Ne käsittävät kaikki kielen äänteet. Siksi hiraganalla voi teoriassa kirjoittaa mitä tahansa. Koska japania kirjoitetaan kuitekin ilman välejä, on tuloksena tekstiä, josta on lähestulkoon mahdoton saada selvää.
+
+<p>Seuraavassa on hiragana-taulukko ja vastaavalta kuulostavat äänteet englanniksi*. Taulukkoa luetaan ylhäältä alas ja oikealta vasemmalle kuten suurinta osaa japaninkielisistä kirjoistakin. Japanin kielessä merkit muodostavien viivojen eli vetojen vetäminen oikeassa järjestyksessä on tärkeää, erityisesti kanjien kohdalla. Koska käsinkirjoitetut kirjaimet näyttävät hieman toisenlaisilta kuin koneella kirjoitetut (katso vaikka kuinka 'a' näyttää täysin erilaiselta koneella kirjoitettuna), kannattaa etsiä käsiisi nettisivu tai oppikirja, jossa neuvotaan kuinka merkit kirjoitetaan. Minun täytyy myös painottaa jokaisen tavun oikean ääntämistavan tärkeyttä. Koska jokainen sana japanissa koostuu näistä äänteistä, väärän ääntämistavan oppiminen voi vahingoittaa vakavasti ääntämisesi perustaa.</p>
+
+<p>* Suom. huom. Taulukon äänteet perustuvat Hepburn-latinisaatioon, joka pohjautuu konsonanttien osalta englantiin. Sen vuoksi on mainittava muutamia poikkeuksia suomen kielen ääntämiseen: taulukon 'y' ääntyy kuten suomen 'j', 'sh' vastaa suomen äännettä 'š', 'ch' vastaa äännettä 'tš' ja 'j' äännettä 'dž'. Äänteitä ei ole muutettu taulokkoon siitä syytä, että jos haluataan kirjoittaa japania tietokoneella, niin tekstin syöttämisessä on käytettävä taulukon mukaisia kirjainyhdistelmiä.</p>
+
+<center>
+
+<table border="1" cellpadding="8" class="bigger">
+
+<caption>Hiragana taulukko 1</caption>
+<tr align="center"><th> </th><th>a</th><th>i</th><th>u</th><th>e</th><th>o</th></tr>
+<tr align="center"><td> </td><td>あ</td><td>い</td><td>う</td><td>え</td><td>お</td></tr>
+<tr align="center"><td>k</td><td>か</td><td>き</td><td>く</td><td>け</td><td>こ</td></tr>
+<tr align="center"><td>s</td><td>さ</td><td>し<br /><span class="small">(shi)</span></td><td>す</td><td>せ</td><td>そ</td></tr>
+<tr align="center"><td>t</td><td>た</td><td>ち<br /><span class="small">(chi)</span></td><td>つ<br /><span class="small">(tsu)</span></td><td>て</td><td>と</td></tr>
+<tr align="center"><td>n</td><td>な</td><td>に</td><td>ぬ</td><td>ね</td><td>の</td></tr>
+<tr align="center"><td>h</td><td>は</td><td>ひ</td><td>ふ<br /><span class="small">(fu)</span></td><td>へ</td><td>ほ</td></tr>
+<tr align="center"><td>m</td><td>ま</td><td>み</td><td>む</td><td>め</td><td>も</td></tr>
+<tr align="center"><td>y</td><td>や</td><td class="empty"> </td><td>ゆ</td><td class="empty"> </td><td>よ</td></tr>
+<tr align="center"><td>r</td><td>ら</td><td>り</td><td>る</td><td>れ</td><td>ろ</td></tr>
+<tr align="center"><td>w</td><td>わ</td><td>ゐ*</td><td class="empty"> </td><td>ゑ*</td><td>を</td></tr>
+<tr align="center"><td>n</td> <td>ん</td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td></tr>
+</table>
+* = käytöstä poistunut
+</center>
+
+<p>Hiraganan oppiminen tai opettaminen ei ole vaikeaa ja tästä seurauksena netistä löytyykin useita hiraganaa käsitteleviä nettisivuja ja ilmaisia opiskeluohjelmia. Kehotan sinua menemään tässä välissä tälle <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">nettisivulle</a> kuuntelemaan jokaisen merkin ääntämisen. Merkitykselliset kohdat ovat tässä vaiheessa 2.1 ja 2.11. Ehdotan myös, että nauhoitat omaa puhettasi ja vertaat ääntämistäsi edellä mainittuihin näytteisiin ollaksesi varma oikeellisesta ääntämyksestäsi.</p>
+
+<p>Kun hiraganaa harjoitellaan kirjoittamaan käsin, tärkein muistettava asia on, että vetojärjärjestyksellä ja vetojen suunnalla on <em><b><u><i>väliä</i></u></b></em>. Siinäpä se, päälle päätteksi alleviivattuna, kursivoituna, lihavoituna ja korostettuna. Usko pois, tajuat sen viimeistään kun luet muiden kirjoittamia hätäisesti sutaistuja harakanvarpaita. Ainoa auttava asia on se, että kaikki kirjoittavat merkit samassa järjestyksessä, joten merkkien "virta" on suhteellisen tasainen. Suosittelen <u>erittäin vahvasti</u>, että aloittaessasi hiraganan opiskelun, kiinnität alusta asti tarkasti huomiota vetojärjestyksiin välttääksesi pahat tavat. Mene tälle
+<a href="http://www.geocities.com/Tokyo/Shrine/7047/hboth.htm">nettisivulle</a> nähdäksesi gif-animaatioita vetojärjestyksestä ja harjoittele oikeaa vetojärjestystä siellä.</p>
+
+<p>※ Ihan vaan sivuhuomautuksena: viime aikoihin asti vanhaa japanilaista 「いろは」-nimistä runoa on käytetty usein hiragana-merkkien järjestämisen pohjana. Runo sisältää joka ikisen hiragana-merkin paitsi tavua 「ん」, jota ei todennäköisesti ollut olemassa silloin kuin runo kirjoitettiin. Voit tutkia runoa <a href="http://fi.wikipedia.org/wiki/Iroha">tässä Wikipedian artikkelissa</a>. Kuten artikkelissa mainitaan, tätä järjestystä käytetään vielä nykyäänkin erilaisissa listoissa, joten tutkimiseen kannattaa varata hieman enemmän aikaa.</p>
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Tavuja 「し」、「ち」、「つ」 ja 「ん」 lukuun ottamatta, taulukosta näkyy kuinka jokainen merkki äännetään täsmäämällä ylärivissä olevan konsonantti sivulla olevaan vokaaliin. Esimerkiksi tavusta 「き」 tulee / ki / ja tavusta 「ゆ」 tulee / yu / ja niin edes päin.</li>
+
+<li>Mene tälle <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">nettisivulle</a> kuuntelemaan jokaisen merkin ääntäminen. Merkitykselliset kohdat ovat tässä vaiheessa 2.1 ja 2.11.</li>
+
+<li>Kuten varmasti huomasit, kaikki äänteet eivät vastaa suomen konsonanttijärjestelmää. Kuten taulukkoon on kirjoitettu, 「ち」 äännetää "chi" (eli suomalaisittain "tši") ja 「つ」 äännetään "tsu".</li>
+
+<li>Äänne / r / tai / l / kuulostaa varsin erilaiselta kuin mikään suomen äänne. Se on kielen pyöräytyksestä ja kielen kitalakeen osumisen synnyttämästä iskustä muodostuva äänne. Kiinnitä erityistä huomiota koko / r /-sarakkeeseen.</li>
+
+<li>Kiinnitä erityistä huomiota äänteiden / tsu / and / su / välisiin eroihin.</li>
+
+<li>Merkki 「ん」 on erikoinen merkki, koska sitä käytetään harvoin yksinään ja siihen ei liity vokaaliäännettä. Se liitetään muihin merkkeihin tuottamaan äänne / n /. Esimerkiksi yhdistelmästä 「かん」 tulee 'kan' tavun 'ka' sijasta, yhdistelmästä 「まん」 tulee 'man' tavun 'ma' sijasta, ja niin eespäin pois.</li>
+
+<li><u>Merkkien oikea vetojärjestys ja -suunta on opittava!</u> Mene tälle
+<a href="http://www.geocities.com/Tokyo/Shrine/7047/hboth.htm">nettisivulle</a> opettelemaan.</li>
+
+</ol>
+</div>
+
+<h2 id="part2">Sameat äänteet</h2>
+Kun kaikki hiraga-merkit on opittu, kaikki merkit ovat tiedossa mutta kaikki äänteet eivät. On olemassa vielä viisi mahdollista konsonanttiäännettä, jotka muodostetaan liittämällä tavun perään kaksi lyhyttä, sitaattimerkkien kaltaista viivaa, joita kutsutaan nimellä <i>dakuten</i> （濁点） tai pieni, astemerkin näköinen ympyrä, jota kutsutaan nimellä <i>handakuten</i> （半濁点）. Nämä merkit luovat "samean" tai vähemmän terävän version konsonantista (teknisesti tätä kutsutaan soinnilliseksi konsonantiksi tai nimellä 「濁り」, joka kirjaimellisesti tarkoittaa samentua).
+
+<p>Kaikki mahdolliset sameiden äänteiden yhdistelmät on annettu alapuolella olevassa taulukossa.</p>
+
+<center>
+<table border="1" cellpadding="8" class="bigger">
+
+<caption>Sameat konsonanttiäänteet</caption>
+<tr align="center"><th> </th> <th>a</th> <th>i</th> <th>u</th> <th>e</th><th>o</th></tr>
+<tr align="center"><th>g</th><td>が</td><td>ぎ</td><td>ぐ</td><td>ご</td> <th>o</th></tr>
+<tr align="center"><th>z</th><td>ざ</td><td>じ<br /><span class="small">(ji)</span></td><td>ず</td><td>ぜ</td> <td>げ</td><td>ぞ</td></tr>
+<tr align="center"><th>d</th><td>だ</td><td>ぢ<br /><span class="small">(ji)</span></td><td>づ<br/><span class="small">(dzu)</span></td><td>で</td><td>ど</td></tr>
+<tr align="center"><th>b</th><td>ば</td><td>び</td><td>ぶ</td><td>べ</td><td>ぼ</td></tr>
+<tr align="center"><th>p</th><td>ぱ</td><td>ぴ</td><td>ぷ</td><td>ぺ</td><td>ぽ</td></tr>
+</table>
+</center>
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Mene taas tälle <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">nettisivulle</a> kuuntelemaan jokaisen näiden uuden merkin ääntäminen. Olennaiset kohdat ovat osioiden 2.2, 2.3, 2.4, ja 2.6. lopussa.</li>
+<li>Huomaa, että tavu 「ぢ」 kuulostaa oikeastaan täysin samalta kuin tavu 「じ」 ja molemmat äännetään / ji / (suomalaisen ääntämyksen mukaan / dži /), kun taas 「づ」 äännetään / dzu /.</li>
+</ol>
+</div>
+
+<h2 id="part3">Pienet 「や」、「ゆ」 ja 「よ」</h2>
+Konsonantit on mahdollista yhdistää äänteisiin / ya / yu / yo / (suomen ääntämyksen mukaan / ja / ju / jo /) liittämällä tavun [konsonantti+i] perään pieni 「や」、「ゆ」 tai 「よ」.
+
+<center>
+<table border="1" cellpadding="8" class="bigger">
+<caption>Kaikki mahdolliset pikku や、ゆ ja よ yhdistelmät</caption>
+<tr align="center"><th> </th><th>ya</th><th>yu</th><th>yo</th></tr>
+<tr align="center"><th>k</th><td>きゃ</td><td>きゅ</td><td>きょ</td></tr>
+<tr align="center"><th>s</th><td>しゃ</td><td>しゅ</td><td>しょ</td></tr>
+<tr align="center"><th>c</th><td>ちゃ</td><td>ちゅ</td><td>ちょ</td></tr>
+<tr align="center"><th>n</th><td>にゃ</td><td>にゅ</td><td>にょ</td></tr>
+<tr align="center"><th>h</th><td>ひゃ</td><td>ひゅ</td><td>ひょ</td></tr>
+<tr align="center"><th>m</th><td>みゃ</td><td>みゅ</td><td>みょ</td></tr>
+<tr align="center"><th>r</th><td>りゃ</td><td>りゅ</td><td>りょ</td></tr>
+<tr align="center"><th>g</th><td>ぎゃ</td><td>ぎゅ</td><td>ぎょ</td></tr>
+<tr align="center"><th>j</th><td>じゃ</td><td>じゅ</td><td>じょ</td></tr>
+<tr align="center"><th>b</th><td>びゃ</td><td>びゅ</td><td>びょ</td></tr>
+<tr align="center"><th>p</th><td>ぴゃ</td><td>ぴゅ</td><td>ぴょ</td></tr>
+</table>
+</center>
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Yläpuolella oleva taulukko on samanlainen kuin aikaisemmatkin. Täsmää yläreunan konsonantit oikean reunan tavuihin. Esimerkiksi きゃ = / kya / (suomalaisen ääntämyksen mukaan / kja /).</li>
+<li>Mene taas tälle <a href="http://www.sf.airnet.ne.jp/~ts/japanese/double.html">nettisivulle</a> kuuntelemaan näiden uusien äänteiden ääntämykset. Sivujen tekijä on päättänyt ottaa mukaan tavut 「ぢゃ」、「ぢゅ」 ja 「ぢょ」 mutta näitä yhdistelmiä ei käytetä oikeastaan koskaan. Sen sijaan käytetään tavuja 「じゃ」、「じゅ」 ja 「じょ」.</li>
+<li>Huomaa myös se, että koska 「じ」 äännetään / ji / (suomalaisen ääntämyksen mukaan / dži / ), kaikki pikku 「や」、「ゆ」、「よ」 äänteet pohjautuvat myös siihen, nimittäin / jya / jyu / jyo / (suomalaisen ääntämyksen mukaan / džja / džju / džjo / ).</li>
+<li>Sama pätee myös tavuun 「ち」, josta tulee / cha / chu / cho / (suomalaisen ääntämyksen mukaan / tšja / tšju / tšjo /) ja tavuun 「し」, josta tulee / sha / shu / sho / (suomalaisen ääntämyksen mukaan / šja / šju / šjo / ). (Vaikka todennäköisesti niiden voidaan ajatella olevan / sya / syu / syo /. (suomalaisen ääntämyksen mukaan / sja / sju / sjo /))</li>
+
+</ol>
+
+</div>
+
+
+<h2 id="part4">Pikku 「つ」</h2>
+Pieni 「つ」-tavu laitetaan kahden merkin väliin kahdentamaan jälkimmäisen tavun konsonanttiäänne. Varsinaisesti pikku 「つ」 ei merkitse kaksoiskonsonattia vaan ns. katkoäännettä, joka tosin vastaa täysin kaksoiskonsonanttia tässä käytössä. Esimerkiksi, jos pikku 「つ」 laitetaan tavujen 「び」 ja 「く」 väliin ja saadaan 「びっく」, / k /-konsonantti kahdentuu ja tuloksena on "bikku". Samanlailla, 「はっぱ」:sta tulee "happa", 「ろっく」:sta tulee "rokku" jne jne. Olen tehnyt yksinkertaisen
+<span title="motomotto" class="mp3">mp3-tiedoston</span> valaistakseni sanojen 「もと」 ja 「もっと」 välistä ääntämiseroa. Ja jos mietit asiaa, niin todettakoon vielä, että kyllä, molemmat ovat oikeita sanoja ja ne tarkoittavat eri asioita. (Suom. huom. Tämän asian ei luulisi tuottavan suomalaisille kovin suurta päänvaivaa, onhan omassa kielessämmekin samanlaisia kaksoiskonsonantteja, vertaa vaikkapa sanoja "kuka" ja "kukka".)
+
+<div class="sumbox">
+<span class="summary">Huomautukset</span>
+<ol>
+<li>Pikku 「つ」-tavua käytetään kahdentamaan sen jälkeen tuleva konsonantti, esim. 「がっき」 = "ga<em>k</em>ki".</li>
+
+<li>Lataa tämä <span title="motomotto" class="mp3">mp3-tiedosto</span> kuullaksesi eron sanojen 「もと」 ja 「もっと」 välillä.</li>
+<li>Pidä huolta etta kahdennat oikein konsonantin useampi tavuisissa sanoissa (konsonantin, joka tulee っ:n jälkeen).</li>
+</ol>
+</div>
+
+
+<h2 id="part5">Pitkä vokaaliäänne</h2>
+Huh! Melkein valmista. Tässä viimeissä osassa käymme läpi pitkää vokaaliäännettä. Vokaalin voi pidentää lisäämällä sen perään joko tavun 「あ」、「い」 tai 「う」.
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Pitkä vokaaliäänne</caption>
+
+<tr align="center"><td><b>Vokaali</b></td><td><b>Pidennetään tavulla</b></td></tr>
+
+<tr align="center"><td>/ a /</td><td>あ</td></tr>
+
+<tr align="center"><td>/ i / e /</td><td>い</td></tr>
+
+<tr align="center"><td>/ u / o /</td><td>う</td></tr>
+
+</table>
+
+</center>
+
+<p>Jos esimerkiksi tavusta 「か」 halutaan luoda pitkä vokaali, lisätään sen perään 「あ」 ja saadan lopputulokseksi 「かあ」. Muita esimerkkejä ovat: 「き → きい」, 「く → くう」, 「け → けい」, 「こ → こう」, 「さ → さあ」 ja niin edelleen.</p>
+
+Lisäksi kun vokaalia / e / seuraa vokaali 「い」, pidetään sitä yleensä pitkänä vokaalina, mutta se on oikeasti epäselvä / e /- ja / i /-äänteiden yhtymä. Toisin sanoen se äännetään pelkkänä pitkänä / e /-tavuna, kuten sanassa "t<em>ee</em>".
+
+<p>Pitkät vokaalit ovat yhtä tärkeitä kuin suomen kielessäkin, joten pidä huolta siitä, että äännät lyhyet vokaalit lyhyinä ja pitkät pitkinä. Muutoin saatat sanoa vaikkapa sanan "täällä" （ここ） sanan "lukio" （こうこう） sijasta tai "keski-ikäinen rouva" （おばさん） sanan "isoäiti" （おばあさん） sijaan!
+</p>
+
+<p>On kuitenkin harvoja poikkeuksia, jolloin tavu / e / pidennetään lisäämällä 「え」 tai tavu / o / pidennetään lisäämällä 「お」. Joitakin esimerkkejä tästä ovat 「おねえさん」、「おおい」 ja 「おおきい」. Kiinnitä erityistä huomiota näihin poikkeuksiin, mutta älä huoli, niitä ei ole paljon.</p>
+</body>

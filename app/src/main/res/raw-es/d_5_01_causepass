@@ -1,0 +1,370 @@
+<body>
+<title>Verbos Causativos y Pasivos</title><h1>Causa ser Pasivo</h1>
+<h2 id="part1">Verbos Causativos y Pasivos</h2>
+Ahora vamos a estudiar los dos últimos tipos de conjugación  de los verbos: las formas causativas y pasivas.  Aunque 
+hay muchas razones para tratar este tema en la sección de Gramática Esencial, he decidido ponerla como lección
+ primera de esta sección porque: 1) La sección de gramática esencial se estaba volviendo realmente larga, 2)
+Las formas Causativa y pasiva no se usan tan frecuentemente como otras formas verbales.  Estas dos conjugaciones verbales se suelen 
+tratar juntas debido a la tristemente famosa combinación causativa-pasiva.  Vamos a ver ahora qué son todas estas cosas 
+y cómo se utilizan.
+<h2 id="part2">Verbos Causativos</h2>
+La forma causativa de los verbos se usa para referir una acción que alguien hace que ocurra.  Este verbo se suele usar en el 
+contexto de hacer a alguien hacer algo.  Lo que de verdad confunde de la forma causativa es que también puede querer decir 
+<i>dejar</i> a alguien hacer algo.  O a lo mejor es un verbo diferente con exactamente las mismas reglas de 
+conjugación.  Sea cual sea el caso, un verbo en forma causativa puede significar tanto hacer que alguien haga algo como dejar a 
+alguien hacer algo. 
+La  buena  noticia es  que cuando se usa la forma causativa con  「<span title="あげる - dar, levantar" class="popup">あげる</span>」
+y 「<span title="くれる - dar" class="popup">くれる</span>」, casi siempre significa "dejar a alguien hacer". Lo sorprendente es que, 
+una vez que uno se acostumbra a ello,  resulta claro el significado que tiene en cada caso.
+<p>（１）　<span title="ぜんぶ - todo" class="popup">全部</span><em><span title="たべる - comer" class="popup">食べさせた</span></em>。- <em>
+Hacer/Dejar</em> (a alguien) comérselo todo.
+<br />
+（２）　<span title="ぜんぶ - todo" class="popup">全部</span><em><span title="たべる - comer" class="popup">食べさせて</span><span title="くれる - dar" class="popup">くれた</span></em>。- <em>Dejar </em>(a alguien) comérselo todo.
+</p>
+
+
+
+
+<div class="sumbox">
+<span class="summary">Reglas de Conjugación del Causativo</span>
+<br />
+Aquí tienes las reglas para formar la forma causativa de los verbos.  Todos los verbos causativos se convierten en verbos -ru.
+<ul>
+<li><b>verbos -ru</b> - Quitar 「る」 y añadir 「させる」.</li>
+<li><b>verbos -u</b> - Se cambia el último carácter, como se hacía en el caso de los <span title="3_05" class="link">verbos negativos </span> pero se añade 「せる」
+en lugar de 「ない」.</li>
+<li><b>Excepciones</b> - 「<span title="する - hacer" class="popup">する</span>」 se transforma en 「<span title="する - hacer" class="popup">させる</span>」 y 「<span title="くる - llegar" class="popup">くる</span>」 en 「<span title="くる - llegar" class="popup">こさせる</span>」.</li>
+</ul>
+</div>
+
+<center>
+<table border="1" cellpadding="5">
+<caption>
+Ejemplos de verbos -ru
+</caption>
+<tr align="center"><th>Forma de diccionario</th><th>Causativa</th></tr>
+<tr align="center"><td><span title="たべる - comer" class="popup">食べ<em>る</em></span></td><td><span title="たべる - comer" class="popup">食べ<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="きる - llevar puesto" class="popup">着<em>る</em></span></td><td><span title="きる - llevar puesto" class="popup">着<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="しんじる - creer" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - creer" class="popup">信じ<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="ねる - dormir" class="popup">寝<em>る</em></span></td><td><span title="ねる - dormir" class="popup">寝<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="おきる - levantarse" class="popup">起き<em>る</em></span></td><td><span title="おきる - levantarse" class="popup">起き<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="でる - salir" class="popup">出<em>る</em></span></td><td><span title="でる - salir" class="popup">出<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="かける - estar colgado" class="popup">掛け<em>る</em></span></td><td><span title="かける - estar colgado" class="popup">掛け<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="すてる - lanzar" class="popup">捨て<em>る</em></span></td><td><span title="すてる - lanzar" class="popup">捨て<em>させる</em></span></td></tr>
+<tr align="center"><td><span title="しらべる - investigar" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - investigar" class="popup">調べ<em>させる</em></span></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>
+Ejemplos de verbos -u
+</caption>
+<tr align="center"><th>Forma de diccionario</th>
+<th>Causativa</th>
+<th>ローマ字</th><th>ローマ字 (Caus.)</th></tr>
+<tr align="center"><td><span title="はなす - hablar" class="popup">話<em>す</em></span></td><td><span title="はなす - hablar" class="popup">話<em>させる</em></span></td>
+<td>hanas<em>u</em></td><td>hanas<em>aseru</em></td></tr>
+<tr align="center"><td><span title="きく - escuchar, preguntar" class="popup">聞<em>く</em></span></td><td><span title="きく - escuchar, preguntar" class="popup">聞<em>かせる</em></span></td>
+<td>kik<em>u</em></td><td>kik<em>aseru</em></td></tr>
+<tr align="center"><td><span title="およぐ - nadar" class="popup">泳<em>ぐ</em></span></td><td><span title="およぐ - to swim" class="popup">泳<em>がせる</em></span></td>
+<td>oyog<em>u</em></td><td>oyog<em>aseru</em></td></tr>
+<tr align="center"><td><span title="あそぶ - jugar" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - jugar" class="popup">遊<em>ばせる</em></span></td>
+<td>asob<em>u</em></td><td>asob<em>aseru</em></td></tr>
+<tr align="center"><td><span title="まつ - esperar" class="popup">待<em>つ</em></span></td><td><span title="まつ - esperar" class="popup">待<em>たせる</em></span></td>
+<td>mat<em>u</em></td><td>mat<em>aseru</em></td></tr>
+<tr align="center"><td><span title="のむ - beber" class="popup">飲<em>む</em></span></td><td><span title="のむ - beber" class="popup">飲<em>ませる</em></span></td>
+<td>nom<em>u</em></td><td>nom<em>aseru</em></td></tr>
+<tr align="center"><td><span title="なおる - arreglarse" class="popup">直<em>る</em></span></td><td><span title="なおる - arreglarse" class="popup">直<em>らせる</em></span></td>
+<td>naor<em>u</em></td><td>naor<em>aseru</em></td></tr>
+<tr align="center"><td><span title="しぬ - morir" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - morir" class="popup">死<em>なせる</em></span></td>
+<td>shin<em>u</em></td><td>shin<em>aseru</em></td></tr>
+<tr align="center"><td><span title="かう - comprar" class="popup">買<em>う</em></span></td><td><span title="かう - comprar" class="popup">買<em><u></u>わせる</em></span></td>
+<td>ka<em>u</em></td><td>ka<em>waseru</em></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>
+Excepciones
+</caption>
+<tr align="center">
+  <th>Positiva</th>
+  <th>Causativa</th>
+</tr>
+<tr align="center"><td><span title="する - hacer" class="popup">する</span></td><td><span title="する - hacer" class="popup">させる</span></td></tr>
+<tr align="center"><td><span title="くる - llegar" class="popup">くる</span></td><td><span title="くる - llegar" class="popup">こさせる</span></td></tr>
+</table>
+
+</center>
+
+<h3>Ejemplos</h3>
+Aquí tienes algunos ejemplos de verbos en forma causativa.  Normalmente el contexto nos informará del  significado, pero  nosotros vamos a considerar que si el verbo va con  「<span title="あげる - dar, criar" class="popup">あげる</span>」 o 「<span title="くれる - dar" class="popup">くれる</span>」（<span title="ください - por favor, da; por favor, haz" class="popup">ください</span>） significa "<u>dejar</u> que alguien haga algo"
+y en caso contrario significa "<u>hacer</u> que alguien haga algo".
+
+<p>
+（１）　<span title="せんせい - profesor" class="popup">先生</span>が<span title="がくせい - estudiante" class="popup">学生</span>に<span title="しゅくだい - deberes" class="popup">宿題</span>を<span title="たくさん - mucho" class="popup">たくさん</span><em><span title="する - hacer" class="popup">させた</span></em>。
+<br />
+- El profesor hizo  a los estudiantes  hacer montones de deberes.
+</p>
+
+<p>
+（２）　<span title="せんせい - profesor" class="popup">先生</span>が<span title="しつもん - pregunta" class="popup">質問</span>を<span title="たくさん - mucho" class="popup">たくさん</span><em><span title="きく - escuchar, preguntar" class="popup">聞かせて</span><span title="くれる - dar" class="popup">くれた</span></em>。
+<br />
+- El profesor dejó  [a alguien] hacer montones de preguntas.
+</p>
+<p>
+（３）　<span title="きょう - hoy" class="popup">今日</span>は<span title="しごと - work" class="popup">仕事</span>を<em><span title="やすむ - descansar" class="popup">休ませて</span><span title="ください - por favor, da; por favor, haz" class="popup">ください</span></em>。
+<br />
+- Por favor, deja que descanse de trabajar hoy. (Por favor, deja que hoy me tome el día libre)</p>
+<p>
+（４）　<span title="その - eso" class="popup">その</span><span title="ぶちょう - encargado de sección" class="popup">部長</span>は、<span title="いい - bueno" class="popup">よく</span><span title="ちょうじかん - largo periodo de tiempo" class="popup">長時間</span><em><span title="はたらく - trabajar" class="popup">働かせる</span></em>。
+<br />
+- Ese encargado  a menudo hace que  [la gente] trabaje muchas horas.
+</p>
+
+<p>Cuando se pide permiso para dejar a alguien hacer algo es más habitual utilizar la fórmula  <span title="4_09" class="link">「～ても<span title="いい - bueno" class="popup">いい</span>」</span>.
+</p>
+
+<p>
+（１）　<span title="トイレ - servivios, aseos" class="popup">トイレ</span>に<em><span title="いく - ir" class="popup">行かせて</span><span title="くれる - dar" class="popup">くれます</span></em>か。
+<br />
+- ¿Me dejas  ir al baño? (suena como si se tratase de un prisionero, incluso en español)</p>
+
+<p>
+（２）　<span title="トイレ - servivios, aseos" class="popup">トイレ</span>に<em><span title="いく - ir" class="popup">行って</span>も<span title="いい - bueno" class="popup">いい</span></em>ですか。
+<br />
+- ¿Puedo ir al baño? (aquí todo normal)
+</p>
+
+
+<h3>Una alternativa más corta  </h3>
+Hay una versión más corta de la forma causativa, de la que voy a hablar para tratar todo lo relacionado con este tema. Sin embargo, puesto que esta versión se usa sobre todo en el argot más cerrado, puedes saltarte esta sección hasta que te hayas familiarizado con la forma regular. Los libros no suelen ocuparse de   esta modalidad de la forma causativa.
+
+<p>
+La diferencia principal de esta modalidad es que todos los verbos pasan a ser verbos -u con la terminación 「す」. Por lo tanto, el verbo resultante se conjugaría como cualquier otro verbo -u  terminado en   「す」, como  「<span title="はなす - to talk" class="popup">話す</span>」 o 「<span title="さす - to point" class="popup">指す</span>」.
+La primera parte de la conjugación es la misma que la de la forma causativa original, la diferencia es que,  en el caso de los verbos -ru,  en lugar de añadir 「させる」 se añade 「さす」 y en el caso de los verbos -u  en lugar de  「せる」 se añade 「す」. Como resultado, todos los verbos se transforman en un verbo -u terminado en  「す」.</p>
+
+<div class="sumbox">
+<span class="summary">Forma Causativa Reducida</span>
+<ul>
+<li>Esta forma se usa muy raramente, de modo que tal vez prefieras limitarte a la versión más tradicional de la forma causativa.
+  <ul>
+<li><b>Verbos -ru </b>- Quitar 「る」 y añadir 「さす」.
+  <ul><li>例）　<span title="たべる - comer" class="popup">食べ<em><strike>る</strike></em></span> → <span title="たべる - comer" class="popup">食べ<em>さす</em></span></li></ul></li>
+<li><b>Verbos -u </b>- Cambia el último carácter, como se hacía con los <span title="3_05" class="link"> Verbos Negativos,</span> pero añade 「す」 en lugar de 「ない」.
+  <ul><li>例）　<span title="いく - ir" class="popup">行<em><strike>く</strike></em></span> → <span title="いく - ir" class="popup">行<em>か</em></span> → <span title="いく - ir" class="popup">行か<em>す</em></span></li></ul></li>
+<li><b>Excepciones</b> - 「<span title="する - hacer" class="popup">する</span>」 se transforma en 「<span title="する - hacer" class="popup">さす</span>」 y 「<span title="くる - llegar" class="popup">くる</span>」 en 「<span title="くる - llegar" class="popup">こさす</span>」.</li>
+</ul>
+</li>
+
+</ul>
+</div>
+
+
+<h3>Ejemplos</h3>
+<p>（１）　<span title="おなじ - el mismo" class="popup">同じ</span><span title="こと - hecho, tema" class="popup">こと</span>を<span title="なんかい - número de veces" class="popup">何回</span>も<em><span title="いう - decir" class="popup">言わす</span>な</em>！
+<br />
+- ¡No me hagas repetir lo mismo una y otra vez!
+</p>
+<p>
+（２）　<span title="おなか - estómago" class="popup">お腹</span><span title="空く - vaciarse" class="popup">空いている</span>んだから、<span title="なんか - algo" class="popup">なんか</span><em><span title="食べる - comer" class="popup">食べさして</span></em><span title="くれる - dar" class="popup">くれ</span>よ。
+<br />
+- Estoy hambriento, así que déjame comer algo.
+</p>
+
+<h2 id="part3">Verbos Pasivos </h2>
+Los verbos pasivos son verbos que se dirigen al sujeto   (pasivo).  A diferencia del  español, en el que no es frecuente el uso de la forma pasiva, en japonés la forma pasiva de los verbos  se utiliza con mucha frecuencia en ensayos y artículos.
+
+<div class="sumbox">
+<span class="summary">Reglas de Conjugación de la Pasiva</span>
+<br />
+Por una vez las reglas de conjugación son las mismas para los verbos -ru que para los verbos -u. Todos los verbos pasivos se convierten en verbos -ru.
+<ul>
+<li><b>verbos -ru y verbos -u </b> - Se sustituye la última  / u / por una / a / y se añade 「れる」.
+</li>
+<li><b>Excepciones</b> - 「<span title="する - hacer" class="popup">する</span>」 se transforma en 「<span title="する - hacer" class="popup">される</span>」 y 「<span title="くる - llegar" class="popup">くる</span>」 en 「<span title="くる - llegar" class="popup">こられる</span>」.</li>
+</ul>
+</div>
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>
+Ejemplos de verbos -ru
+</caption>
+<tr align="center"><th>Forma de diccionario</th>
+  <th>Pasiva</th>
+</tr>
+<tr align="center"><td><span title="たべる - comer" class="popup">食べ<em>る</em></span></td><td><span title="たべる - comer" class="popup">食べ<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="きる - llevar puesto" class="popup">着<em>る</em></span></td><td><span title="きる - llevar puesto" class="popup">着<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="しんじる - creer" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - creer" class="popup">信じ<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="ねる - dormmir" class="popup">寝<em>る</em></span></td><td><span title="ねる - dormmir" class="popup">寝<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="おきる - levantarse" class="popup">起き<em>る</em></span></td><td><span title="おきる - levantarse" class="popup">起き<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="でる - salir" class="popup">出<em>る</em></span></td><td><span title="でる - salir" class="popup">出<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="かける - estar colgado" class="popup">掛け<em>る</em></span></td><td><span title="かける - estar colgado" class="popup">掛け<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="すてる - tirar" class="popup">捨て<em>る</em></span></td><td><span title="すてる - tirar" class="popup">捨て<em>られる</em></span></td></tr>
+<tr align="center"><td><span title="しらべる - investigar" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - investigar" class="popup">調べ<em>られる</em></span></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>
+Ejemplos de verbos -u
+</caption>
+<tr align="center"><th>Forma de diccionario</th>
+  <th>Pasiva</th>
+<th>ローマ字</th><th>ローマ字 (Pass.)</th></tr>
+<tr align="center"><td><span title="はなす - hablar" class="popup">話<em>す</em></span></td><td><span title="はなす - hablar" class="popup">話<em>される</em></span></td>
+<td>hanas<em>u</em></td><td>hanas<em>areru</em></td></tr>
+<tr align="center"><td><span title="きく - escuchar, preguntar" class="popup">聞<em>く</em></span></td><td><span title="きく - escuchar, preguntar" class="popup">聞<em>かれる</em></span></td>
+<td>kik<em>u</em></td><td>kik<em>areru</em></td></tr>
+<tr align="center"><td><span title="およぐ - nadar" class="popup">泳<em>ぐ</em></span></td><td><span title="およぐ - nadar" class="popup">泳<em>がれる</em></span></td>
+<td>oyog<em>u</em></td><td>oyog<em>areru</em></td></tr>
+<tr align="center"><td><span title="あそぶ - jugar" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - jugar" class="popup">遊<em>ばれる</em></span></td>
+<td>asob<em>u</em></td><td>asob<em>areru</em></td></tr>
+<tr align="center"><td><span title="まつ - esperar" class="popup">待<em>つ</em></span></td><td><span title="まつ - esperar" class="popup">待<em>たれる</em></span></td>
+<td>mat<em>u</em></td><td>mat<em>areru</em></td></tr>
+<tr align="center"><td><span title="のむ - beber" class="popup">飲<em>む</em></span></td><td><span title="のむ - beber" class="popup">飲<em>まれる</em></span></td>
+<td>nom<em>u</em></td><td>nom<em>areru</em></td></tr>
+<tr align="center"><td><span title="なおる - arreglarse" class="popup">直<em>る</em></span></td><td><span title="なおる - arreglarse" class="popup">直<em>られる</em></span></td>
+<td>naor<em>u</em></td><td>naor<em>areru</em></td></tr>
+<tr align="center"><td><span title="しぬ - morir" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - morir" class="popup">死<em>なれる</em></span></td>
+<td>shin<em>u</em></td><td>shin<em>areru</em></td></tr>
+<tr align="center"><td><span title="かう - to buy" class="popup">買<em>う</em></span></td><td><span title="かう - comprar" class="popup">買<em><u></u>われる</em></span></td>
+<td>ka<em>u</em></td><td>ka<em>wareru</em></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>
+Excepciones
+</caption>
+<tr align="center">
+  <th>Positiva</th>
+  <th>Pasiva</th>
+</tr>
+<tr align="center"><td><span title="する - hacer" class="popup">する</span></td><td><span title="する - hacer" class="popup">される</span></td></tr>
+<tr align="center"><td><span title="くる - llegar" class="popup">くる</span></td><td><span title="くる - llegar" class="popup">こられる</span></td></tr>
+</table>
+</center>
+
+
+<h3>Ejemplos</h3>
+
+<p>（１）　<span title="ポリッジ - puding" class="popup">ポリッジ</span>が<span title="だれか - alguien" class="popup">誰か</span>に<em><span title="たべる - comer" class="popup">食べられた</span></em>！
+<br />
+- ¡Todos comieron puding! (el puding fue comido por todos)
+</p>
+<p>（２）　<span title="みんな - todos" class="popup">みんな</span>に<span title="へん - extraño" class="popup">変</span>だと<em><span title="いう - decir" class="popup">言われます</span></em>。
+<br />
+- Todos  dicen que soy raro (soy dicho por todos que soy raro).
+</p>
+
+<p>（３）　<span title="ひかり - luz" class="popup">光</span>の<span title="はやさ - velocidad" class="popup">速さ</span>を<span title="こえる - sobrepasar" class="popup">超える</span>のは、<span title="ふかのう - imposible" class="popup">不可能</span>だと<em><span title="おもう - pensar" class="popup">思われる</span></em>。
+<br />- Se piensa que es imposible sobrepasar la velocidad de la luz.
+</p>
+
+<p>（４）　<span title="この - este" class="popup">この</span><span title="きょうかしょ - libro de texto" class="popup">教科書</span>は<span title="おおく - muchos, gran número" class="popup">多く</span>の<span title="ひと - persona" class="popup">人</span>に<em><span title="よむ - leer" class="popup">読まれている</span></em>。
+<br />
+- Este libro está siendo leído por un gran número de personas.
+</p>
+
+<p>（５）　<span title="がいこくじん - extranjero" class="popup">外国人</span>に<span title="しつもん - pregunta" class="popup">質問</span>を<em><span title="きく - escuchar, preguntar" class="popup">聞かれた</span></em>が、<span title="こたえる - responder" class="popup">答えられなかった</span>。
+<br />
+- Fuí preguntado por algo por un extranjero, pero no pude responderle.
+</p>
+
+<p>（６）　<span title="この - éste" class="popup">この</span><span title="パッケージ - paquete" class="popup">パッケージ</span>には、<span title="あらゆる - todo" class="popup">あらゆる</span><span title="もの - objeto" class="popup">ものが</span><em><span title="ふくむ - incluir" class="popup">含まれている</span>。</em>
+<br />
+ En este paquete está todo.
+</p>
+
+<h2 id="part4">El uso de la forma pasiva para mostrar deferencia</h2>
+Aunque en la próxima lección veremos varios tipos de estructura gramatical para expresar un grado de deferencia superior al expresado por las formas -masu/-desu,
+debemos saber que la forma pasiva es una de las alternativas   formales de expresar una acción. En japonés  una frase suele ser, generalmente,  más formal cuanto  menos directa es. Por ejemplo, es de más educación dirigirse a alguien por su nombre que por el pronombre &quot;tu&quot;. También es de más educación  hacer preguntas utilizando fórmulas negativas que utilizando fórmulas positivas. (Por ejemplo, 「しますか？」 vs. 「 しませんか？」) De igual forma, el uso de la forma pasiva hace que la frase sea menos directa, debido a que el sujeto no realiza la acción de forma directa. Esto hace que suene más formal. 
+Aquí tenemos una frase  en diferentes grados de deferencia.
+<p>（１）　<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">する</span></em>？- ¿Qué vas a hacer? (lit: ¿Cómo hacer?)
+<br />
+（２）　<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">します</span>か</em>？ - Educación Standard.
+<br />
+（３）　<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">されます</span>か</em>？- Educación mediante el uso de la forma pasiva.
+<br />
+（４）　<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">なさいます</span>か</em>？- Honorífico (lo trataremos en la lección siguiente)
+<br />
+（５）　<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">なさいます</span>でしょうか</em>？- Honorífico + menos grado de certidumbre.
+<br />
+Fijaos en cómo la misma frase se vuelve más y más larga    a medida que somos menos directos.
+</p>
+
+<h3>Ejemplos</h3>
+<p>
+（１）　<span title="レシート - receta" class="popup">レシート</span>は<span title="どう - cómo" class="popup">どう</span><em><span title="する - hacer" class="popup">されます</span></em>か？
+<br />
+- ¿Y que tal su receta? (lit: ¿Cómo harás receta?)
+</p>
+<p>
+（２）　<span title="あした - mañana" class="popup">明日</span>の<span title="かいぎ - reunión" class="popup">会議</span>に<em><span title="いく - ir" class="popup">行かれる</span></em>んですか？
+<br />
+- ¿Vas a ir a la reunión de mañana?
+</p>
+
+<h2 id="part5">Formas Causativo-Pasivas</h2>
+La forma causativo-pasiva es nada más que la combinación de las formas causativa y pasiva para indicar que la acción de hacer que alguien haga algo se  le hizo a tal persona. Esto debería traducirse como: "[alguien] se hace que haga [algo]".
+Lo que es importante recordar es el orden en que se conjuga.  El verbo se conjuga primero a su forma causativa y luego a la pasiva, nunca al revés.
+<div class="sumbox">
+<span class="summary">Forma de Conjugación Causativo-Pasiva</span>
+<ul>
+<li>El verbo causativo-pasivo se forma conjugando primero a la forma causativa y conjugando luego el resultado a la forma pasiva.<br />
+例）　<span title="たべる - comer" class="popup">食べ<em><strike>る</strike></em></span> → <span title="たべる - comer" class="popup">食べ<em>させ<strike>る</strike></em></span> → <span title="たべる - comer" class="popup">食べさせ<em>られる</em></span>
+<br />例）　<span title="いく - to go" class="popup">行<em><strike>く</strike></em></span> → <span title="いく - to go" class="popup">行<em>かせ<strike>る</strike></em></span> → <span title="いく - to go" class="popup">行かせ<em>られる</em></span>
+</li>
+
+</ul>
+</div>
+
+<h3>Ejemplos</h3>
+<p>（１）　<span title="あさごはん - desayuno" class="popup">朝ご飯</span>は<span title="たべる - comer" class="popup">食べたくなかった</span>のに、<em><span title="たべる - comer" class="popup">食べさせられた</span></em>。
+<br />
+- A pesar de que no quería desayunar, <em>me obligaron a hacerlo</em>.
+</p>
+<p>
+（２）　<span title="にほん - Japón" class="popup">日本</span>では、<span title="おさけ - alcohol" class="popup">お酒</span>を<em><span title="のむ - beber" class="popup">飲ませられる</span></em><span title="こと - hecho, tema" class="popup">こと</span>が<span title="おおい - varios, muchos" class="popup">多い</span>。
+<br />
+- En Japón, el hecho de <em>ser obligado a beber</em> es frecuente.
+</p>
+<p>
+（３）　<span title="あいつ - ese tio (coloquial)" class="popup">あいつ</span>に<span title="にじかん - dos horas" class="popup">二時間</span>も<em><span title="まつ - esperar" class="popup">待たせられた</span></em>。
+<br />
+-Yo <em>fui obligado a esperar</em> 2 horas por ese tipo.
+</p>
+<p>（４）　<span title="おや - padre(s)" class="popup">親</span>に<span title="まいにち - todos los dias" class="popup">毎日</span><span title="しゅくだい - deberes" class="popup">宿題</span>を<em><span title="する - hacer" class="popup">させられる</span></em>。
+<br />
+- Yo <em>soy obligado a hacer los deberes</em> todos los días por mi(s) padres(s).
+</p>
+
+<h3>Una opción más corta</h3>
+Lo mismo que la forma causativa, la forma causativa-pasiva tiene una variedad más corta. No me voy a ocupar de ella con mucho detalle porque su uso es muy limitado, como lo es el de  la propia forma causativa corta. La idea es utilizar la forma causativa corta en lugar de   la forma causativa regular. El resto es lo mismo de siempre. Esta forma se usa solamente con un número limitado de verbos, de modo que aquí tienes algunos  ejemplos para que veas cómo es esta forma.
+  <div class="sumbox">
+<span class="summary">Ejemplos de la forma causativa-pasiva reducida</span>
+<ul>
+<li>Primero se conjuga a la forma causativa reducida. Luego se conjuga a la forma pasiva.<br />
+例）　<span title="いく - ir" class="popup">行<em><strike>く</strike></em></span> → <span title="いく - ir" class="popup">行<em>か</em></span> → <span title="いく - ir" class="popup">行か<em>す</em></span> → <span title="いく - ir" class="popup">行か<em>された</em></span>
+<br />例）　<span title="たつ - estar de pié" class="popup">立<em><strike>つ</strike></em></span> → <span title="たつ - estar de pié" class="popup">立<em>た</em></span> → <span title="たつ - estar de pié" class="popup">立た<em>す</em></span> → <span title="たつ - estar de pié" class="popup">立た<em>された</em></span>
+</li>
+
+</ul>
+</div>
+
+
+<h3>Ejemplos</h3>
+<p>（１）　<span title="がくせい - estudiante" class="popup">学生</span>が<span title="ろうか - entrada, pasillo" class="popup">廊下</span>に<em><span title="たつ - estar de pié" class="popup">立たされた</span></em>。
+<br />
+- El estudiante <em>fue obligado a estar de pié</em> en la entrada.
+</p>
+<p>
+（２）　<span title="にほん - Japón" class="popup">日本</span>では、<span title="おさけ - alcohol" class="popup">お酒</span>を<em><span title="のむ - beber" class="popup">飲まされる</span></em><span title="こと - hecho, tema" class="popup">こと</span>が<span title="おおい - varios" class="popup">多い</span>。
+<br />
+- En Japón, el hecho de que <em>te hagan beber</em> es frecuente.
+</p>
+<p>
+（３）　<span title="あいつ - ese tipo (coloquial)" class="popup">あいつ</span>に<span title="にじかん - dos horas" class="popup">二時間</span>も<em><span title="まつ - esperar" class="popup">待たされた</span></em>。
+<br />
+- Ese tío <em>me hizo esperar</em> dos horas.
+</p>
+</body>

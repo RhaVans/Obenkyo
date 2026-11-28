@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d trazo</item>
+        <item quantity="one">%d trazo</item>
+        <item quantity="other">%d trazos</item>
+    </plurals>
+    <plurals name="hesig">
+        <item quantity="one">Capítulo %d</item>
+        <item quantity="other">Capítulo %d</item>
+    </plurals>
+    <plurals name="hesig_compact">
+        <item quantity="one">cap. %d</item>
+        <item quantity="other">cap. %d</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">JLPT nivel %d</item>
+        <item quantity="other">JLPT nivel %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">Nivel escuela %d</item>
+        <item quantity="other">Novel escuela %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">Escuela %d</item>
+        <item quantity="other">Escuela %d</item>
+    </plurals>
+</resources>

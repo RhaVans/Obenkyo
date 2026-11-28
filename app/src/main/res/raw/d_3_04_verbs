@@ -1,0 +1,155 @@
+<body>
+<title>Verb Basics</title>
+<h1>Verb Basics</h1>        					              		
+<h2 id="part1">Role of Verbs</h2>
+<p>We've now learned how to describe nouns in various ways with other nouns and adjectives.  This gives us quite a bit of expressive power. However, we still cannot express actions.  This is where verbs come in.  Verbs, in Japanese, always come at the end of clauses. Since we have not yet learned how to create more than one clause, for now it means that any sentence with a verb must end with the verb. We will now learn the three main categories of verbs, which will allow us to define conjugation rules. Before learning about verbs, there is one important thing to keep in mind.</p>
+<div class="note">
+<b>A grammatically complete sentence requires a verb <u>only</u> (including state of being).</b>
+
+</div>
+<p>Or to rephrase, unlike English, the only thing you need to make a grammatically complete sentence is a verb and nothing else! That's why even the simplest, most basic Japanese sentence cannot be translated into English!</p>
+<p>A grammatically complete sentence:</p>
+<ul>
+<li><span title="たべる - to eat" class="popup">食べる</span>。<br />
+Eat. (possible translations include: I eat/she eats/they eat)</li>
+</ul>
+<h2 id="part2">Classifying verbs into ru-verbs and u-verbs</h2>
+<p>Before we can learn any verb conjugations, we first need to learn how verbs are categorized. With the exception of only two exception verbs, all verbs fall into the category of <i>ru-verb</i> or <i>u-verb</i>.</p>
+<p>All ru-verbs end in 「る」 while u-verbs can end in a number of u-vowel sounds including 「る」. Therefore, if a verb does <b>not</b> end in 「る」, it will always be an u-verb. For verbs ending in 「る」, if the vowel sound preceding the 「る」 is an /a/, /u/ or /o/ vowel sound, it will always be an u-verb. Otherwise, if the preceding sound is an /i/ or /e/ vowel sound, it will be a ru-verb <b>in most cases</b>. A list of common exceptions are at the end of this section.</p>
+<h3>Examples</h3>
+<ol>
+<li>食べる - 「べ」 is an e-vowel sound so it is a ru-verb</li>
+<li>わかる - 「か」 is an a-vowel sound so it is an u-verb</li>
+</ol>
+<p>If you're unsure which category a verb falls in, you can verify which kind it is with most dictionaries. There are only two exception verbs that are neither ru-verbs nor u-verbs as shown in the table below.</p>
+<table>
+<caption>Examples of different verb types</caption>
+<tr>
+<th>ru-verb</th>
+<th>u-verb</th>
+<th>exception</th>
+</tr>
+<tr>
+<td>見る 【み・る】 - to see</td>
+<td>話す 【はな・す】 - to speak</td>
+<td>する - to do</td>
+</tr>
+<tr>
+<td>食べる 【た・べる】 - to eat</td>
+<td>聞く 【き・く】 - to ask; to listen</td>
+<td>来る 【く・る】 - to come</td>
+</tr>
+<tr>
+<td>寝る 【ね・る】 - to sleep</td>
+<td>泳ぐ 【およ・ぐ】 - to swim</td>
+<td></td>
+</tr>
+<tr>
+<td>起きる 【お・きる】 - to wake; to occur</td>
+<td>遊ぶ 【あそ・ぶ】 - to play</td>
+<td></td>
+</tr>
+<tr>
+<td>考える 【かんが・える】 - to think</td>
+<td>待つ 【ま・つ】 - to wait</td>
+<td></td>
+</tr>
+<tr>
+<td>教える 【おし・える】 - to teach; to inform</td>
+<td>飲む 【の・む】 - to drink</td>
+<td></td>
+</tr>
+<tr>
+<td>出る 【で・る】 - to come out</td>
+<td>買う 【か・う】 - to buy</td>
+<td></td>
+</tr>
+<tr>
+<td>いる - to exist (animate)</td>
+<td>ある - to exist (inanimate)</td>
+<td></td>
+</tr>
+<tr>
+<td>着る 【き・る】 - to wear</td>
+<td>死ぬ 【し・ぬ】 - to die</td>
+<td></td>
+</tr>
+</table>
+<h3>Examples</h3>
+<p>Here are some example sentences using ru-verbs, u-verbs, and exception verbs.</p>
+<ol>
+<li>食べる 【た・べる】 (ru-verb) - to eat</li>
+<li>来る 【く・る】 (exception verb) - to come</li>
+<li>する (exception verb) - to do</li>
+<li>お金 【お・かね】 - money</li>
+<li>ある (u-verb) - to exist (inanimate)</li>
+<li>私 【わたし】 - me, myself, I</li>
+<li>買う 【か・う】 (u-verb) - to buy</li>
+<li>猫 【ねこ】 - cat</li>
+<li>いる (ru-verb) - to exist (animate)</li>
+</ol>
+<ol>
+<li>アリスは<em><span title="たべる - to eat" class="popup">食べる</span></em>。<br />
+As for Alice, eat.</li>
+<li>ジムが<em><span title="くる - to come" class="popup">来る</span></em>。<br />
+Jim is the one that comes.</li>
+<li>ボブも<em><span title="する - to do" class="popup">する</span></em>。<br />
+Bob also do.</li>
+<li><span title="おかね - money" class="popup">お金</span>が<em><span title="ある - to exist (inanimate)" class="popup">ある</span></em>。<br />
+There is money. (lit: As for money, it exists.)</li>
+<li><span title="わたし - me, myself, I" class="popup">私</span>は<em><span title="かう - to buy" class="popup">買う</span></em>。<br />
+As for me, buy.</li>
+<li><span title="ねこ - cat" class="popup">猫</span>は<em><span title="いる- to exist (animate)" class="popup">いる</span></em>。<br />
+There is cat. (lit: As for cat, it exists.)</li>
+</ol>
+<h2 id="part3">Appendix: iru/eru u-verbs</h2>
+<p>Below is a list of u-verbs with a preceding vowel sound of /i/ or /e/ ("iru" or "eru" sound endings). The list is <b>not</b> comprehensive but it does include many of the more common verbs categorized roughly into three levels.</p>
+<table border="1" cellpadding="5">
+<caption>iru/eru u-verbs grouped (roughly) by level</caption>
+<tr align="center">
+<th>Basic</th>
+<th>Intermediate</th>
+<th>Advanced</th>
+</tr>
+<tr>
+<td><span title="いる - to need" class="popup">要る</span> 【い・る】 - to need</td>
+<td><span title="あせる - to be in a hurry" class="popup">焦る</span> 【あせ・る】 - to be in a hurry</td>
+<td><span title="あざける - to ridicule" class="popup">嘲る</span> 【あざけ・る】 - to ridicule</td>
+</tr>
+<tr>
+<td><span title="かえる - to go home" class="popup">帰る</span> 【かえ・る】 - to go home</td>
+<td><span title="かぎる - to limit" class="popup">限る</span> 【かぎ・る】 - to limit</td>
+<td><span title="くつがえる - to overturn" class="popup">覆る</span> 【くつがえ・る】 - to overturn</td>
+</tr>
+<tr>
+<td><span title="きる - to cut" class="popup">切る</span> 【き・る】 - to cut</td>
+<td><span title="ける - to kick" class="popup">蹴る</span> 【け・る】 - to kick</td>
+<td><span title="さえぎる - to interrupt" class="popup">遮る</span> 【さえぎ・る】 - to interrupt</td>
+</tr>
+<tr>
+<td><span title="しゃべる - to talk" class="popup">しゃべる</span> 【しゃべ・る】 - to talk</td>
+<td><span title="すべる - to be slippery" class="popup">滑る</span> 【すべ・る】 - to slippery</td>
+<td><span title="ののしる - to abuse verbally" class="popup">罵る</span> 【ののし・る】 - to abuse verbally</td>
+</tr>
+<tr>
+<td><span title="しる - to know" class="popup">知る</span> 【し・る】 - to know</td>
+<td><span title="にぎる - to grasp" class="popup">握る</span> 【にぎ・る】 - to grasp</td>
+<td><span title="ひねる - to twist" class="popup">捻る</span> 【ひね・る】 - to twist</td>
+</tr>
+<tr>
+<td><span title="はいる - to enter" class="popup">入る</span> 【はい・る】 - to enter</td>
+<td><span title="ねる - to knead" class="popup">練る</span> 【ね・る】 - to knead</td>
+<td><span title="ひるがえる - to turn over; to wave" class="popup">翻る</span> 【ひるが・える】 - to turn over; to wave</td>
+</tr>
+<tr>
+<td><span title="はしる - to run" class="popup">走る</span> 【はし・る】 - to run</td>
+<td><span title="まいる (hum.)  - to go; to come" class="popup">参る</span> 【まい・る】 - to go; to come</td>
+<td><span title="めいる - to feel depressed" class="popup">滅入る</span> 【めい・る】 - to feel depressed</td>
+</tr>
+<tr>
+<td><span title="へる - to decrease" class="popup">減る</span> 【へ・る】 - to decrease</td>
+<td><span title="まじる - to mingle" class="popup">交じる</span> 【まじ・る】 - to mingle</td>
+<td><span title="よみがえる - to be resurrected" class="popup">蘇る</span> 【よみがえ・る】 - to be resurrected</td>
+</tr>
+</table>
+</body>

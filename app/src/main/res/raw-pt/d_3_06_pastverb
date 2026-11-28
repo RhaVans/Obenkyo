@@ -1,0 +1,147 @@
+<body>
+<title>Pretérito</title>
+<h1>Está tudo no pretérito</h1>
+<h2 id="part1">Mudando verbos para o pretérito</h2>
+Nós terminaremos todas as propriedades básicas dos verbos aprendendo como 
+expressar o passado e o passado negativo das ações. Eu avisarei você que as 
+regras de conjugação nesta seção serão as mais complexas regras que você 
+aprenderá em todo o japonês.  Por um lado, assim que você tiver aprendido esta 
+seção, todas as outras regras de conjugação parecerão simples.  Por outro lado, 
+você poderá se referir a esta seção muitas vezes antes que você aprenda todas as 
+regras.  Você provavelmente precisará de muita prática até se tornar familiar 
+com todas as diferentes conjugações.
+
+<h2 id="part2">Pretérito para verbos-ru</h2>
+Nós começaremos com a fácil categoria verbos-ru.  Para mudar um verbo-ru da 
+forma do dicionário para o pretérito, você simplesmente tira o「る」 e adiciona「た」.
+
+<div class="sumbox">
+<span class="summary">Para mudar verbos-ru para o pretérito</span>
+<ul class="plain">
+<li>Tire o「る」do verbo-ru e adicione「た」</li>
+<li>例）<span title="でる - sair" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - sair" class="popup">出<em>た</em></span></li>
+<li>例）<span title="すてる - jogar fora" class="popup">捨て<em><strike>る</strike></em></span> → <span title="すてる - jogar fora" class="popup">捨て<em>た</em></span></li>
+</ul>
+</div>
+
+<h3>Exemplos</h3>
+<p>
+（１）　<span title="ごはん - refeição" class="popup">ご飯</span>は、<em><span title="たべる - comer" class="popup">食べた</span></em>。
+<br />- Como para refeição, comeu.
+</p>
+<p>
+（２）　<span title="えいが - filme" class="popup">映画</span>は、<span title="ぜんぶ - todos, todas" class="popup">全部</span><em><span title="みる - ver" class="popup">見た</span></em>。
+<br />- Como para filme, assistiu todos.
+</p>
+
+<h2 id="part3">Pretérito para verbos-u</h2>
+Mudando um verbo-u do dicionário para o passado é difícil porque nós precisamos 
+quebrar verbos-u em quatro cotegorias adicionais.  Estas quatro categorias 
+dependem do último caractere do verbo.  A tabela abaixo ilustra as diferentes 
+sub-categorias.
+Além do que, há uma exceção para as regras, que é o verbo「<span title="いく - ir" class="popup">行く</span>」.  
+Eu o coloquei com as exceções regulares 「<span title="する - fazer" class="popup">する</span>」
+e 「<span title="くる - vir" class="popup">来る</span>」 apesar de que「<span title="いく - ir" class="popup">行く</span>」
+é um verbo-u regular em todas as outras conjugações.
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Pretérito dos verbos-u</caption>
+
+<tr><th>Termi-<br/>nação</th><th>Presente</th><th>muda para...</th><th>Preérito</th></tr>
+
+<tr align="center">
+<td>す</td>
+<td><span title="はなす - falar" class="popup">話<em>す</em></span></td>
+<td>す→した</td><td><span title="はなす - falar" class="popup">話<em>した</em></span></td></tr>
+
+<tr align="center"><td>く<br />ぐ</td>
+<td><span title="かく - escrever" class="popup">書<em>く</em></span><br /><span title="およぐ - nadar" class="popup">泳<em>ぐ</em></span></td>
+<td>く→いた<br />ぐ→いだ</td>
+<td><span title="かく - escrever" class="popup">書<em>いた</em></span><br /><span title="およぐ - nadar" class="popup">泳<em>いだ</em></span></td></tr>
+
+<tr align="center"><td>む<br />ぶ<br />ぬ</td>
+<td><span title="かむ - morder" class="popup">噛<em>む</em></span><br /><span title="あそぶ - jogar" class="popup">遊<em>ぶ</em></span><br /><span title="しぬ - morrer" class="popup">死<em>ぬ</em></span></td>
+<td>む→んだ<br />ぶ→んだ<br />ぬ→んだ</td>
+<td><span title="かむ - morder" class="popup">噛<em>んだ</em></span><br /><span title="あそぶ - jogar" class="popup">遊<em>んだ</em></span><br /><span title="しぬ - morrer" class="popup">死<em>んだ</em></span></td></tr>
+
+<tr align="center"><td>る<br />う<br />つ</td>
+<td><span title="きる - to cut" class="popup">切<em>る</em></span><br /><span title="かう - comprar" class="popup">買<em>う</em></span><br /><span title="もつ - segurar" class="popup">持<em>つ</em></span></td>
+<td>る→った<br />う→った<br />つ→った</td>
+<td><span title="きる - cortar" class="popup">切<em>った</em></span><br /><span title="かう - comprar" class="popup">買<em>った</em></span><br /><span title="もつ - segurar" class="popup">持<em>った</em></span></td></tr>
+
+</table>
+<br/>
+<table border="1" cellpadding="5">
+<caption>Exceptions</caption>
+<tr align="center"><th>Presente</th><th>Pretérito</th></tr>
+<tr align="center"><td><span title="する - fazer" class="popup">する</span></td><td><span title="する - fazer" class="popup">し<em>た</em></span></td></tr>
+<tr align="center"><td><span title="くる - vir" class="popup">くる</span></td><td><span title="くる - vir" class="popup">き<em>た</em></span></td></tr>
+<tr align="center"><td><span title="いく - ir" class="popup">行く</span></td><td><span title="いく - ir" class="popup">行<em>った</em></span>*</td></tr>
+</table>
+
+* exceções particulares a esta conjugação
+</center>
+
+<h3>Examples</h3>
+<p>
+（１）　<span title="きょう - hoje" class="popup">今日</span>は、<em><span title="はしる - correr" class="popup">走った</span></em>。
+<br />- Como para hoje, correu.
+</p>
+<p>
+（２）　<span title="ともだち - amigo" class="popup">友達</span>が<em><span title="くる - vir" class="popup">来た</span></em>。
+<br />- Amigo pe o que veio.
+</p>
+<p>
+（３）　<span title="わたし - eu, eu mesmo, mim" class="popup">私</span>も<em><span title="あそぶ - jogar" class="popup">遊んだ</span></em>。
+<br />- Eu também joguei.
+</p>
+<p>
+（４）　<span title="べんきょう - estudar" class="popup">勉強</span>は、<em><span title="する - fazer" class="popup">した</span></em>。
+<br />- Sobre dever de casa, o fiz.
+</p>
+
+<h2 id="part4">Pretérito negativo para todos os verbos</h2>
+As regras de conjugação para o passado negativo são as mesmas para todos os 
+verbos. Você pode ter notado que a forma negativa de quase tudo termina em「ない」. 
+A regra de conjugação para o pretérito negativo dos verbos é a mesma que todas 
+as outras formas negativas que terminam em「ない」. Você simplesmente pega a forma 
+negativa de qualquer verbo, remove o「い」da terminação「ない」, e substitui com「かった」.
+
+<div class="sumbox">
+<span class="summary">Para mudar verbos para o pretérito negativo</span>
+<ul class="plain">
+<li>Mude o primeiro verbo para a <span title="3_06" class="link"><i>forma negativa</i></span> 
+e substitui o「い」com「かった」</li>
+<li>例）<span title="すてる - jogar fora" class="popup">捨て<em>る</em></span> → <span title="すてる - to throw away" class="popup">捨てな<em><strike>い</strike></em></span> → <span title="すてる - jogar fora" class="popup">捨てな<em>かった</em></span></li>
+<li>例）<span title="いく - ir" class="popup">行<em>く</em></span> → <span title="いく - ir" class="popup">行かな<em><strike>い</strike></em></span> → <span title="いく - ir" class="popup">行かな<em>かった</em></span></li>
+</ul>
+</div>
+
+<h3>Exemplos</h3>
+<p>
+（１）　アリスは<span title="たべる - comer" class="popup">食べな<em>かった</em></span>。
+<br />- Como para Alice, não comeu.
+</p>
+<p>
+（２）　ジムが<span title="する - fazer" class="popup">しな<em>かった</em></span>。
+<br />- jim é aquele que não fez.
+</p>
+<p>
+（３）　ボブも<span title="いく - ir" class="popup">行かな<em>かった</em></span>。
+<br />- Bob também não foi.
+</p>
+<p>
+（４）　<span title="おかね - dinheiro" class="popup">お金</span>が<em><span title="ある - existir (inanimado)" class="popup">なかった</span></em>。
+<br />- Não havia dinherio. (lit:Como para dinherio, não existia.)
+</p>
+<p>
+（５）　<span title="わたし - eu, eu mesmo, mim" class="popup">私</span>は<em><span title="かう - comprar" class="popup">買わなかった</span></em>。
+<br />- Como para Eu, não comprei.
+</p>
+<p>
+（６）　<span title="ねこ - gato" class="popup">猫</span>は<em><span title="いる- existir (inanimado)" class="popup">いなかった</span></em>。
+<br />- Não havia gato. (lit: Como para gato, não existia.)
+</p>
+</body>

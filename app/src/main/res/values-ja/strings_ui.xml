@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ナビゲーション・共通 -->
+    <string name="ui_nav_home">ホーム</string>
+    <string name="ui_nav_courses">コース</string>
+    <string name="ui_nav_stats">統計</string>
+    <string name="ui_nav_settings">設定</string>
+    <string name="ui_skip">スキップ</string>
+    <string name="ui_back">戻る</string>
+    <string name="ui_done">完了</string>
+    <string name="ui_cancel">キャンセル</string>
+    <string name="ui_save">保存</string>
+    <string name="ui_create">作成</string>
+    <string name="ui_retry">もう一度</string>
+    <string name="ui_play">再生</string>
+    <string name="ui_pause">一時停止</string>
+    <string name="ui_replay">最初から</string>
+    <string name="ui_next_stroke">次の画</string>
+    <string name="ui_flashcards">フラッシュカード</string>
+    <string name="ui_quiz">クイズ</string>
+    <string name="ui_previous">前へ</string>
+    <string name="ui_clear">消去</string>
+    <string name="ui_undo">元に戻す</string>
+    <string name="ui_hint">ヒント</string>
+    <string name="ui_hide">隠す</string>
+    <string name="ui_check">確認</string>
+
+    <!-- 言語名 -->
+    <string name="ui_lang_system">端末の言語</string>
+    <string name="ui_lang_id">Indonesia</string>
+    <string name="ui_lang_en">English</string>
+    <string name="ui_lang_ja">日本語</string>
+    <string name="ui_lang_code_short_id">ID</string>
+    <string name="ui_lang_code_short_en">EN</string>
+    <string name="ui_lang_code_short_ja">日本語</string>
+
+    <!-- モード・分類 -->
+    <string name="ui_mod_hiragana">ひらがな</string>
+    <string name="ui_mod_katakana">カタカナ</string>
+    <string name="ui_mod_kanji">漢字</string>
+    <string name="ui_mod_vocab">語彙</string>
+    <string name="ui_mod_particles">助詞</string>
+    <string name="ui_mod_numbers">数と時間</string>
+    <string name="ui_mod_flashcards">単語カード</string>
+    <string name="ui_mod_grammar">文法</string>
+
+    <string name="ui_algo_weighted">弱点優先ランダム</string>
+    <string name="ui_algo_random">ランダム</string>
+    <string name="ui_algo_every_once">全項目1回</string>
+    <string name="ui_algo_every_correct">全項目正解まで</string>
+    <string name="ui_algo_continuous">連続出題</string>
+
+    <string name="ui_input_mc">4択問題</string>
+    <string name="ui_input_kana_kb">五十音キーボード</string>
+    <string name="ui_input_draw">手書き入力</string>
+
+    <string name="ui_group_jlpt">JLPT</string>
+    <string name="ui_group_school">学年別</string>
+    <string name="ui_group_heisig">Heisig (RTK)</string>
+    <string name="ui_group_maniette">Maniette</string>
+    <string name="ui_group_personal">マイリスト</string>
+
+    <string name="ui_led_new">未学習</string>
+    <string name="ui_led_mastered">習得済み</string>
+    <string name="ui_led_learning">学習中</string>
+    <string name="ui_led_review">復習推奨</string>
+    <string name="ui_led_priority">要強化</string>
+
+    <!-- 起動準備 -->
+    <string name="ui_boot_eyebrow">Obenkyo リファレンスDB</string>
+    <string name="ui_boot_checking">学習ライブラリを確認しています...</string>
+    <string name="ui_boot_extracting">漢字・語彙・例文データを準備しています...</string>
+    <string name="ui_boot_extracting_detail" formatted="false">漢字2,494字、語彙16,725語、筆順データ10,676件をアプリ内に展開中です (%1$d%%)。</string>
+    <string name="ui_boot_error">データベースの準備に失敗しました</string>
+    <string name="ui_boot_retry">再展開する</string>
+
+    <!-- ホーム (Iteration 2) -->
+    <string name="ui_greeting_morning">おはようございます</string>
+    <string name="ui_greeting_afternoon">こんにちは</string>
+    <string name="ui_greeting_evening">こんばんは</string>
+    <string name="ui_home_eyebrow">Obenkyo · 日本語学習ワークスペース</string>
+    <string name="ui_home_title">学習ダッシュボード</string>
+    <string name="ui_home_search_hint">漢字・語彙・かな・文法を検索...</string>
+    <string name="ui_home_goal_progress" formatted="false">%1$d / %2$d 今日</string>
+    <string name="ui_home_hero_eyebrow_weak">弱点復習の準備完了</string>
+    <string name="ui_home_hero_eyebrow_daily">今日の学習</string>
+    <string name="ui_home_hero_eyebrow_done">今日の目標達成</string>
+    <string name="ui_home_hero_title_weak" formatted="false">要復習 %1$d 件を今すぐ練習</string>
+    <string name="ui_home_hero_title_fresh">3分間の日本語ドリルを始めよう</string>
+    <string name="ui_home_hero_title_track" formatted="false">%1$s を続ける</string>
+    <string name="ui_home_hero_title_done">目標達成 · さらに探索</string>
+    <string name="ui_home_hero_sub_weak" formatted="false">3分間の適応復習 · 苦手な %1$d 件を優先出題します</string>
+    <string name="ui_home_hero_sub_fresh">レベルに合わせた短いセッションから始めましょう</string>
+    <string name="ui_home_hero_sub_today" formatted="false">今日 %1$d / %2$d · 選択中のコースを継続しましょう</string>
+    <string name="ui_home_hero_sub_done" formatted="false">今日は %1$d 件完了 · コースやカードも確認できます</string>
+    <string name="ui_home_hero_cta_drill">弱点を復習</string>
+    <string name="ui_home_hero_cta_start">練習を開始</string>
+    <string name="ui_home_hero_cta_bonus">追加練習</string>
+    <string name="ui_home_wotd_eyebrow">今日の漢字</string>
+    <string name="ui_home_wotd_word_eyebrow">今日の単語</string>
+    <string name="ui_home_wotd_flip_hint">タップで裏返す</string>
+    <string name="ui_home_wotd_practice_similar">類似問題を練習</string>
+    <string name="ui_home_wotd_saved">お気に入りに保存</string>
+    <string name="ui_home_active_tracks">進行中のコース</string>
+    <string name="ui_home_see_all">すべて見る</string>
+    <string name="ui_home_track_practiced" formatted="false">%1$d / %2$d 練習済み</string>
+    <string name="ui_home_quick_actions">クイック操作</string>
+    <string name="ui_home_qa_flashcards">単語カード</string>
+    <string name="ui_home_qa_quiz">クイッククイズ</string>
+    <string name="ui_home_qa_stroke">筆順・書き取り</string>
+    <string name="ui_stat_kanji_mastered">習得漢字</string>
+    <string name="ui_stat_kanji_sub" formatted="false">全 %1$d 字中</string>
+    <string name="ui_stat_streak">連続学習</string>
+    <string name="ui_stat_streak_suffix">日</string>
+    <string name="ui_stat_today_sub" formatted="false">今日: %1$d/%2$d 件</string>
+    <string name="ui_stat_accuracy">正答率</string>
+    <string name="ui_stat_no_sessions">記録された学習はまだありません</string>
+    <string name="ui_stat_sessions_sub" formatted="false">合計 %1$d セッション</string>
+    <string name="ui_stat_due_weak">要復習</string>
+    <string name="ui_stat_all_healthy">復習済み項目は良好です</string>
+    <string name="ui_stat_tap_drill_weak">タップして弱点を復習</string>
+    <string name="ui_home_library_progress">全体の進捗</string>
+    <string name="ui_home_total_mastery" formatted="false">総合習得率 %1$d%%</string>
+    <string name="ui_home_vocab_kana">語彙・かな</string>
+    <string name="ui_home_sessions">学習回数</string>
+    <string name="ui_home_shortcuts">クイック機能</string>
+    <string name="ui_home_draw_test">手書きテスト</string>
+    <string name="ui_home_tae_kim">文法ガイド</string>
+    <string name="ui_home_recent_sessions">最近の学習履歴</string>
+    <string name="ui_session_items" formatted="false">%1$s · %2$d 件</string>
+
+    <!-- セッション設定シート -->
+    <string name="ui_launcher_eyebrow">学習セッション</string>
+    <string name="ui_launcher_title">セッションを設定</string>
+    <string name="ui_launcher_test_drill">テスト演習</string>
+    <string name="ui_launcher_subject">科目</string>
+    <string name="ui_launcher_level_scope">レベル範囲</string>
+    <string name="ui_launcher_input_mode">回答方法</string>
+    <string name="ui_launcher_algorithm">出題アルゴリズム</string>
+    <string name="ui_launcher_question_count">問題数</string>
+    <string name="ui_launcher_items_chip" formatted="false">%1$d 問</string>
+    <string name="ui_launcher_open_deck">カードデッキを開く</string>
+    <string name="ui_launcher_start_drill" formatted="false">%1$d 問テストを開始</string>
+
+    <!-- コース・辞典 (Iteration 2) -->
+    <string name="ui_courses_eyebrow">学習カタログ</string>
+    <string name="ui_courses_title">コース・辞典</string>
+    <string name="ui_courses_sub">段階別コースと完全オフライン辞典</string>
+    <string name="ui_courses_flashcard_deck">単語カード</string>
+    <string name="ui_courses_configure_test">カスタムテスト</string>
+    <string name="ui_courses_mastered_count" formatted="false">%1$d / %2$d 習得</string>
+    <string name="ui_courses_section_tracks">学習コース</string>
+    <string name="ui_courses_section_library">リファレンス辞典</string>
+    <string name="ui_courses_search_inline">漢字・読み・意味を検索...</string>
+    <string name="ui_courses_status_active">学習中</string>
+    <string name="ui_courses_status_not_started">未開始</string>
+    <string name="ui_courses_jlpt_title">JLPT 漢字コース</string>
+    <string name="ui_courses_jlpt_sub">N5からN1までの段階別トラック · タップして展開</string>
+    <string name="ui_courses_grammar_track_title">基本文法・助詞</string>
+    <string name="ui_courses_grammar_track_sub" formatted="false">%1$d 章の文法解説 + 助詞穴埋め練習</string>
+    <string name="ui_m1_eyebrow">コース 01 · 音声文字</string>
+    <string name="ui_m1_sub">五十音・濁音・拗音表と筆順・書き取り演習</string>
+    <string name="ui_m2_eyebrow">コース 02 · 外来語</string>
+    <string name="ui_m2_sub">カタカナ一覧・筆順アニメーション・確認クイズ</string>
+    <string name="ui_m3_eyebrow">辞典 01 · 漢字</string>
+    <string name="ui_m3_title">漢字辞典</string>
+    <string name="ui_m3_sub">JLPT・学年・RTK・Maniette順で2,494字を収録</string>
+    <string name="ui_m4_eyebrow">辞典 02 · 語彙</string>
+    <string name="ui_m4_title">語彙辞典</string>
+    <string name="ui_m4_sub">JLPT N5〜N1および日常語彙16,725語を収録</string>
+    <string name="ui_m5_eyebrow">コース 04 · 文構造</string>
+    <string name="ui_m5_title">助詞・例文</string>
+    <string name="ui_m5_sub">よ・の・か・が・は・も・と・を・で・に穴埋め演習</string>
+    <string name="ui_m5_progress">インタラクティブ穴埋め問題</string>
+    <string name="ui_m6_eyebrow">辞典 03 · 文法</string>
+    <string name="ui_m6_title">文法ガイド (Tae Kim)</string>
+    <string name="ui_m6_sub">オフライン文法ガイド全章を閲覧</string>
+    <string name="ui_m6_progress" formatted="false">全 %1$d 章</string>
+    <string name="ui_m7_eyebrow">辞典 04 · 数と時刻</string>
+    <string name="ui_m7_sub">漢数字・音便読み変換・時刻読み練習</string>
+    <string name="ui_m7_progress">数詞変換 + クイズ</string>
+    <string name="ui_courses_personal_lists_sub">保存したお気に入り・自作デッキ</string>
+
+    <!-- 検索・リスト -->
+    <string name="ui_search_placeholder">漢字・SKIP(例 4-1-4)・ローマ字・意味...</string>
+    <string name="ui_search_all">すべて</string>
+    <string name="ui_search_intro_eyebrow">オフライン辞書</string>
+    <string name="ui_search_intro_desc">漢字2,494字・語彙16,725語・かな・文法61章を横断検索します。</string>
+    <string name="ui_search_empty" formatted="false">「%1$s」に一致する項目は見つかりませんでした。</string>
+    <string name="ui_list_save_title" formatted="false">%1$s を保存</string>
+    <string name="ui_list_save_to_title" formatted="false">%1$s をリストに追加</string>
+    <string name="ui_list_added" formatted="false">%1$s に追加しました</string>
+    <string name="ui_list_removed" formatted="false">%1$s から削除しました</string>
+    <string name="ui_list_saved_status">保存済み</string>
+    <string name="ui_list_add_status">追加</string>
+    <string name="ui_list_create_label">新しいリスト名</string>
+    <string name="ui_list_create_save">作成して保存</string>
+
+    <!-- 詳細・各画面 -->
+    <string name="ui_kana_eyebrow">五十音図</string>
+    <string name="ui_kana_gojuon">清音 (基本)</string>
+    <string name="ui_kana_dakuten">濁音・半濁音</string>
+    <string name="ui_kana_yoon">拗音</string>
+    <string name="ui_kana_practice_quiz">クイズで練習</string>
+    <string name="ui_kana_guide_hira">ひらがな筆順ガイド</string>
+    <string name="ui_kana_guide_kata">カタカナ筆順ガイド</string>
+    <string name="ui_kana_strokes_count" formatted="false">%1$d 画</string>
+    <string name="ui_kana_drill_btn" formatted="false">%1$s を演習</string>
+    <string name="ui_strokes_unavailable">この異体字の筆順データは収録されていません。</string>
+
+    <string name="ui_kanji_eyebrow">収録漢字 2,494 字</string>
+    <string name="ui_kanji_chars_count" formatted="false">%1$d 字</string>
+    <string name="ui_kanji_unlisted">級外・その他</string>
+    <string name="ui_kanji_secondary">中学校以降</string>
+    <string name="ui_kanji_jinmeiyo">人名用等</string>
+    <string name="ui_kanji_grade" formatted="false">小学%1$d年</string>
+    <string name="ui_kanji_empty_personal">個人漢字リストがまだありません。漢字詳細で保存するか、統計タブから作成してください。</string>
+    <string name="ui_kanji_filter_hint">漢字・意味・SKIPで絞り込み</string>
+    <string name="ui_kanji_draw_quiz">手書き / クイズ</string>
+    <string name="ui_kanji_no_gloss">訳語なし</string>
+    <string name="ui_kanji_loading" formatted="false">%1$s を読み込み中...</string>
+    <string name="ui_kanji_practice_writing" formatted="false">「%1$s」を書いて練習</string>
+    <string name="ui_kanji_readings">読み方</string>
+    <string name="ui_kanji_on_kun_note">音読み（下段は訓読み）</string>
+    <string name="ui_kanji_no_on">音読みの登録なし</string>
+    <string name="ui_kanji_components">構成要素・部首</string>
+    <string name="ui_kanji_ref_indices">辞典インデックス</string>
+    <string name="ui_kanji_meaning_unavailable">訳語なし</string>
+
+    <string name="ui_vocab_eyebrow">日本語語彙辞典 · 16,725語</string>
+    <string name="ui_vocab_title">語彙エクスプローラー</string>
+    <string name="ui_vocab_words_count" formatted="false">%1$d 語</string>
+    <string name="ui_vocab_general">一般語彙</string>
+    <string name="ui_vocab_filter_hint">漢字・読み・意味で絞り込み...</string>
+    <string name="ui_vocab_drill">語彙テスト</string>
+    <string name="ui_vocab_empty_personal">個人語彙リストはまだ空です。単語カードのブックマークから追加できます。</string>
+    <string name="ui_vocab_empty_filter">条件に一致する語彙がありません。</string>
+
+    <string name="ui_particles_eyebrow">助詞の用法と例文</string>
+    <string name="ui_particles_title">日本語の助詞</string>
+    <string name="ui_particles_selected">選択中の助詞</string>
+    <string name="ui_particles_quick_check" formatted="false">ミニ確認 (%1$s): 正しい助詞を選択</string>
+    <string name="ui_particles_none">なし</string>
+
+    <string name="ui_grammar_eyebrow">Tae Kim 日本語文法ガイド</string>
+    <string name="ui_grammar_title">文法チャプター</string>
+    <string name="ui_grammar_filter_hint">章タイトルを検索（例: te-form, particles）...</string>
+    <string name="ui_grammar_reader_eyebrow">文法リーダー</string>
+    <string name="ui_grammar_audio">音声</string>
+    <string name="ui_grammar_stop">停止</string>
+    <string name="ui_grammar_next">次の章へ</string>
+
+    <string name="ui_numbers_eyebrow">数え方・時刻</string>
+    <string name="ui_numbers_tab_composer">漢数字変換</string>
+    <string name="ui_numbers_tab_clock">時刻読み</string>
+    <string name="ui_numbers_tab_table">基本数表</string>
+    <string name="ui_numbers_quiz">数字クイズ</string>
+    <string name="ui_numbers_value" formatted="false">数値: %1$d</string>
+    <string name="ui_numbers_try_euphonic">音便変化の例</string>
+    <string name="ui_numbers_random">ランダム (0〜99,999)</string>
+    <string name="ui_numbers_hour" formatted="false">時: %1$d時</string>
+    <string name="ui_numbers_minute" formatted="false">分: %1$d分</string>
+    <string name="ui_numbers_irregular_time">特殊な時刻読み例（4/7/9時、〜分音便）</string>
+
+    <!-- フラッシュカード -->
+    <string name="ui_deck_eyebrow" formatted="false">%1$s デッキ</string>
+    <string name="ui_deck_progress" formatted="false">%1$d / %2$d</string>
+    <string name="ui_deck_loading">カードを読み込んでいます...</string>
+    <string name="ui_deck_complete_eyebrow">学習完了</string>
+    <string name="ui_deck_empty">このデッキには項目がありません</string>
+    <string name="ui_deck_finished">デッキ完了</string>
+    <string name="ui_deck_stats" formatted="false">覚えた %1$d · もう一度 %2$d（達成率 %3$d%%）</string>
+    <string name="ui_deck_drill_missed" formatted="false">間違えた %1$d 枚を復習</string>
+    <string name="ui_deck_badge_got_it">覚えた</string>
+    <string name="ui_deck_badge_again">もう一度</string>
+    <string name="ui_deck_got_it">覚えた</string>
+    <string name="ui_deck_again">もう一度</string>
+    <string name="ui_deck_hint_back">スワイプまたはボタンで記録</string>
+    <string name="ui_deck_hint_front">タップで裏返す · スワイプで判定</string>
+    <string name="ui_deck_strokes">筆順</string>
+    <string name="ui_deck_prefs_eyebrow">デッキ設定</string>
+    <string name="ui_deck_prefs_title">カード表示オプション</string>
+    <string name="ui_deck_face_jp_first">日本語 -> 意味</string>
+    <string name="ui_deck_face_meaning_first">意味 -> 日本語</string>
+    <string name="ui_deck_show_romaji">ローマ字ヒントを表示</string>
+    <string name="ui_deck_sort_weak">苦手な項目を先に出す</string>
+    <string name="ui_deck_reshuffle">デッキをシャッフル</string>
+
+    <!-- クイズ・手書き判定 -->
+    <string name="ui_test_question" formatted="false">第 %1$d / %2$d 問</string>
+    <string name="ui_test_correct_count" formatted="false">%1$d/%2$d 正解</string>
+    <string name="ui_test_preparing">出題問題を準備中...</string>
+    <string name="ui_test_complete">クイズ終了</string>
+    <string name="ui_test_no_questions">出題できる問題がありません</string>
+    <string name="ui_test_score" formatted="false">結果: %1$d / %2$d (%3$d%%)</string>
+    <string name="ui_test_missed_note" formatted="false">復習優先リストに追加: %1$s</string>
+    <string name="ui_test_drill_missed">間違えた項目をカードで復習</string>
+    <string name="ui_test_verify_strokes" formatted="false">筆順を判定 (%1$d/%2$d)</string>
+    <string name="ui_test_appeal">この回答を正解にする</string>
+    <string name="ui_test_kana_placeholder">下の五十音キーで入力...</string>
+    <string name="ui_test_finish_save">終了して記録を保存</string>
+    <string name="ui_test_next_q">次の問題</string>
+    <string name="ui_test_exit_title">クイズを終了しますか？</string>
+    <string name="ui_test_exit_msg" formatted="false">これまでの %1$d/%2$d 問の記録を保存して終了しますか？</string>
+    <string name="ui_test_save_exit">保存して終了</string>
+    <string name="ui_test_keep_going">続ける</string>
+    <string name="ui_test_verdict_perfect" formatted="false">完璧です！ %1$s</string>
+    <string name="ui_test_verdict_order" formatted="false">形は良好ですが書き順が異なります (%1$s)</string>
+    <string name="ui_test_verdict_dir" formatted="false">書き順は一致していますが筆順の向きを確認してください (%1$s)</string>
+    <string name="ui_test_verdict_count" formatted="false">画数 %1$d 画に対し %2$d 画描かれました (%3$s)</string>
+    <string name="ui_test_verdict_shape" formatted="false">%1$s の形と一致しませんでした</string>
+
+    <!-- 統計 (Iteration 2) -->
+    <string name="ui_progress_eyebrow">分析・マイリスト</string>
+    <string name="ui_progress_title">学習統計</string>
+    <string name="ui_progress_sub">オフライン学習履歴と習得バランス</string>
+    <string name="ui_stats_recovery_eyebrow">弱点リカバリー</string>
+    <string name="ui_stats_recovery_title" formatted="false">要復習アイテム (%1$d件)</string>
+    <string name="ui_stats_recovery_sub">間違えた文字や単語を今すぐ集中復習します</string>
+    <string name="ui_stats_drill_now">今すぐ復習</string>
+    <string name="ui_stats_empty_chart_title">学習データはまだありません</string>
+    <string name="ui_stats_empty_chart_sub">3分間のドリルまたはカード学習を完了するとグラフが表示されます。</string>
+    <string name="ui_stats_start_3min">3分セッションを開始</string>
+    <string name="ui_progress_all_subjects">すべて</string>
+    <string name="ui_progress_answered_sub" formatted="false">累計 %1$d 問回答</string>
+    <string name="ui_progress_weak_sub" formatted="false">要復習 %1$d 件</string>
+    <string name="ui_progress_chart_eyebrow">学習グラフ</string>
+    <string name="ui_progress_chart_sub">棒グラフをタップして日別詳細を表示</string>
+    <string name="ui_progress_chart_empty">この期間の学習記録はまだありません。テストや単語カードを始めると記録されます。</string>
+    <string name="ui_progress_chart_tooltip" formatted="false">%1$s: %2$d 件（%3$d 回, 正答率 %4$d%%）</string>
+    <string name="ui_progress_cat_mastery">分野別習得率</string>
+    <string name="ui_progress_personal_lists">マイ学習リスト</string>
+    <string name="ui_progress_new">新規</string>
+    <string name="ui_progress_lists_empty">苦手な漢字や単語をまとめたオリジナルデッキを作成できます。</string>
+    <string name="ui_progress_create_list">リストを作成</string>
+    <string name="ui_progress_new_list_title">新しい学習リスト</string>
+    <string name="ui_progress_list_name_label">リスト名</string>
+    <string name="ui_progress_rename_list_title">リスト名を変更</string>
+    <string name="ui_progress_deck_kanji">漢字デッキ</string>
+    <string name="ui_progress_deck_vocab">語彙デッキ</string>
+
+    <!-- 設定 (Iteration 2 + 診断アコーディオン) -->
+    <string name="ui_settings_eyebrow">設定・データ管理</string>
+    <string name="ui_settings_title">設定</string>
+    <string name="ui_settings_sub">学習ペース・外観・オフラインバックアップ</string>
+    <string name="ui_settings_study_eyebrow">学習設定</string>
+    <string name="ui_settings_romaji_hints">ローマ字の読みヒントを表示</string>
+    <string name="ui_settings_help_eyebrow">ヘルプ・ガイド</string>
+    <string name="ui_settings_replay_tour">クイックツアーを再生</string>
+    <string name="ui_settings_replay_tour_sub">ホーム画面の主要機能を順番にご案内します</string>
+    <string name="ui_settings_change_level">開始レベルを変更</string>
+    <string name="ui_settings_level_updated">開始レベルを更新しました。</string>
+    <string name="ui_settings_diag_eyebrow">詳細・システム診断</string>
+    <string name="ui_settings_diag_title">オフライン辞書の健全性・保存情報</string>
+    <string name="ui_settings_diag_sub">タップして整合性チェックと収録件数を表示</string>
+    <string name="ui_settings_db_eyebrow">データベース整合性（内部ストレージ）</string>
+    <string name="ui_settings_db_verify">整合性確認</string>
+    <string name="ui_settings_db_verified">確認済み</string>
+    <string name="ui_settings_db_reextract">DBを再展開</string>
+    <string name="ui_settings_db_reextracted">参照データベースを再展開しました。</string>
+    <string name="ui_settings_appearance_eyebrow">外観・フィードバック</string>
+    <string name="ui_settings_theme_light">ウォームライト</string>
+    <string name="ui_settings_theme_dark">オブシディアンダーク</string>
+    <string name="ui_settings_theme_system">システム設定に従う</string>
+    <string name="ui_settings_enable_motion">アニメーション・画面遷移を有効化</string>
+    <string name="ui_settings_enable_haptics">触覚フィードバック (ハプティクス)</string>
+    <string name="ui_settings_font_default">日本語フォント: システム標準</string>
+    <string name="ui_settings_font_custom" formatted="false">日本語フォント: %1$s</string>
+    <string name="ui_settings_font_load">.ttf/.otf を読み込む</string>
+    <string name="ui_settings_font_reset">標準フォントに戻す</string>
+    <string name="ui_settings_lang_eyebrow">表示言語 (Indonesia · English · 日本語)</string>
+    <string name="ui_settings_lang_gloss_note">辞書内の訳語データは収録言語（英語等）と日本語の読みで表示されます。</string>
+    <string name="ui_settings_default_algo">標準の出題アルゴリズム</string>
+    <string name="ui_settings_default_input">標準のテスト回答方式</string>
+    <string name="ui_settings_daily_goal">1日の目標（項目数）</string>
+    <string name="ui_settings_backup_eyebrow">バックアップ・復元 (SAF)</string>
+    <string name="ui_settings_export">書き出し</string>
+    <string name="ui_settings_import">読み込み</string>
+    <string name="ui_settings_reset_weights">学習重みをリセット</string>
+    <string name="ui_settings_reset_dialog_title">学習重みをリセットしますか？</string>
+    <string name="ui_settings_reset_dialog_msg">文字と語彙の習熟LEDがすべて未学習状態に戻ります。マイリストは保持されます。</string>
+    <string name="ui_settings_reset_confirm">リセットする</string>
+    <string name="ui_settings_reset_done">学習重みをリセットしました。</string>
+    <string name="ui_settings_about_eyebrow">クレジット・出典</string>
+    <string name="ui_settings_play_clip">音声再生</string>
+    <string name="ui_settings_stop_clip">停止</string>
+    <string name="ui_credits_contributors_eyebrow">モダナイズ貢献者 · v4.0</string>
+    <string name="ui_credits_rhavans_role">GitHub @RhaVans · プロジェクト統括・設計</string>
+    <string name="ui_credits_hydro_role">Gemini (Gemini 4 Hydrogen) · AI共同開発・UI/モーション</string>
+    <string name="ui_credits_author_eyebrow">原作者</string>
+    <string name="ui_credits_atomusk_role">Atomusk · オリジナル版 Obenkyo (v3.x) 開発者</string>
+    <string name="ui_credits_sources_eyebrow">オープンデータ・Creative Commons 出典</string>
+    <string name="ui_credits_src_kanjivg">漢字筆順SVGパス・構成要素データ</string>
+    <string name="ui_credits_src_kanjidic">漢字の音訓読み・画数・多言語意味データ</string>
+    <string name="ui_credits_src_edict">日本語語彙データ・フランス語訳 (JFrench)</string>
+    <string name="ui_credits_src_tatoeba">例文コーパス・助詞穴埋め用例</string>
+    <string name="ui_credits_src_taekim">Tae Kim 日本語文法ガイド (CC BY-NC-SA 3.0)</string>
+    <string name="ui_credits_src_tanos">JLPT N5〜N1 漢字・語彙レベル分類データ</string>
+    <!-- 診断アコーディオン専用（初期状態は折りたたみ） -->
+    <string name="ui_db_healthy" formatted="false">正常 · PRAGMA quick_check: %1$s</string>
+    <string name="ui_db_error" formatted="false">エラー: %1$s</string>
+    <string name="ui_db_summary" formatted="false">INFO: 漢字%1$d字 · EDICT: %2$d語 · KANJIVG: %3$d件 · TATOEBA: %4$d例文</string>
+
+    <!-- オンボーディング・スポットライトツアー -->
+    <string name="ui_onb_welcome_title">自分のペースで日本語を学ぼう、完全オフラインで。</string>
+    <string name="ui_onb_welcome_body">筆順ガイド付き漢字2,494字、語彙16,725語、単語カード、反復練習ドリルをすべてネット接続なしで学べます。</string>
+    <string name="ui_onb_get_started">はじめる</string>
+    <string name="ui_onb_continue">続ける</string>
+    <string name="ui_onb_place_title">どこから始めますか？</string>
+    <string name="ui_onb_place_sub">最初の学習コースと復習カードをレベルに合わせて調整します。</string>
+    <string name="ui_onb_opt_hira_title">まったくの初心者</string>
+    <string name="ui_onb_opt_hira_sub">ひらがな・カタカナから始める</string>
+    <string name="ui_onb_opt_n5_title">かなは読める</string>
+    <string name="ui_onb_opt_n5_sub">JLPT N5 の漢字と単語から始める</string>
+    <string name="ui_onb_opt_n4_title">中級・経験者</string>
+    <string name="ui_onb_opt_n4_sub">JLPT N4 の語彙・漢字から続ける</string>
+    <string name="ui_onb_pace_title">1日の学習目標を決めましょう</string>
+    <string name="ui_onb_pace_sub">毎日の少しの積み重ねが定着につながります。いつでも変更できます。</string>
+    <string name="ui_onb_pace_casual">気軽 · 10</string>
+    <string name="ui_onb_pace_steady">着実 · 20</string>
+    <string name="ui_onb_pace_focused">集中 · 40</string>
+    <string name="ui_onb_pace_items_hint" formatted="false">1日 %1$d 件</string>
+    <string name="ui_onb_trial_title">最初の3枚を試してみましょう</string>
+    <string name="ui_onb_trial_sub">カードをタップして読みや意味を確認し、覚えていたかを記録します。</string>
+    <string name="ui_onb_trial_progress" formatted="false">カード %1$d / %2$d</string>
+    <string name="ui_onb_trial_flip_prompt">タップして意味を表示</string>
+    <string name="ui_onb_trial_flip_btn">カードをめくる</string>
+    <string name="ui_onb_win_title">素晴らしいスタートです！</string>
+    <string name="ui_onb_win_sub" formatted="false">連続学習1日目を達成 · 今日 %1$d/%2$d 件</string>
+    <string name="ui_onb_win_cta">ホームへ進む</string>
+    <string name="ui_tour_next">次へ</string>
+    <string name="ui_tour_done">完了</string>
+    <string name="ui_tour_s1_title">毎日のスマート学習</string>
+    <string name="ui_tour_s1_body">ここをタップすると、苦手な項目や現在のレベルに合わせた短時間ドリルをすぐ開始できます。</string>
+    <string name="ui_tour_s2_title">今日の漢字・単語カード</string>
+    <string name="ui_tour_s2_body">タップして読みや意味を確認し、お気に入りをマイリストへ保存できます。</string>
+    <string name="ui_tour_s3_title">全ライブラリを探索</string>
+    <string name="ui_tour_s3_body">段階別コース、漢字2,494字、語彙辞典、文法ガイド、筆順練習へアクセスできます。</string>
+    <string name="ui_kana_twin_label" formatted="false">%1$s (%2$s) · 対応文字: %3$s</string>
+    <string name="ui_list_detail_eyebrow" formatted="false">%1$s マイリスト</string>
+    <string name="ui_rename">名前変更</string>
+    <string name="ui_delete">削除</string>
+    <string name="ui_cat_kanji_jlpt" formatted="false">JLPT N%1$d 漢字</string>
+    <string name="ui_cat_vocab_jlpt" formatted="false">JLPT N%1$d 語彙</string>
+</resources>

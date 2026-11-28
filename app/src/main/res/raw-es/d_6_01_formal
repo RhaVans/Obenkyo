@@ -1,0 +1,103 @@
+<body>
+<title>Expresiones Formales　（である、ではない）</title><h1>Expresiones Formales </h1>
+<h2 id="part1">¿A qué te refieres cuando hablas de expresiones formales?</h2>
+Hasta ahora hemos aprendido lenguaje informal, formal y honorífico. ¿A qué me refiero entonces cuando hablo de expresiones formales? Creo que todos sabemos a qué tipo de lenguaje me refiero. Es el que se utiliza al dar  charlas, en el que se escriben los reportajes y el que se oye en los documentales. Aunque discutir acerca de lo que es un buen estilo literario va más allá de las pretensiones de esta guía, vamos a ocuparnos de algunas de las expresiones gramaticales que aparecen en este tipo de lenguaje. Lo cual no equivale a decir que no aparezca cuando se habla en el día a día, porque aparece.
+<h2 id="part2">El uso de  「である」 para afirmar,  en tono autoritario, que algo es de una determinada forma</h2>
+Ya hemos aprendido a hablar con nuestros amigos en lenguaje informal, a nuestros superiores en lenguaje formal y a nuestros clientes en lenguaje honorífico / humilde. Aprendimos  「だ」、「です」 y 「でございます」 para expresar el estado-de-ser de los distintos grados de educación.
+Hay algunas formas más de estado-de-ser que se utilizan principalmente para que, al declarar hechos,  suene neutral u oficial - 「である」. Como con los otros,
+se añade 「である」 al nombre o adjetivo que representa el estado.
+<h3>Ejemplos</h3>
+（１）　吾輩は猫<em>である</em> - Soy un gato. (éste es el título de una famosa novela de 夏目漱石)
+
+<p>
+Como estoy muy perezoso para ponerme a buscar, vamos a abreviar yendo directamente a la versión japonesa de <a href="http://ja.wikipedia.org/">Wikipedia</a>
+a ver algunos artículos al azar yendo al link 「おまかせ表示」.
+<br />
+（２）　混合物(こんごうぶつ, mezcla) とは、2種類以上の純物質が混じりあっている物質<em>である</em>。(<a href="http://ja.wikipedia.org/wiki/混合物">Wikipedia - 混合物</a>, Julio del 2004)
+<br />
+－ Una amalgama es una mezcla de dos o más sustancias puras.</p>
+
+<p>Para que te hagas  una idea de cómo al cambiar el  「である」 cambia el tono,  he añadido algunas cosas a la frase.</p>
+<ol>
+<li>
+混合物は<em>何</em>？
+<br />混合物は、2種類以上の純物質が混じりあっている物質<em>だ</em>。
+</li>
+<li>
+混合物は<em>何ですか</em>？
+<br />混合物は、2種類以上の純物質が混じりあっている物質<em>です</em>。
+</li>
+<li>
+混合物は<em>何でしょうか</em>。
+<br />混合物は、2種類以上の純物質が混じりあっている物質<em>でございます</em>。
+</li>
+
+<li>
+混合物<em>とは</em>？
+<br />混合物は、2種類以上の純物質が混じりあっている物質<em>である	</em>。
+</li>
+
+</ol>
+
+<p>Los artículos del periódico son diferentes en que su principal objetivo es plasmar hechos de actualidad lo más concisa y rápidamente    posible.  A esto se debe que 「である」 no se utilice normalmente en los artículos de los periódicos, prefiriéndose usar 「だ」 o no usar nada en absoluto. Aunque, en general, como los artículos de las revistas refieren,  bien hechos que han tenido lugar, bien citas, casi todas las frases terminan de todas formas en la forma de diccionario.</p>
+<p>
+（１）　国土交通省は２年後に利用率を７０％まで引き上げる考えで、買い替え時に利用する気になるかどうかがカギになりそう<em>だ</em>。
+（<a href="http://www.asahi.com/business/update/0816/028.html">朝日新聞</a>,  2004/8/16）
+<br />
+－Con idea de aumentar la tasa de utilización al  70% en dos años, parece probable que la clave pase a ser si el ministro de tierra, infraestructura y transporte va a utilizarla cuando compre recambios.</p>
+
+<h2 id="part3">La forma negativa de 「である」</h2>
+Como la forma <span title="3_05" class="link">negativa</span> de 「ある」 es 「ない」, sería de esperar que lo opuesto a 「である」 fuera 「でない」.
+Sin embargo, por alguna razón que desconozco, hay que poner la <span title="3_02" class="link">partícula de tema</span> delante de 「ない」, con lo que se obtiene 「ではない」.
+
+<h3>Ejemplo</h3>
+（１）　これは不公平<em>ではない</em>でしょうか。- ¿Considerarías a esto una injusticia?
+<br />
+（２）　言語は簡単にマスターできること<em>ではない</em>。- Un idioma no es algo que pueda dominarse fácilmente.
+
+<div class="sumbox">
+<span class="summary">El uso de  「である」 para que algo suene oficial</span>
+<ul class="plain">
+<li>Añadir 「である」 al verbo o adjetivo al que se refiere el estado-de-ser.</li>
+<li>例）　学生 → 学生<em>である</em></li>
+<li>Para la forma negativa añadir 「ではない」 al verbo o adjetivo a que se refiere el estado-de-ser.</li>
+<li>例）　学生 → 学生<em>ではない</em></li>
+<li>Para el pasado, utilizar el <span title="3_06" class="link">pasado</span> normal de 「ある」</li>
+</ul>
+<center>
+<table border="1" cellpadding="5">
+<caption>
+Cuadro completo de la conjugación  de 「である」
+</caption>
+<tr align="center">
+  <th colspan="2">Positivo</th>
+  <th colspan="2">Negativo</th>
+</tr>
+
+<tr align="center"><td>学生<em>である</em></td>
+  <td>es estudiante</td><td>学生<em>ではない</em></td>
+  <td>no es estudiante </td>
+</tr>
+<tr align="center"><td>学生<em>であった</em></td>
+  <td>era estudiante </td><td>学生<em>ではなかった</em></td>
+  <td>no era estudiante </td>
+</tr>
+
+</table>
+</center>
+
+</div>
+
+<h2 id="part4">Frases subordinadas secuenciales en el idioma formal</h2>
+En la lección sobre <span title="4_04" class="link">Frases Compuestas</span>, aprendimos a usar la <span title="4_04" class="link">forma -te</span> de los verbos para expresar acciones secuenciales múltiples dentro de una frase.  Esto, sin embargo, solo se utiliza en el habla diaria. En discursos, narraciones y publicaciones, para describir acciones secuenciales se utiliza simplemente la <span title="4_01" class="link">raíz del verbo</span> en lugar de la forma -te. En los artículos de los periódicos  concretamente, en atención a la brevedad, se prefiere  siempre la raíz del verbo a la forma -te.
+<h3>Ejemplos</h3>
+（１）　花火（はなび）は、火薬と金属の粉末を混ぜたものに火を<em>付け</em>、燃焼時の火花を楽しむためのもの。
+（<a href="http://ja.wikipedia.org/wiki/花火">Wikipedia - 花火</a>, Agosto del 2004）
+<br />
+－Los fuegos artificiales (flor de fuego) consisten en prender fuego a una mezcla de pólvora y polvo de metal por el disfrute de ver los fuegos que se producen en el momento de la combustión.<br />
+（２）　企業内の顧客データを利用<em>し</em>、彼の行方を調べることが出来た。- Fue capaz de conocer su paradero utilizando los datos internos de los empleados de la compañía.
+<p>Para las formas <span title="4_05" class="link">～ている </span> la raíz pasa a ser 「～てい」 pero, como esto no queda demasiado bien en medio de una frase, se suele utilizar la <span title="5_02" class="link">forma humilde</span> de 「いる」 que, como recordarás,  es  「おる」. Esto es nada más que para que se pueda utilizar  「おり」
+en lugar de solo 「い」 para conectar frases subordinadas. No tiene nada que ver con el aspecto humilde de  「おる」
+<br />
+（３）　この旅館は、様々な新しい設備が<em>備えており</em>、とても快適だった。- Este hotel japonés, al haber sido equipado con varias nuevas instalaciones, era muy confortable.</p>
+</body>

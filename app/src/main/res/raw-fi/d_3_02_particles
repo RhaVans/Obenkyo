@@ -1,0 +1,80 @@
+<body>
+<title>Partikkelien esittely （は、も、が）</title>    
+<h1>Pari peruspartikkelia</h1>				
+<h2 id="part1">Kieliopillisten merkitysten määrittäminen partikkeleilla</h2>
+Nyt hyödynnämme sen mitä edellisessä osassa opittiin liittämällä kaksi substantiivia toisiinsa. Tämä tapahtuu käyttämällä partikkeleita. Partikkelit ovat yksi tai kaksi sanan perään liitettävää hiragana-tavua, joiden avulla määritetään millaisessa kieliopillisessa merkityksessä sana toimii lauseessa. Oikeiden partikkeleiden käyttäminen on todella tärkeää, koska lauseen koko merkitys saattaa muuttua partikkelia vaihtamalla. Esimerkiksi lause "Syö kalaa" voidaan muuttaa muotoon "Kala syö" vaihtamalla yhtä ainoaa partikkelia.
+
+<h2 id="part2">Teema-partikkeli 「は」</h2>
+Ensimmäinen opiskeltava partikkeli on teema-partikkeli. Teema-partikkeli määrittää sen mistä ollaan puhumassa eli siis kertoo lauseen puheenaiheen. Otetaan esimerkiksi vaikka lause "Ei opiskelija". Tämä on täysin käypä lause japanissa, mutta se ei sano juuri mitään, jos ei tiedetä mistä lauseessa puhutaan. Teema-partikkeli sallii siis sen asian ilmaisemisen, mitä lause käsittelee. Teema-patikkeli kirjoitetaan merkillä 「は」. Tämä merkkihän äännetään normaalisti / ha /, mutta se äännetään vain tässä tapauksessa / wa /.
+
+<h3>Esimerkki 1</h3>
+ペッカ：　リーサ<em>は</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Oletko (Liisa) opiskelija?
+
+<br />リーサ：　<span title="うん - joo" class="popup">うん</span>、<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>。- Joo, olen.
+
+<p>Esimerkissä Pekka osoittaa, että hänen kysymyksensä koskee Liisaa. Huomaa kuinka kopula 「だ」 on jätetty pois ja kuitenkin suomenkieliset käännökset ovat 'oletko' ja 'olen'. Koska tiedämme, että teema on Liisa, me emme tarvitse mitään muuta arvataksemme, että hän on opiskelija. Itse asiassa, koska Pekka kysyy kysymyksen, hän <i>ei voi</i> liittää kopulaa 「だ」 lauseen loppuun. Se nimittäin kuulostaa siltä, että sanoisi samaan aikaan väitelauseen ja kysyisi kysymyksen.</p>
+
+<h3>Esimerkki 2</h3>
+ペッカ）　ユッシ<em>は</em><span title="あした - huominen" class="popup">明日</span>？- Onko Jussi huominen?<br/>
+
+リーサ）　<span title="あした - huominen" class="popup">明日</span>じゃない。- Ei huominen.
+
+<p>Koska esimerkistä ei ole saatavilla kontekstia, meillä ei ole tarpeeksi tietoa, jotta voisimme saada tästä keskustelusta mitää tolkkua. Ilmiselvästi siinä ei ole mitään järkeä, että Jussi oikeasti <b>on</b> huominen. Kun lauseelle annetaan konteksti, se voi tarkoittaa mitä tahansa, niin kauan kuin lauseella on jotain tekemistä Jussin ja huomisen kanssa. Pekka ja Liisa saattavat esimerkiksi jutella siitä, milloin koe pidetään.</p>
+
+<h3>Esimerkki 3</h3>
+リーサ）　<span title="きょう - tänään" class="popup">今日</span>は<span title="しけん - koe" class="popup">試験</span>だ。- Tänään on koe.<br/>
+
+ペッカ）　ユッシは？ - Entä Jussi?<br/>
+リーサ）　ユッシは<span title="あした - huominen" class="popup">明日</span>。 - Jussi on huomenna. (Mitä tulee Jussiin, koe on huomenna.)
+
+<p>Nyt on tajuttava se kuinka yleispätevä teema voi todellakin olla. Puheenaihe voi viitata mihin tahansa tekoon tai kohteeseen, jotka voivat olla mistä tahansa lähtöisin, mukaan lukien muut lauseet. Esimerkiksi ylläolevan keskustelun viimeissä lauseessa ei esiinny kertaakan sana "koe" vaikka lauseen merkitys onkin se milloin Jussin koe pidetään!</p>
+
+<p>Tutustumme täsmällisempään ja kiinteämmin itse lauseeseen liittyvään partikkeliin, tunniste-partikkeliin, tämän oppitunnin lopussa.</p>
+
+<h2 id="part3">Mukaanlukeva teema-partikkeli 「も」</h2>
+Toinen partikkeli, joka on hyvin samankaltainen kuin teema-partikkeli, on mukaanlukeva teema-partikkeli. Periaatteessa se on sama asia kuin teema-partikkeli, mutta sillä on lisäksi merkitys "myös" tai "-kin". Sen avulla voidaan siis esitellä toinen puheenaihe nykyisen puheen aiheen rinnalle. Mukaanlukeva teema-partikkeli on hiragana-merkki 「も」 ja sen käyttö voidaan selittää parhaiten esimerkkien avulla.
+
+<h3>Esimerkki 1</h3>
+ペッカ：　リーサは<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Oletko (Liisa) opiskelija?<br />
+
+リーサ：　うん、トミ<em>も</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>。- Joo, (ja) Tomi<em>kin</em> on opiskelija.
+
+<p>Huomaa, että Liisan täytyy olla yhdenmukainen ottaessaan uuden aiheen mukaan lauseeseen. Ei olisi mitään järkeä sanoa:"Olen opiskelija ja Tomi ei ole myöskään opiskelija". Sen sijaan Liisa voisi käyttää 「は」-partikkelia mukaanlukemisen poistamisessa, kuten seuraavassa esimerkissä.</p>
+
+<h3>Esimerkki 2</h3>
+ペッカ：　リーサは<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Oletko (Liisa) opiskelija?<br />
+リーサ：　うん、<span title="mutta" class="popup">でも</span>トミ<em>は</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>じゃない。- Joo, mutta Tomi ei ole opiskelija.
+
+<h3>Esimerkki 3</h3>
+On myös kolmas mahdollisuus.<br />
+ペッカ：　リーサは<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Oletko (Liisa) opiskelija?<br />
+リーサ：　ううん、トミ<em>も</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>じゃない。- En, eikä Tomikaan ole opiskelija.
+
+<p>Mutta miksi ihmeessä Liisa yht'äkkiä alkaa puhua Tomista vaikka Pekka kysyy Liisaan liittyvästä asiasta? Ehkä Tomi seisoo Liisan vieressä ja hän haluaa ottaa Tomin mukaan keskusteluun.</p>
+
+<h2 id="part4">Tunniste-partikkeli 「が」</h2>
+
+Ok, nyt osaamme määrittää uuden teeman ja puheenaiheen käyttämällä 「は」 ja 「も」 partikkeleita. Mutta entä jos emme tiedä mikä teema on? Entä jos haluamme kysyä "Kuka on opiskelija?". Tarvitsemme siis jonkinlaisen tunnisteen, koska emme tiedä kuka opiskelija on. Jos käytämme teema-partikkelia, kysymyksestä tulee "Onko kuka opiskelija?" ja siinä ei ole kovin paljon järkeä, koska "kuka" ei ole todellinen henkilö.
+
+<p>Tässä kohtaa 「が」 partikkeli astuu kehiin. Siihen viitataan myös subjekti-partikkelina, mutta minä en pidä tästä nimityksestä, koska subjekti tarkoittaa japanissa jotain täysin erilaista kuin suomen kieliopissa. Sen sijaan ryhdyn kutsumaan sitä <i>tunniste-partikkeliksi</i>, koska se osoittaa, että puhuja haluaa tunnistaa jonkin yksilöimättömän asian.</p>
+
+<h3>Esimerkki 1</h3>
+ペッカ：　<span title="だれ - kuka" class="popup">誰</span><em>が</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Kuka on opiskelija?<br />
+リーサ：　ユッシ<em>が</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>。- Jussi on opiskelija.
+
+<p>Pekka haluaa tunnistaa kuka kaikkien mahdollisten ehdokkaitten joukosta on opiskelija. Liisa vastaa, että Jussi on juuri tämä henkilö. Huomaa, että Liisa olisi voinut vastata myös käyttämällä teema-partikkelia osoittamaan, että Jussista puheen ollen, hän tietää että Jussi on opiskelija. Ero on nähtävissä seuraavassa esimerkissä.</p>
+
+<h3>Esimerkki 2</h3>
+（１）　<span title="だれ - kuka" class="popup">誰</span><em>が</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？ - Kuka on opiskelija?<br/>
+（２）　<span title="だれ - kuka" class="popup">誰</span><em>は</em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>？- Onko kuka opiskelija?<br/>
+（３）　<span title="がくせい - opiskelija, oppilas" class="popup">学生</span><em>は</em><span title="だれ - kuka" class="popup">誰</span>？- Onko opiskelija kuka?
+
+<p>Tovoittavasti huomaat, että kohdassa （１） halutaan tunnistaa tietty henkilö, joka on 'opiskelija', kun taas kohdassa （３） yksinkertaisesti vain puhutaan opiskelijasta. Partikkelia 「が」 ei voi korvata partikkelilla 「は」 kohdassa （１）, koska "kuka":sta tulisi lauseen teema ja kysymys muuttuisi muotoon: "Onko kuka opiskelija", kuten kohdassa （２）.</p>
+
+<p>Partikkeleiden 「は」 ja 「が」 käyttö saattaa näyttää hyvin samanlaiselta vain siksi, koska niiden eroavaisuuksia on mahdotonta kääntää suoraan suomeksi. Esimerkiksi 「<span title="わたし - minä" class="popup">私</span>は<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>」 ja
+「<span title="わたし - minä" class="popup">私</span>が<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>」 suomennetaan molemmat "Minä olen opiskelija".* Ne kuitenkin vain näyttävät samankaltaisilta, koska suomen kielessä ei voida ilmaista kontekstia niin ytimekkäästi kuin japanissa voidaan. Ensimmäinen lause 「<span title="わたし - minä" class="popup">私</span>は<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>」, koska 「<span title="わたし - minä" class="popup">私</span>」on teema, tarkoittaa siis "Mitä minuun tulee, olen opiskelija". Toisessa lauseessa 「<span title="わたし - minä" class="popup">私</span>」 kuitenkin täsmentää sitä kuka 「<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>」 on. Jos haluamme tietää kuka opiskelija on, 「が」-partikkeli kertoo meille että se on 「<span title="わたし - minä" class="popup">私</span>」. ("Minä olen se, joka on opiskelija")</p>
+
+<p>「が」-partikkelin voi myös aina ajatella vastaavan äänettömään kysymykseen. Esimerkiksi lauseella 「ジムが<span title="さかな - kala" class="popup">魚</span>だ」 voidaan vastata kysymyksiin "Kuka on kala?" tai "Kumpi näistä on kala?" tai jopa "Mistä ruoasta Jim pitää?". Tai vastaavasti lause 「<span title="これ - tämä" class="popup">これ</span>が<span title="くるま - auto" class="popup">車</span>」 voi vastata kysymyksiin "Kumpi on auto?" tai "Mikä on auto?". 「は」 and 「が」-partikkelit ovat varsin erilaisia kun niitä katsoo oikealta kannalta. 「が」-partikkeli määrittää jonkin asian erityisen ominaisuuden kun taas 「は」-partikkelia käytetään ainoastaan tuomaan keskusteluun uusia puheenaiheita. Tämän takia pidemmissä lauseissa on tapana erotaa teema muusta lauseesta pilkulla, jotta voidaan poistaan epäselvyys siitä mihin lauseen osiin teema viittaa.</p>
+
+<p><font size="-1">*No ainakin teknisesti se on kontekstin puuttuessa todennäköisin vaihtoehto.</font></p>
+</body>

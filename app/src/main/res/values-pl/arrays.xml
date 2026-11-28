@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="display_entries">
+        <item>Wyświetl wg poziomu szkolnego</item>
+        <item>Wyświetl wg poziomu JLPT</item>
+        <item>List by Remembering the Kanji chapters</item>
+    </string-array>
+    <string-array name="display_values">
+        <item>L</item>
+        <item>J</item>
+        <item>H</item>
+    </string-array>
+    <string-array name="game_kind_entries">
+        <item>Losowo</item>
+        <item>Losowo ważone</item>
+        <item>Każdy znak raz</item>
+    </string-array>
+    <string-array name="game_kind_values">
+        <item>R</item>
+        <item>P</item>
+        <item>O</item>
+    </string-array>
+    <string-array name="local">
+        <item>Domyślny</item>
+        <item>Deutsch</item>
+        <item>English</item>
+        <item>Español</item>
+        <item>Français</item>
+        <item>Lithuanian</item>
+        <item>Polski</item>
+        <item>Português</item>
+        <item>Русский</item>
+        <item>Svenska</item>
+        <item>ไทย</item>
+    </string-array>
+    <string-array name="local_code">
+        <item></item>
+        <item>de</item>
+        <item>en</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>lt</item>
+        <item>pl</item>
+        <item>pt</item>
+        <item>ru</item>
+        <item>sv</item>
+        <item>th</item>
+    </string-array>
+    <string-array name="theme_entries">
+        <item>Motyw czarny</item>
+        <item>Motyw biały</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>B</item>
+        <item>W</item>
+    </string-array>
+</resources>

@@ -1,0 +1,104 @@
+<body>
+<title>Introduction to Particles</title>
+<h1>Introduction to Particles</h1>        				
+<h2>Defining grammatical functions with particles</h2>
+<p>We want to now make good use of what we learned in the last lesson by associating a noun with another noun.  This is done with something called particles. Particles are one or more Hiragana characters that attach to the end of a word to define the grammatical function of that word in the sentence. Using the correct particles is very important because the meaning of a sentence can completely change just by changing the particles.  For example, the sentence "Eat fish." can become "The fish eats." simply by changing one particle.</p>
+<h2>The 「は」 topic particle</h2>
+<p>The first particle we will learn is the topic particle.  The topic particle identifies what it is that you're talking about, essentially the topic of your sentence.  Let's say a person says, "Not student."  This is a perfectly valid sentence in Japanese but it doesn't tell us much without knowing what the person is talking about.  The topic particle will allow us to express what our sentences are about.  The topic particle is the character 「は」.  Now, while this character is normally pronounced as /ha/, it is pronounced /wa/ only when it is being used as the topic particle.</p>
+<h3>Example 1</h3>
+<ol>
+<li>学生 【がく・せい】 - student</li>
+<li>うん - yes (casual)</li>
+</ol>
+<p>ボブ：　アリス<em>は</em><span title="がくせい - student" class="popup">学生</span>？<br />
+Bob: Is Alice (you) student?</p>
+<p>アリス：　<span title="うん - yeah, uh huh" class="popup">うん</span>、<span title="がくせい - student" class="popup">学生</span>。<br />
+Alice: Yeah, (I) am.</p>
+<p>Here, Bob is indicating that his question is about Alice. Notice that once the topic is established, Alice does not have to repeat the topic to answer the question about herself.</p>
+<h3>Example 2</h3>
+<ol>
+<li>明日 【あした】 - tomorrow</li>
+<li>ううん - no (casual)</li>
+</ol>
+<p>ボブ：　ジョン<em>は</em><span title="あした - tomorrow" class="popup">明日</span>？<br />
+Bob: John is tomorrow?</p>
+<p>アリス：　ううん、<span title="あした - tomorrow" class="popup">明日</span>じゃない。<br />
+Alice: No, not tomorrow.</p>
+<p>Since we have no context, we don't have enough information to make any sense of this conversation.  It obviously makes no sense for John to actually <b>be</b> tomorrow. Given a context, as long as the sentence has something to do with John and tomorrow, it can mean anything. For instance, they could be talking about when John is taking an exam.</p>
+<h3>Example 3</h3>
+<ol>
+<li>今日 【きょう】 - today</li>
+<li>試験 【しけん】 - exam</li>
+<li>明日 【あした】 - tomorrow</li>
+</ol>
+<p>アリス：　<span title="きょう - today" class="popup">今日</span>は<span title="しけん - exam" class="popup">試験</span>だ。<br />
+Alice: Today is exam.</p>
+<p>ボブ：　ジョンは？<br />
+Bob: What about John?</p>
+<p>アリス：　ジョンは<span title="あした - tomorrow" class="popup">明日</span>。<br />
+Alice: John is tomorrow. (As for John, the exam is tomorrow.)</p>
+<p>The last example shows how generic the topic of a sentence is.  A topic can be referring to any action or object from anywhere even including other sentences. For example, in the last sentence from the previous example, even though the sentence is about when the exam is for John, the word "exam" doesn't appear anywhere in the sentence!</p>
+<p>We'll see a more specific particle that ties more closely into the sentence at the end of this lesson with the identifier particle.</p>
+<h2>The 「も」 inclusive topic particle</h2>
+<p>Another particle that is very similar to the topic particle is the inclusive topic particle.  It is essentially the topic particle with the additional meaning of "also".  Basically, it can introduce another topic in addition to the current topic.  The inclusive topic particle is the 「も」 character and its use is best explained by an example.</p>
+<h3>Example 1</h3>
+<p>ボブ：　アリスは<span title="がくせい - student" class="popup">学生</span>？<br />
+Bob: Is Alice (you) student?</p>
+<p>アリス：　うん、トム<em>も</em><span title="がくせい - student" class="popup">学生</span>。<br />
+Alice: Yeah, and Tom is <em>also</em> student.</p>
+<p>The inclusion of 「も」 must be consistent with the answer. It would not make sense to say, "I am a student, and Tom is also not a student." Instead, use the 「は」 particle to make a break from the inclusion as seen in the next example.</p>
+<h3>Example 2</h3>
+<p>ボブ：　アリスは<span title="がくせい - student" class="popup">学生</span>？<br />
+Bob: Is Alice (you) student?</p>
+<p>アリス：　うん、でもトム<em>は</em><span title="がくせい - student" class="popup">学生</span>じゃない。<br />
+Alice: Yeah, but Tom is not student.</p>
+<p>Below is an example of inclusion with the negative.</p>
+<h3>Example 3</h3>
+<p>ボブ：　アリスは<span title="がくせい - student" class="popup">学生</span>？<br />
+Bob: Is Alice (you) student?</p>
+<p>アリス：　ううん、トム<em>も</em><span title="がくせい - student" class="popup">学生</span>じゃない。<br />
+Alice: No, and Tom is also not student.</p>
+<h2>The 「が」 identifier particle</h2>
+<p>Ok, so we can make a topic using the 「は」 and 「も」 particle. But what if we don’t know what the topic is? What if I wanted to ask, “Who is the student?” What I need is some kind of identifier because I don't know who the student is. If I use the topic particle, the question would become, “Is who the student?” and that doesn't make any sense because "who" is not an actual person.</p>
+<p>This is where the 「が」 particle comes into play. It is also referred to as the subject particle but I hate that name since "subject" means something completely different in English grammar. Instead, I call it the <i>identifier particle</i> because the particle indicates that the speaker wants to identify something unspecified.</p>
+<h3>Example 1</h3>
+<ol>
+<li>誰 【だれ】 - who</li>
+<li>学生 【がく・せい】 - student</li>
+</ol>
+<p>ボブ：　<span title="だれ - who" class="popup">誰</span><em>が</em><span title="がくせい - student" class="popup">学生</span>？<br />
+Bob: Who is the one that is student?</p>
+<p>アリス：　ジョン<em>が</em><span title="がくせい - student" class="popup">学生</span>。<br />
+Alice: John is the one who is student.</p>
+<p>Bob wants to identify who among all the possible candidates is a student. Alice responds that John is the one.  Notice, Alice could also have answered with the topic particle to indicate that, speaking of John, she knows that he is <i>a</i> student (maybe not <i>the</i> student).  You can see the difference in the next example.</p>
+<h3>Example 2</h3>
+<ol>
+<li><span title="だれ - who" class="popup">誰</span><em>が</em><span title="がくせい - student" class="popup">学生</span>？<br />
+Who is the one that is student?</li>
+<li><span title="がくせい - student" class="popup">学生</span>は<span title="だれ - who" class="popup">誰</span>？<br />
+(The) student is who?</li>
+</ol>
+<p>The first sentence seeks to identify a specific person for "student" while the second sentence is simply talking about the student. You cannot replace 「が」 with 「は」 in the first sentence because "who" would become the topic and the question would become, "Is who a student?"</p>
+<p>The two particles 「は」 and 「が」 may seem very similar only because it is impossible to translate them directly into English. For example, the two sentences below have the same English translation.*</p>
+<h3>Example 3</h3>
+<ol>
+<li>私 【わたし】 - me; myself; I</li>
+<li>学生 【がく・せい】 - student</li>
+</ol>
+<ol>
+<li><span title="わたし - me, myself, I" class="popup">私</span><em>は</em><span title="がくせい - student" class="popup">学生</span>。<br />
+I (am) student.</li>
+<li><span title="わたし - me, myself, I" class="popup">私</span><em>が</em><span title="がくせい - student" class="popup">学生</span>。<br />
+I (am) student.</li>
+</ol>
+<p>However, they only seem similar because English cannot express information about the context as succinctly as Japanese sometimes can. In the first sentence, since 「<span title="わたし - me, myself, I" class="popup">私</span>」 is the topic, the sentence means, "Speaking about me, I am a student".</p>
+<p>However, the second sentence is specifying who the 「<span title="がくせい - student" class="popup">学生</span>」 is.  If we want to know who the student is, the 「が」 particle tells us it's 「<span title="わたし - me, myself, I" class="popup">私</span>」. You can also think about the 「が」 particle as always answering a silent question. The second sentence might be answering a question, "Who is the student?" I often translate the topic particle as "as for; about" and the identifier particle as "the one; the thing" to illustrate the difference.</p>
+<ol>
+<li><span title="わたし - me, myself, I" class="popup">私</span>は<span title="がくせい - student" class="popup">学生</span>。<br />
+<em>As for</em> me, (I am) student.</li>
+<li><span title="わたし - me, myself, I" class="popup">私</span>が<span title="がくせい - student" class="popup">学生</span>。<br />
+I (am) <em>the one</em> (that is) student.</li>
+</ol>
+<p>The 「は」 and 「が」 particles are actually quite different if you think of it the right way.  The 「が」 particle identifies a specific property of something while the 「は」 particle is used only to bring up a new topic of conversation. This is why, in longer sentences, it is common to separate the topic with commas to remove ambiguity about which part of the sentence the topic applies to.</p>
+<p><font size="-1">*Well technically, it's the most likely translation given the lack of context.</font></p>
+</body>

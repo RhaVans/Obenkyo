@@ -1,0 +1,170 @@
+<body>
+<title>Konditionaalit　（と、なら、ば、たら）</title><h1>Konditionaalit</h1>
+<h2 id="part1">Kuinka sanoa "jos" japaniksi</h2>
+
+Tämä koko osio on omistettu sille kuinka sanotaan "jos" japaniksi. Voi kun se olisikin niin helppoa kuin suomeksi. Japanissa on neljä (kyllä, neljä) eri tapaa sanoa "jos". Onneksi taivutuksia on kuitenkin vähän ja ne ovat helppoja, erityisesti siksi, koska niiden kanssa ei tarvitse huolehtia aikamuodoista. 
+
+<h2 id="part2">Luonnollisen seurauksen ilmaiseminen 「と」:n avulla</h2>
+
+Käymme ensimmäisenä läpi yksinkertaisimman "jos"-vaihtoehdon, mikä on luonnollisen seurauksen konditionaali. Tämä tarkoittaa sitä, että jos [X] tapahtuu, niin [Y] tapahtuu tämän luonnollisena seurauksena. Ei vain ole muita mahdollisuuksia. Jos pudotan pallon, se putoaa maahan. Jos laitan valot pois päältä yöllä, tulee pimeää. Tämän tyyppisiä koditionaaleja voidaan ilmaista seuraavalla tavalla:
+
+<div class="sumbox">
+<span class="summary">「と」-konditionaalin käyttösäännöt</span>
+<ol>
+<li>Liitä 「と」 ehtoon ja lisää perään tulos, joka tapahtuu, jos ehto täyttyy.<br />
+<b>= [Ehto] + と + [Tulos]</b></li>
+<li>Olemisen ilmaisun on oltava yksiselitteinen<br />
+<b>= [Olemisen ilmaisu] + <u>だ</u>と + [Tulos]</b></li>
+</ol>
+</div>
+
+<h3>Esimerkkejä</h3>
+<p>
+（１）　<span title="ボール - pallo" class="popup">ボール</span>を<span title="おとす - pudottaa" class="popup">落す</span><em>と</em><span title="おちる - pudota" class="popup">落ちる</span>。<br />
+- Jos pudotat pallon, se putoaa.</p>
+
+<p>（２）　<span title="でんき - sähkö, (sähkö) valo" class="popup">電気</span>を<span title="けす - pyyhkiä pois, laittaa pois päältä" class="popup">消す</span><em>と</em><span title="くらい - pimeä" class="popup">暗く</span><span title="なる - tulla" class="popup">なる</span>。<br />
+- Jos laitat valot pois päältä, tulee pimeää.</p>
+
+<p>Edelliset esimerkit demonstroivat sitä kuin 「と」:ta käytetään ilmaisemaan luonnollista seurausta. Vaikkei toteamus olisikaan itsessään luonnollinen seuraus, niin 「と」 kertoo kuulijoille, että sen odotetaan joka tapauksessa olevan luonnollinen seuraus.</p>
+
+<p>（１）　<span title="がっこう - koulu" class="popup">学校</span>に<span title="いく - mennä" class="popup">行かない</span><em>と</em><span title="ともだち - ystävä" class="popup">友達</span>と<span title="あう - tavata" class="popup">会えない</span>よ。<br />
+- Jos et mene kouluun, niin etpähän voi tavata ystäviäsi.</p>
+
+<p>（２）　<span title="たくさん - paljon" class="popup">たくさん</span><span title="たべる - syödä" class="popup">食べる</span><em>と</em><span title="ふとる - lihoa" class="popup">太る</span>よ。<br />
+- Jos syöt paljon, lihot aivan varmasti.</p>
+
+<p>（３）　<span title="せんせい - opettaja" class="popup">先生</span><em>だと</em>、<span title="きっと - varmasti" class="popup">きっと</span><span title="としうえ - vanhempi (iältä)" class="popup">年上</span>なんじゃないですか？<br />
+- Jos hän on opettaja, niin hän on varmasti vanhempi, eikö niin?</p>
+
+<p>"Varmasti"-kohta on 「と」:n mukaan tuoma merkitys. Puhuja sanoo, että seuraavat ehdot tapahtuvat, mitä sitten sattuukin. Kuten viimeisestä esimerkistä voidaan nähdä, jos konditionaali on olemisen ilmaus, on se ilmaistava täsmällisesti käyttämällä 「だ」:ta. Tämä pätee kaikkiin taivuttamattomiin substantiiveihin ja na-adjektiiveihin, mihin oletkin jo varmaan tottunut tähän mennessä. Tämä auttaa myös erottamaan tämän kielioppirakenteen muista 「と」-tyypeistä.</p>
+
+<h2 id="part3">Kontekstikonditionaalin ilmaiseminen 「なら（ば）」:n avulla</h2>
+
+Toinen suhteellisen helposti ymmärrettävä "jos"-laji on kontekstikonditionaali. Tätä partikkelia voidaan käyttää ilmaisemaan mitä tapahtuu jos tietyn kontekstin (asiayhteyden) ehdot täyttyvät. Jos halutaan esimerkiksi sanoa "No, jos kaikki ovat menossa, niin minäkin menen", käytetään 「なら」-kohditionaalia, koska sinä menet siinä kontekstissa (tapauksessa) että kaikki muutkin menevät. Kontekstikonditionaali vaatii aina kontekstin, jossa konditionaali tapahtuu. Tätä konditionaalia käytetään esimerkiksi kun sanotaan vaikkapa "Jos <i>siitä</i> puhutaan..." tai  "Jos asian on <i>noin</i>, niin sitten..."
+
+<p>Tavallaan tämä konditionaali selittää sitä mitä tapahtuu, jos oletetaan tietyn ehdon täyttyvän. Toisin sanoen siis:"Jos otetaan huomioon tietty konteksti, niin näin tulee käymään". Edellisen vaikutus näkyy esimerkkien suomennoksissa "jos otetaan huomioon se seikka"-käännöksenä.</p>
+
+<p>「なら」 liitetään sen kontekstin perään, jonka seurauksena konditionaali tapahtuu. Kaava on sama kuin 「と」-konditionaalissakin, mutta väitetteen tekevää 「だ」:ta <u>ei pidä</u> kuitenkaan ottaa mukaan.</p>
+
+<div class="sumbox">
+<span class="summary">Kontekstikonditionaali 「なら」:n käyttösäännöt</span>
+<ol>
+<li>Liitä 「なら」 kontekstiin, jonka seurauksena konditionaali täytyy<br />
+<b>= [Oletettu konteksti] + なら + [Tulos]</b></li>
+<li><u>Älä</u> liitä väitteen tekevää 「だ」-kopulaa.</li>
+</ol>
+</div>
+
+<h3>Esimerkit</h3>
+
+<p>（１）　<span title="みんな - kaikki, jokainen" class="popup">みんな</span>が<span title="いく - mennä" class="popup">行く</span><em>なら</em><span title="わたし - minä" class="popup">私</span>も<span title="いく - mennä" class="popup">行く</span>。<br/>
+- Jos otetaan huomioon se seikka, että muutkin menevät, niin silloin minäkin menen.</p>
+
+<p>（２）　リーサ<span title="さん - kohtelias nimisuffiksi" class="popup">さん</span>が<span title="いう - sanoa" class="popup">言う</span><em>なら</em><span title="もんだい - ongelma, kysymys" class="popup">問題</span><span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">ない</span>よ。<br/>
+- Jos otetaan huomioon se seikka, että Liisa sanoo niin, niin eihän tässä ole mitään ongelmaa.</p>
+
+<h3>Esimerkkikeskustelu</h3>
+
+<p>リーサ）　<span title="としょかん - kirjasto" class="popup">図書館</span>は<span title="どこ - mikä paikka, missä" class="popup">どこ</span>ですか。<br/>
+- Missä kirjasto on?</p>
+
+<p>ペッカ）　<span title="としょかん - kirjasto" class="popup">図書館</span><em>なら</em>、<span title="あそこ - tuo paikka, tuolla" class="popup">あそこ</span>です。<br/>- Jos otetaan huomioon se seikka, että kyse on kirjastosta, niin se on tuolla.</p>
+
+<p>Seuraava lause on väärin.<br/>
+（誤）　<span title="としょかん - kirjasto" class="popup">図書館</span><em><strike>だ</strike></em>なら<span title="あそこ - tuo paikka, tuolla" class="popup">あそこ</span>です。</p>
+
+<p>Pelkän 「なら」:n sijasta voidaan päättää käyttää myös pidempää muotoa 「なら<em>ば</em>」. Se tarkoittaa täsmälleen samaa asiaa, paitsi että siinä on muodollisempi sävy.</p>
+
+<h2 id="part4">Yleisen konditionaalin ilmaiseminen 「ば」:n avulla</h2>
+
+Seuraava konditionaali ilmaiseen yksinkertaisesti vain tavallista "jos":ia ilman mitään oletuksia tai sisäänrakennettuja merkityksiä. Sitä ei voida kuitenkaan käyttää substantiivien ja na-adjektiivien kanssa. Taivutusta ajatellen 「ば」-konditionaali on melko helppo. Verbeissä, kuten potentiaalimuodossakin, vaihdetaan viimeinen / u /-äänne / e /-äänteeseen, mutta sen sijaan että loppuun liitettäisiin 「る」 liitetäänkin 「ば」. Tämä sääntö pätee myös ru-verbeihin. I-adjektiiveissa ja 「ない」-loppuisissa kielteisissä verbeissä, otetaan pois viimeinen 「い」 ja lisätään sen tilalle 「ければ」.
+
+<div class="sumbox">
+<span class="summary">「ば」-konditionaalin taivutussäännöt</span>
+<ol>
+<li>Vaihda verbin viimeinen / u /-äänne vastaavaan / e /-äänteeseen, kuten <span title="4_06" class="link"><i>potentiaalimuodossa</i></span>, ja liitä loppuun 「ば」<br/>
+（例） <span title="たべる - syödä" class="popup">食べ<em>る</em></span>　→　<span title="たべる - syödä" class="popup">食べ<em>れ</em></span> →  <span title="たべる - syödä" class="popup">食べれ<em>ば</em></span>
+<br />（例） <span title="まつ - odottaa" class="popup">待<em>つ</em></span>　→　<span title="まつ - odottaa" class="popup">待<em>て</em></span> →  <span title="まつ - odottaa" class="popup">待て<em>ば</em></span></li>
+
+<li>Pudota i-adjektiiveista ja 「ない」-loppuisissa kielteisistä verbeistä viimeinen 「い」 ja liitä loppuun 「ければ」.
+<br />（例） <span title="おかしい - hassu" class="popup">おかし<em><strike>い</strike></em></span>　→　<span title="おかしい - hassu" class="popup">おかし<em>ければ</em></span>
+<br />（例） <span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">な<em><strike>い</strike></em></span>　→　<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">な<em>ければ</em></span></li>
+</ol>
+</div>
+
+<h3>Esimerkit</h3>
+
+<p>（１）　<span title="ともだち - ystävä, kaveri" class="popup">友達</span>に<span title="あう - tavata" class="popup">会えれ<em>ば</em></span>、<span title="かいもの - ostokset" class="popup">買い物</span>に<span title="いく - mennä" class="popup">行きます</span>。<br />
+- Jos tapaan ystäväni, niin me menemme ostoksille.</p>
+
+<p>（２）　<span title="おかね - raha" class="popup">お金</span>が<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">あれ<em>ば</em></span><span title="いい - hyvä" class="popup">いい</span>ね。<br />
+- Jos minulla on rahaa, niin se on hyvä (asia), eikö niin? (Jos minulla olisi rahaa, niin se olisi hyvä, eikö niin?)</p>
+
+<p>（３）　<span title="たのしい - kiva, hauska" class="popup">楽し<em>ければ</em></span>、<span title="わたし - minä" class="popup">私</span>も<span title="いく - mennä" class="popup">行く</span>。<br />
+- Jos se on kivaa, minäkin menen.</p>
+
+<p>（４）　<span title="たのしい - hauska, kiva" class="popup">楽しくな<em>ければ</em></span>、<span title="わたし - minä" class="popup">私</span>も<span title="いく - mennä" class="popup">行かない</span>。<br />
+- Jos se ei ole kivaa, minäkään en mene.</p>
+
+<p>（５）　<span title="たべる - syödä" class="popup">食べな<em>ければ</em></span><span title="びょうき - tauti, sairaus" class="popup">病気</span>に<span title="なる - tulla" class="popup">なる</span>よ。<br />
+- Jos et syö, tulet kipeäksi.</p>
+
+<h2 id="part5">Menneen konditionaalin ilmaiseminen 「たら（ば）」:n avulla</h2>
+
+Kutsun seuraavaa konditionaalia menneeksi konditionaaliksi, koska se muodostetaan lisäämällä menneeseen muotoon 「ら」. Sitä kutsutaan yleisesti 「たら」-konditionaaliksi, koska kaikki menneet muodot päättyvät 「た」, joten lopputulokseksi tulee aina 「たら」. Kuten 「ば」-konditionaali, tämäkin on yleinen konditionaali, paitsi että tätä voidaan käyttää myös substantiivien ja na-adjektiivien kanssa.
+
+<div class="sumbox">
+<span class="summary">「たら（ば）」-konditionaalin taivutussäänöt</span>
+<ol>
+<li>Muuta aluksi substantiivi, adjektiivi tai verbi menneeseen muotoonsa ja liitä perään 「ら」<br />
+（例） <span title="じどう - automaattinen" class="popup">自動</span>　→　<span title="じどう - automaattinen" class="popup">自動</span><em>だった</em> →  <span title="じどう - automaattinen" class="popup">自動</span>だった<em>ら</em><br />
+（例） <span title="まつ - odottaa" class="popup">待<em>つ</em></span>　→　<span title="まつ - odottaa" class="popup">待<em>った</em></span> →  <span title="まつ - odottaa" class="popup">待った<em>ら</em></span><br />
+（例） <span title="いそがしい - kiireinen" class="popup">忙し<em>い</em></span>　→　<span title="いそがしい - kiireinen" class="popup">忙し<em>かった</em></span> →  <span title="いそがしい - kiireinen" class="popup">忙しかった<em>ら</em></span></li>
+</ol>
+</div>
+
+
+<h3>Esimerkit</h3>
+
+<p>（１）　<span title="ひま - vapaa, joutilas" class="popup">暇</span>だっ<em>たら</em>、<span title="あそぶ - leikkiä, huvitella" class="popup">遊び</span>に<span title="いく - mennä" class="popup">行く</span>よ。<br />
+- Jos olen vapaa, menen huvittelemaan.</p>
+
+<p>（２）　<span title="がくせい - opiskelija, oppilas" class="popup">学生</span>だっ<em>たら</em>、<span title="がくせい - opiskelija, oppilas" class="popup">学生</span><span title="わりびき - alennus" class="popup">割引</span>で<span title="かう - ostaa" class="popup">買えます</span>。<br />
+- Jos olet opiskelija, voit ostaa opiskelija-alennuksella.</p>
+
+<p>I-adjektiivien ja verbien tapauksessa on hyvin vaikea tehdä eroa näiden kahden edellisen kohditionaalin välillä ja voitkin helpottaa elämääsi mieltämällä niiden merkitykset samoiksi. Jos kuitenkin aivan ehdottomasti vaadit: etsiskelin netistä sellaisen erosta kertovan selityksen, jonka kanssa voin olla samaa mieltä. Tässä on <a href="http://homepage3.nifty.com/i-yasu/Lesson8.htm">alkuperäinen teksti</a>. Perimmiltään 「たら」-konditionaali keskittyy siihen, mitä tapahtuu kohditionaalin jälkeen. Tämä on toinen syy siihen miksi kutsun sitä menneeksi konditionaaliksi, koska kohditionaali (ehto) on "menneessä ajassa" (ei kirjaimellisesti) ja kiinnostus kohdistuu tulokseen ei ehtoon. Toisaalta 「ば」-konditionaali keskittyy taas ehtoon.</p>
+
+<p>Verrataanpa vivahde-eroja.<br />
+（A）　<span title="ともだち - ystävä" class="popup">友達</span>に<span title="あう - tavata" class="popup">会えれ<em>ば</em></span>、<span title="かいもの - ostokset, shoppailu" class="popup">買い物</span>に<span title="いく - mennä" class="popup">行きます</span>。
+- <b>Jos</b> voin tavata ystäväni, niin menemme ostoksille.<br />
+（B）　<span title="ともだち - ystävä" class="popup">友達</span>に<span title="あう - tavata" class="popup">会え<em>たら</em></span>、<span title="かいもの - ostokset, shoppailu" class="popup">買い物</span>に<span title="いく - mennä" class="popup">行きます</span>。
+- <b>Menemme ostoksille</b>, jos voin tavata ystäväni.</p>
+
+<p>（A）　<span title="おかね - raha" class="popup">お金</span>が<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">あれ<em>ば</em></span><span title="いい - hyvä" class="popup">いい</span>ね。
+- <b>Jos</b> minulla olisi rahaa, olisi hyvä, eikö niin?<br />
+（B）　<span title="おかね - raha" class="popup">お金</span>が<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">あっ<em>たら</em></span><span title="いい - hyvä" class="popup">いい</span>ね。
+- <b>Olisi hyvä</b>, jos minulla olisi rahaa, eikö niin?</p>
+
+<p>Kontekstia ajatellen, 「～たら」-muoto kuulostaa luonnollisemmalta molemmissa esimerkeissä, koska ei näytä siltä, että tarkoituksena olisi todellakin keskittyä itse ehtoon. Todennäköisesti on paljon mielenkiintoisempaa mitä tapahtuu kun kaveri tavataan tai kuinka kivaa olisi, jos olisi rahaa.</p>
+
+<p>Mennyt konditionaali on ainoa konditionaalityyppi, jossa tulos voi olla menneessä muodossa. "Jos":in mukana olo voi tuntua hieman oudolta kun tulos on jo tapahtunut. Tosiaankin, tässä käyttötavassa ei oikeastaan ole mitään "jos":ia, se on vain tapa ilmaista ehdon tuloksesta syntynyttä hämmästystä. Tällä on hyvin vähän tekemistä konditionaalien kanssa, mutta se on kuitenkin selitetty tässä, koska kieliopillinen rakenne on sama.</p>
+
+<p>（１）　<span title="いえ - talo" class="popup">家</span>に<span title="かえる - palata" class="popup">帰ったら</span>、<span title="だれも - (ei) kukaan" class="popup">誰も</span><span title="いる - olla olemassa (elolliset ja/tai liikkuvat olennot)" class="popup">いなかった</span>。<br />
+- Kun menin kotiin, siellä ei ollut ketään. (odottamaton tulos)</p>
+
+<p>（２）　<span title="アメリカ - Amerikka" class="popup">アメリカ</span>に<span title="いく - mennä" class="popup">行ったら</span>、<span title="たくさん - paljon" class="popup">たくさん</span><span title="ふとる - lihoa" class="popup">太りました</span>。<br />
+- Kun menin Amerikkaan, lihoin paljon. (odottamaton tulos)</p>
+
+<p>Voidaan käyttää myös muotoa 「たら<em>ば</em>」 「たら」:n sijasta. Kuten 「ならば」:kin, tarkoittaa tämä täysin samaa asiaa paitsi, että siinä on muodollisempi sävy.</p>
+
+<h2 id="part6">Kuinka 「<span title="もし - jos millään muotoa" class="popup">もし</span>」 sopii tähän kaikkeen?</h2>
+
+Jotkut teistä saattavat olla tietoisia sanasta 「<span title="もし - jos millään muotoa" class="popup">もし</span>」, joka tarkoittaa "jos" ja saatattekin ihmetellä kuinka se sopii tähän kaikkeen. No, jos halutaan sanoa konditionaali, niin silloin on käytettävä jotain yllä läpikäydyistä konditionaaleista. 「<span title="もし - jos millään muotoa" class="popup">もし</span>」 on oikeastaan vain lisäys, joka tuo mukaan epävarmuuden siitä onko konditionaali totta vai ei. Sitä voidaan käyttää esimerkiksi silloin kun halutaan esittää kutsu, mutta ei haluta olettaa mitään, kuten seuraavissa esimerkeissä.
+
+<p>（１）　<em><span title="もし - jos millään muotoa" class="popup">もし</span></em><span title="いい - hyvä" class="popup">よかった</span>ら、<span title="えいが - elokuva" class="popup">映画</span>を<span title="みる - katsoa" class="popup">観</span>に<span title="いく - mennä" class="popup">行きます</span>か？<br />
+- Jos <em>vain sinulle sattuu sopimaan</em>, niin menisimmekö katsomaan elokuvaa?</p>
+
+<p>（２）　<em><span title="もし - jos millään muotoa" class="popup">もし</span></em><span title="じかん - aikaa" class="popup">時間</span>が<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">ない</span>なら、<span title="あした - huominen, huomenna" class="popup">明日</span>でも<span title="いい - hyvä" class="popup">いい</span>よ。<br />
+- Jos sattuu niin, ettei sinulla ole aikaa, niin myös huominen sopii. (Ei ole varma onko aikaa vai ei)</p>
+</body>

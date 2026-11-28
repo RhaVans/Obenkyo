@@ -1,0 +1,160 @@
+<body>
+<title>Hiragana</title>
+<h1>ひらがな</h1>
+<h2 id="part1">Was ist Hiragana?</h2>
+<p><i>Hiragana</i> ist die grundlegende japanische Silbenschrift und enthält alle Laute der japanischen Sprache.
+Deshalb könnte man theoretisch alles in Hiragana schreiben. Da aber Japanisch ohne Leerzeichen geschrieben wird, würde dies zu einem kaum zu entziffernden Text führen.</p>
+<p>Es folgt eine Tabelle des Hiragana und ähnlich klingender deutscher Konsonant-Vokal Kombinationen. Die Tabelle liest sich von oben nach unten und von rechts nach links, wie auch die meisten japanischen Bücher. Im Japanischen ist es wichtig, die Striche in der richtigen Reihenfolge und Richtung zu schreiben, besonders bei den Kanji. Weil sich die Handschrift etwas von den Druckbuchstaben unterscheidet (genauso wie das 'a' völlig anders aussieht, wenn es gedruckt wird), brauchst man ein Hilfsmittel wie eine Webseite oder ein Lehrbuch, mit dem man lernen kann, wie man die Buchstaben per Hand schreibt. Ich möchte auch darauf hinweisen, wie wichtig es ist, für jeden Laut die richtige Aussprache zu lernen. Da sich jedes japanische Wort aus diesen Silben zusammensetzt, kann das Grundgerüst, auf dem deine gesamte Aussprache aufbaut, durch das fehlerhafte Lernen einer Silbe ernsthaften Schaden nehmen.
+</p>
+
+<p />
+<center>
+<table border="1" cellpadding="8" class="bigger">
+<caption>Hiragana-Tabelle 1</caption>
+<tr align="center"><th> </th><th>a</th><th>i</th><th>u</th><th>e</th><th>o</th></tr>
+<tr align="center"><td> </td><td>あ</td><td>い</td><td>う</td><td>え</td><td>お</td></tr>
+<tr align="center"><td>k</td><td>か</td><td>き</td><td>く</td><td>け</td><td>こ</td></tr>
+<tr align="center"><td>s</td><td>さ</td><td>し<br /><span class="small">(shi)</span></td><td>す</td><td>せ</td><td>そ</td></tr>
+<tr align="center"><td>t</td><td>た</td><td>ち<br /><span class="small">(chi)</span></td><td>つ<br /><span class="small">(tsu)</span></td><td>て</td><td>と</td></tr>
+<tr align="center"><td>n</td><td>な</td><td>に</td><td>ぬ</td><td>ね</td><td>の</td></tr>
+<tr align="center"><td>h</td><td>は</td><td>ひ</td><td>ふ<br /><span class="small">(fu)</span></td><td>へ</td><td>ほ</td></tr>
+<tr align="center"><td>m</td><td>ま</td><td>み</td><td>む</td><td>め</td><td>も</td></tr>
+<tr align="center"><td>y</td><td>や</td><td class="empty"> </td><td>ゆ</td><td class="empty"> </td><td>よ</td></tr>
+<tr align="center"><td>r</td><td>ら</td><td>り</td><td>る</td><td>れ</td><td>ろ</td></tr>
+<tr align="center"><td>w</td><td>わ</td><td>ゐ*</td><td class="empty"> </td><td>ゑ*</td><td>を</td></tr>
+<tr align="center"><td>n</td> <td>ん</td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td><td class="empty"> </td></tr>
+</table>
+* = veraltet (nicht läger verwendet)
+
+
+</center>
+
+<p>Hiragana ist nicht schwer zu lernen oder zu lehren, und aus diesem Grund gibt es dafür auch eine Vielzahl von Webseiten und freien Programmen, die im Internet verfügbar sind. Ich empfehle nachdrücklich, diese <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">Webseite</a> zu besuchen, um sich die richtige
+Aussprache für alle Laute anzuhören. Die relevanten Kapitel sind 2.1 bis 2.11. Weiterhin schlage ich vor, deine eigene Stimme aufzunehmen und mit den Aufnahmen dort zu vergleichen, um sicherzustellen, dass du keine Fehler machst.</p>
+
+<p>Wenn man lernen will, Hiragana per Hand zu schreiben, muss man unbedingt beachten, dass Strichfolge und -richtung <em><b><u><i>wichtig</i></u></b></em> sind. Deshalb habe ich es unterstrichen, schräg gestellt, fett geschrieben und auch noch farbig hervorgehoben. Vertraue mir, du wirst noch herausfinden, wieso: Dann nämlich, wenn du die hastigen Notizen von anderen Leuten entziffern musst, bei denen die Buchstaben so aussehen wie ein paar Vogelspuren. Das einzige, was dir dann hilft, ist die Tatsache, dass jeder in der gleichen Reihenfolge schreibt,
+und deshalb der "Fluß" der Buchstaben einigermaßen konsistent ist. Ich empfehle deshalb <u>nachdrücklich</u>, dass du schon beim Hiragana von Anfang an genau auf die richtige Strichfolge achtest, damit sich keine schlechten Gewohnheiten einschleichen. Besuche diese <a href="http://www.geocities.com/Tokyo/Shrine/7047/hboth.htm">Webseite</a>, um dir kleine Strichfolgen-Animationen anzusehen, und danach zu üben.</p>
+
+<p>※ Übrigens: Früher wurde oft ein altes japanisches Gedicht namens 「いろは」 verwendet, um das Hiragana-Alphabet zu ordnen. Dieses Gedicht enthält jeden einzelnen Buchstaben des Hiragana mit Ausnahme des 「ん」, das es wahrscheinlich noch nicht gab, als es geschrieben wurde. Du kannst in diesem <a href="http://en.wikipedia.org/wiki/Iroha">Wikipedia Artikel</a> mehr darüber erfahren. Wie dort erwähnt wird, verwendet man es immer noch hin und wieder zum Ordnen von Listen, also lohnt es sich eventuell, sich kurz damit zu befassen.
+</p>
+
+<div class="sumbox">
+<span class="summary">Anmerkungen</span>
+<ol start="0">
+<li>Die Umschrift der Konsonanten basiert auf dem Englischen. Da man obiges System international zur Transkription (sowie zur Eingabe von Hiragana mit westlichen Tastaturen) verwendet, macht ein "Eindeutschen" keinen Sinn, sondern man sollte es so lernen, wie es ist. Hier die Hinweise zur deutschen Aussprache: Das / s / ist stimmlos wie in "Gras". Das / y / entspricht unserem "j", also wird / ya / wie "ja" ausgesprochen. Weiterhin wird / shi / als "schi" und  / chi / als "tschi" gesprochen. Das / n / wird vor einem b, p oder m wie "m" gesprochen [dg]
+</li>
+<li>Mit Ausnahme von 「し」、「ち」、「つ」、und 「ん」 kann man eine ungefähre Idee für die Aussprache der einzelnen Buchstaben bekommen, wenn man den Konsonanten in der ersten Zeile mit dem Vokal in der rechten Spalte kombiniert. Zum Beispiel wird 「き」 zu / ki / und 「ゆ」 zu / yu / usw.  </li>
+<li>Auf dieser <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">Webseite</a> kann man sich die Aussprache aller Hiragana-Buchstaben anhören. Die relevanten Kapitel sind 2.1 bis 2.11. </li>
+<li>Wie man leicht sieht, stimmen nicht alle Silben mit unserem Konsonanten-Schema überein.  Wie in der Tabelle angegeben, wird z. B. 「ち」 als "chi" [deutsch "tschi"] ausgesprochen und 「つ」 als "tsu".
+  </li>
+<li>Der / r / oder / l / -Laut im Japanischen unterscheidet sich stark von allen Lauten im Deutschen. Er enthält eine Art "rollen" und bricht plötzlich ab, wenn die Zunge den Gaumen berührt. Achte also besonders auf die gesamte r-Spalte.</li>
+<li>Man beachte den Unterschied zwischen / tsu / und / su /.</li>
+<li>Der Buchstabe 「ん」 ist ein Sonderfall, weil er so gut wie nie allein verwendet wird und keinen Vokal enthält.
+  Er wird an andere Buchstaben angehängt, um einen / n / Laut hinzuzufügen. Beispielsweise wird 「かん」 "kan" anstatt "ka", 「まん」 wird "man" anstatt "ma" usw.</li>
+<li><u>Du musst die richte Strichfolge und -richtung lernen!</u> Gehe zum Üben auf diese
+<a href="http://www.geocities.com/Tokyo/Shrine/7047/hboth.htm">Webseite</a>.</li>
+</ol>
+</div>
+
+<h2 id="part2">Die getrübten Laute</h2>
+Wenn du alle Buchstaben des Hiragana-Alphabets gelernt hast, bist du zwar mit dem Alphabet fertig, aber noch nicht mit den Lauten. Es gibt noch fünf weitere zulässige Konsonanten, die entweder durch Anfügen von zwei kleinen Strichen namens <i>dakuten</i> （濁点）, die einem Anführungszeichen ähneln , oder einem kleinen Kringel, der <i>handakuten</i> （半濁点） heißt, gekennzeichnet werden.
+Dadurch werden die "getrübten" oder weichen Versionen der Konsonanten erzeugt (technisch gesehen werden handelt es sich um stimmhafte Konsonanten oder 「濁り」, was wörtlich übersetzt "trübe werden" heißt).
+
+<p>In der folgenden Tabelle sind alle zulässigen Kombinationen von Silben mit getrübten Konsonanten aufgeführt.</p>
+
+<p />
+<center>
+<table border="1" cellpadding="8" class="bigger">
+<caption>Silben mit getrübten Konsonanten</caption>
+<tr align="center"><th> </th> <th>a</th> <th>i</th> <th>u</th> <th>e</th><th>o</th></tr>
+<tr align="center"><th>g</th><td>が</td><td>ぎ</td><td>ぐ</td><td>ご</td> <th>o</th></tr>
+<tr align="center"><th>z</th><td>ざ</td><td>じ<br /><span class="small">(ji)</span></td><td>ず</td><td>ぜ</td> <td>げ</td><td>ぞ</td></tr>
+<tr align="center"><th>d</th><td>だ</td><td>ぢ<br /><span class="small">(ji)</span></td><td>づ<br/><span class="small">(dzu)</span></td><td>で</td><td>ど</td></tr>
+<tr align="center"><th>b</th><td>ば</td><td>び</td><td>ぶ</td><td>べ</td><td>ぼ</td></tr>
+<tr align="center"><th>p</th><td>ぱ</td><td>ぴ</td><td>ぷ</td><td>ぺ</td><td>ぽ</td></tr>
+</table>
+</center>
+
+
+<div class="sumbox">
+<span class="summary">Anmerkungen</span>
+<ol start="0">
+<li>Wieder gilt, dass sich die Umschrift der Konsonanten
+ an der englischen Aussprache orientiert. Das / z / entspricht unserem stimmhaften "s", so dass z.B. / za / wie in "Sahne" klingt. Das / ji / wird wie in "Jeans" ausgesprochen. [dg]</li>
+<li>Gehe erneut zu dieser <a href="http://www.sf.airnet.ne.jp/~ts/japanese/cover.html">Webseite</a>, um dir die neuen Laute anzuhören.  Die wichtigen Stellen sind am Ende der Kapitel 2.2, 2.3, 2.4, und 2.6.</li>
+<li>Beachte, dass 「ぢ」 genauso klingt wie 「じ」 und beide als / ji / ausgesprochen werden, während 「づ」 wie / dzu / ausgesprochen wird.</li>
+</ol>
+</div>
+
+<h2 id="part3">Das kleine 「や」、「ゆ」und 「よ」</h2>
+Man kannt auch einen Konsonanten mit einem / ya / yu / yo / -Laut kombinieren, indem man ein kleines 「や」、「ゆ」oder 「よ」 an die entsprechende Silbe mit dem / i / -Vokal anhängt.
+<p />
+<center>
+<table border="1" cellpadding="8" class="bigger">
+<caption>Alle zulässigen Kombinationen mit dem kleinen や、ゆ und よ</caption>
+<tr align="center"><th> </th><th>ya</th><th>yu</th><th>yo</th></tr>
+<tr align="center"><th>k</th><td>きゃ</td><td>きゅ</td><td>きょ</td></tr>
+<tr align="center"><th>s</th><td>しゃ</td><td>しゅ</td><td>しょ</td></tr>
+<tr align="center"><th>c</th><td>ちゃ</td><td>ちゅ</td><td>ちょ</td></tr>
+<tr align="center"><th>n</th><td>にゃ</td><td>にゅ</td><td>にょ</td></tr>
+<tr align="center"><th>h</th><td>ひゃ</td><td>ひゅ</td><td>ひょ</td></tr>
+<tr align="center"><th>m</th><td>みゃ</td><td>みゅ</td><td>みょ</td></tr>
+<tr align="center"><th>r</th><td>りゃ</td><td>りゅ</td><td>りょ</td></tr>
+<tr align="center"><th>g</th><td>ぎゃ</td><td>ぎゅ</td><td>ぎょ</td></tr>
+<tr align="center"><th>j</th><td>じゃ</td><td>じゅ</td><td>じょ</td></tr>
+<tr align="center"><th>b</th><td>びゃ</td><td>びゅ</td><td>びょ</td></tr>
+<tr align="center"><th>p</th><td>ぴゃ</td><td>ぴゅ</td><td>ぴょ</td></tr>
+</table>
+</center>
+
+<div class="sumbox">
+<span class="summary">Anmerkungen</span>
+<ol>
+<li>Die obige Tabelle funktionert wie die anderen zuvor: Man kombiniert den oben stehenden Konsonanten mit dem Vokal auf der rechten Seite, z.B.: きゃ = kya.</li>
+<li>Gehe wieder zu dieser <a href="http://www.sf.airnet.ne.jp/~ts/japanese/double.html">Webseite</a>, um die neuen Laute zu hören. Der Autor hat sich entschlossen, dort auch 「ぢゃ」、「ぢゅ」 und 「ぢょ」 aufzuführen, allerdings werden diese Kombinationen nie benutzt, sondern 「じゃ」、「じゅ」und 「じょ」.</li>
+<li>Man beachte weiterhin, dass 「じ」 als / ji / ausgesprochen wird, und deshalb die Kombinationen mit den kleinen 「や」、「ゆ」、「よ」  ebenfalls darauf basieren, und somit / jya / jyu / jyo / lauten.</li>
+<li>Das Gleiche gilt für 「ち」, das zu / cha / chu / cho / , sowie für「し」, das zu / sha / shu / sho / wird. (Obwohl man einwenden könnte, dass man sie sich auch als / sya / syu / syo / vorstellen kann.)</li>
+</ol>
+</div>
+
+<h2 id="part4">Das kleine 「つ」</h2>
+Ein kleines 「つ」 wird zwischen zwei Buchstaben eingefügt, um den Konsonanten der zweiten Silbe zusätzlich an das Ende der ersten Silbe zu hängen. Wenn man z. B. ein kleines 「つ」 zwischen 「び」 und 「く」 einfügt, um 「びっく」 zu erhalten, wird der / k / -Konsonant zusätzlich an das Ende der ersten Silbe gehängt, was dann zur Aussprache "bikku" führt. Genauso wird 「はっぱ」 zu "happa", 「ろっく」 zu "rokku" usw.  Ich habe eine einfache <span title="motomotto" class="mp3">Wave-Datei</span> erstellt, um den Unterschied zwischen 「もと」 und 「もっと」zu demonstrieren. Falls es dich interessiert: Beides sind tatsächlich Wörter, und beide haben unterschiedliche Bedeutungen.
+
+<div class="sumbox">
+<span class="summary">Zusammenfassung</span>
+<ol>
+<li>Ein kleines 「つ」 wird verwendet, um den Konsonanten der zweiten Silbe zusätzlich an die erste Silbe anzuhängen. Beispiel: 「がっき」 = "ga<em>k</em>ki".</li>
+<li>Lade diese <span title="motomotto" class="mp3">Wave-Datei</span> herunter, um den Unterschied zwischen  「もと」 und 「もっと」zu hören.</li>
+<li>Das Anhängen eines anderes Konsonanten führt in den allermeisten Fällen zu einem charakterischen "Abschneide"-Laut. Man achte aber darauf, den richtigen Konsonanten abzuschneiden (den Konsonanten der zweiten Silbe).</li>
+</ol>
+</div>
+
+<h2 id="part5">Lange Vokale</h2>
+Puh! Du hast es fast geschafft! Im letzten  Abschnitt beschäftigen wir uns mit langen Vokale, wobei einfach der Vokal einer Silbe verlängert wird. Ein Vokal kann verlängert werden, in dem man einfach den entsprechenden Buchstaben 「あ」、「い」 oder 「う」 anhängt, wie es die folgende Tabelle zeigt.
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Lange Vokale</caption>
+<tr align="center" class="capt"><td><b>Vokal</b></td><td><b>verlängert durch</b></td></tr>
+
+<tr align="center"><td>/ a /</td><td>あ</td></tr>
+
+<tr align="center"><td>/ i / e /</td><td>い</td></tr>
+
+<tr align="center"><td>/ u / o /</td><td>う</td></tr>
+
+</table>
+</center>
+
+<p>Wenn man beispielsweise einen langen Vokal für die Silbe「か」notieren will, braucht man nur 「あ」 anzuhängen, was dan 「かあ」ergibt.
+Andere Beispiele sind:  「き → きい」, 「く → くう」, 「け → けい」, 「こ → こう」, 「さ → さあ」 usw. Der Grund für diese Regel ist recht einfach: Versuche 「か」 und 「あ」 einzeln zu sprechen. Dann spreche sie immer schneller und schneller hintereinander. Schon bald wirst du merken, dass es so klingt, als ob das / ka / einfach länger gezogen wird als wenn man / ka / alleine spricht. Du kannst das auch mit anderen Silben probieren, wenn du willst. Im Prinzip werden zwei Buchstaben mit "verwischten Rändern" ausgesprochen. Man braucht noch nicht einmal bewußt darüber nachzudenken, um den korrekten Laut zu bekommen, wenn man nur die Buchstaben schnell genug hintereinander spricht. Insbesondere kann zwar / ei / als langer Vokal angesehen werden, ich bin aber der Meinung, die Aussprache ist besser, wenn man einfach / e / und / i / direkt hintereinander spricht.
+</p>
+
+<p>Es ist wichtig, die langen Vokale auch lange genug zu halten, denn sonst sagst du Sachen wie 
+"hier" （ここ） anstatt "Oberschule" （こうこう） oder "Frau mittleren Alters" （おばさん） anstatt "Großmutter" （おばあさん）!
+</p>
+
+<p>Es gibt ein paar seltene Ausnahmen, wo ein / e / -Vokal mit einem「え」 oder ein / o / -Vokal mit einem「お」verlängert wird. Einige Beispiele sind 「おねえさん」、「おおい」 und 「おおきい」. Achte sorgfältig auf diese Ausnahmen, es sind nicht viele.
+</p>
+</body>

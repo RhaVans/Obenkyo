@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lines>
+  <line read="與YO - 傳達強調的助詞" tag="よ">
+    <meaning case="y1y2y3" sentence="449039">
+      與YO 在句末，是用來強調。 
+      <exercice case="y1">
+        <response tag="も" value="毛MO '也 ' 不是句末助詞。" />
+        <response tag="を" value="遠W)O 不是句末助詞。" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+        <response tag="よ" value="與YO 表示說話人認為聽話人應該認識到談話的內容。" />
+      </exercice>
+      <exercice case="y2">
+        <response tag="*" value="再試一次。" />
+        <response tag="よ" value="與YO 表示說話人認為聽話人應該認識到談話的內容。" />
+      </exercice>
+      <exercice case="y3">
+        <response tag="*" value="再試一次。" />
+        <response special="false" tag="ね" />
+        <response tag="よ" value="與YO 表示說話人認為聽話人應該認識到談話的內容。" />
+      </exercice>
+    </meaning>
+    <meaning>與YO 有時也用於名詞後，和作為呼格助詞的功能。這是特別適用於以前的演講、詩歌和歌曲。</meaning>
+  </line>
+  <line read="乃NO - 屬於表示的助詞" tag="の">
+    <meaning case="n1n3n5" sentence="17108">
+      屬於表示的助詞。 
+      <exercice case="n1">
+        <response tag="か" value="加KA 表示疑問或懷疑的語氣。" />
+        <response tag="ね" value="祢NE 常用在句末位置。" />
+        <response tag="の" value="名詞1指定名詞2。" />
+        <response tag="よ" value="與YO 常用在句末位置。" />
+        <response tag="X" value="您需要一個助詞" />
+      </exercice>
+      <exercice case="n3">
+        <response tag="の" value="日文中'誰のだれのDA禮RE乃NO'為誰的之意。" />
+        <response tag="ね" value="祢NE 常用在句末位置。" />
+        <response tag="か" value="加KA 表示疑問或懷疑的語氣。" />
+        <response tag="よ" value="與YO 常用在句末位置。" />
+      </exercice>
+    </meaning>
+    <meaning case="" sentence="">從屬子句中的從屬助詞另見：GA。</meaning>
+    <meaning case="n2" sentence="55000,576040">表示位置。 </meaning>
+  </line>
+  <line read="加KA - 疑問懷疑的助詞" tag="か">
+    <meaning case="k5" sentence="241548,173386">
+      選擇的疑問詞。 
+      <exercice case="k5">
+        <response tag="か" value="選擇的疑問詞。" />
+        <response tag="*" value="再試一次。" />
+      </exercice>
+    </meaning>
+    <meaning case="k6" sentence="17702">
+      \"不論 是否\"。 
+      <exercice case="k6">
+        <response tag="か" value="不論 是否。" />
+        <response tag="*" value="再試一次。" />
+      </exercice>
+    </meaning>
+    <meaning case="k1k2k3k4" sentence="64077,64741">
+      疑問詞。 
+      <exercice case="k1">
+        <response tag="か" value="疑問詞。" />
+        <response special="false" tag="ね" />
+        <response special="false" tag="よ" />
+        <response tag="*" value="再試一次。" />
+      </exercice>
+      <exercice case="k2">
+        <response tag="か" value="疑問詞。" />
+        <response tag="ね" value="'おいくつ於O以I久KU川TSU'是什麼意思？" />
+        <response tag="よ" value="'おいくつ於O以I久KU川TSU'是什麼意思？" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+      <exercice case="k3">
+        <response tag="か" value="疑問詞。" />
+        <response tag="ね" value="'なんじ奈NA無NJI'是什麼意思？" />
+        <response tag="よ" value="'なんじ奈NA無NJI'是什麼意思？" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+      <exercice case="k4">
+        <response tag="か" value="疑問詞。" />
+        <response tag="ね" value="'なに奈NA仁NI'是什麼意思？" />
+        <response tag="よ" value="'なに奈NA仁NI'是什麼意思？" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="和WA - 主題強調的助詞" tag="は">
+    <meaning case="a1" sentence="753253,251576">
+      和WA 為主題強調的助詞。為了與助詞がGA區別不混淆，書寫時寫成平假名は波HA，而不作わ和WA。 
+      <exercice case="a1">
+        <response tag="は" value="" />
+        <response tag="の" value="名詞1未指定名詞2。" />
+        <response tag="も" value="毛MO 表示同樣性質。" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="a2" sentence="">
+      對比 
+      <exercice case="a2">
+        <response tag="は" value="和WA 常用在對比元素的助詞。" />
+        <response tag="を" value="" />
+        <response tag="も" value="" />
+        <response tag="に" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="祢NE - 尋求確認的助詞" tag="ね">
+    <meaning case="e1" sentence="753253">
+      尋求確認的助詞，類似英文“嘿”、“是嗎？”；法國“不？”；西班牙“沒有？”，詢問並徵求對方認同，也可用於前方句子以抓住聽話者的注意力非正式。 
+      <exercice case="e1">
+        <response tag="ね" value="祢NE 常用在尋求確認的助詞。" />
+        <response tag="を" value="遠W)O 不是句末助詞。" />
+        <response tag="も" value="毛MO '也 ' 不是句末助詞。" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+    </meaning>
+    <meaning case="e2" sentence="">
+      驚嘆詞 
+      <exercice case="e2">
+        <response tag="ね" value="祢NE 常用在尋求確認的助詞。" />
+        <response tag="を" value="" />
+        <response tag="も" value="毛MO '也 ' 不是句末助詞。" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="毛MO - 同樣性質的助詞" tag="も">
+    <meaning case="m1" sentence="1520">
+      同樣性質 
+      <exercice case="m1">
+        <response tag="X" value="" />
+        <response tag="か" value="" />
+        <response tag="も" value="毛MO 表示同樣性質。" />
+        <response tag="の" value="名詞1未指定名詞2。" />
+      </exercice>
+    </meaning>
+    <meaning case="m3" sentence="19364,17678">
+      也 
+      <exercice case="m3">
+        <response tag="ね" value="" />
+        <response tag="を" value="" />
+        <response tag="も" value="毛MO 表示也。" />
+        <response tag="の" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="m2" sentence="255874,537811">
+      強調 
+      <exercice case="m2">
+        <response tag="ね" value="" />
+        <response tag="は" value="" />
+        <response tag="も" value="毛MO 常用在強調。" />
+        <response tag="の" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="ga - 句子主語的助詞" tag="が">
+    <meaning case="g1g2" sentence="36872,792535">
+      疑問句的主語回答無聲或問問題 
+      <exercice case="g1">
+        <response tag="が" value="重複看GA。" />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+      <exercice case="g2">
+        <response tag="が" value="某人 和WA 某事 GA わかる和WA加KA留RU。" />
+        <response tag="を" value="" />
+        <response tag="に" value="" />
+        <response tag="X" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+    </meaning>
+    <meaning case="g3" sentence="73582">
+      對等連接詞 \"但是\" 
+      <exercice case="g3">
+        <response tag="が" value="對等連接詞。" />
+        <response tag="ね" value="祢NE 常用在表示驚嘆。" />
+        <response tag="は" value="" />
+        <response tag="も" value="毛MO '也 ' 不是句末助詞。" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="止TO - 用以連接的助詞" tag="と">
+    <meaning case="t4" sentence="182292">連接助詞 </meaning>
+    <meaning case="t2" sentence="418192">
+      任何片語：引句 
+      <exercice case="t2">
+        <response tag="と" value="引句。" />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="t5" sentence="41415">
+      有 \"如果\" 的含意 
+      <exercice case="t5">
+        <response tag="と" value="有 '如果' 的含意。" />
+        <response tag="は" value="" />
+        <response tag="の" value="" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="t3" sentence="1654">
+      介係詞：夥伴一起動作的對象 
+      <exercice case="t3">
+        <response tag="と" value="人 止TO' = '夥伴一起動作的對象。" />
+        <response tag="よ" value="日語中'夥伴一起動作的對象'您會怎麼說？" />
+        <response tag="の" value="日語中'夥伴一起動作的對象'您會怎麼說？" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="遠W)O - 直接對象的助詞" tag="を">
+    <meaning case="o1o2o3o6" sentence="53400,25076">
+      直接對象 
+      <exercice case="o1">
+        <response tag="を" value="項目 遠W)O + {ください久KUDA左SA以I/ おねがいします於O祢NEGA以I之SHI末MA寸SU /どうぞDO宇UZO}。" />
+        <response tag="の" value="乃NO 連接兩個名詞如 '名詞1 乃NO 名詞2'。" />
+        <response tag="か" value="加KA 表示疑問詞。" />
+        <response tag="ね" value="祢NE 常用在句末位置。" />
+      </exercice>
+      <exercice case="o2">
+        <response tag="を" value="遠W)O 為直接對象的助詞。" />
+        <response tag="で" value="DE 為動作場所的助詞。" />
+        <response tag="に" value="仁NI 移動的目的地或特定時地的助詞。" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="o4o5" sentence="">經過，等等... 動作 </meaning>
+  </line>
+  <line read="DE - 動作場所的助詞" tag="で">
+    <meaning case="d4" sentence="35386,51123">
+      儀器的移動 
+      <exercice case="d4">
+        <response tag="で" value="儀器的移動。" />
+        <response tag="" value="" />
+        <response tag="" value="" />
+        <response tag="" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="d1d2" sentence="395387,70119">
+      場所的移動 
+      <exercice case="d1">
+        <response tag="で" value="DE 為場所的移動。" />
+        <response tag="に" value="仁NI 在地名之後代表移動的目的地。" />
+        <response tag="を" value="遠W)O 為直接對象的助詞。" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="d9" sentence="281644">語言</meaning>
+    <exercice case="d9">
+      <response tag="で" value="使用於語言後" />
+      <response tag="*" value="再試一次。" />
+    </exercice>
+    <meaning case="d6" sentence="326434">
+      使用於 \"獨自一人\" 
+      <exercice case="d6">
+        <response tag="で" value="'ひとりで比HI止TO利RIDE' = '獨自一人'。" />
+        <response tag="と" value="日語中'獨自一人'您會怎麼說？" />
+        <response tag="を" value="日語中'獨自一人'您會怎麼說？" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+  <line read="仁NI - 特定時地的助詞" tag="に">
+    <meaning case="i3" sentence="39601,339719">特定時地的助詞 </meaning>
+    <meaning case="i2i4" sentence="133489,30021">表示方向 </meaning>
+    <meaning case="i6" sentence="">表示物品 </meaning>
+    <meaning case="i5" sentence="325074,263962">
+      名詞，動詞限主動：目的、意圖 
+      <exercice case="i5">
+        <response tag="に" value="" />
+        <response tag="*" value="" />
+      </exercice>
+    </meaning>
+    <meaning case="i1" sentence="325123">
+      特定時間 
+      <exercice case="i1">
+        <response tag="に" value="仁NI 在地名之後代表移動的目的地。" />
+        <response tag="で" value="DE 為場所的移動。" />
+        <response tag="を" value="遠W)O 為直接對象的助詞。" />
+        <response tag="X" value="" />
+      </exercice>
+    </meaning>
+  </line>
+</lines>

@@ -1,0 +1,16 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+*/build/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+
+# Local SDK paths & signing secrets
+local.properties
+signing.properties
+*.jks
+*.keystore

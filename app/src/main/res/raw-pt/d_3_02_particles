@@ -1,0 +1,112 @@
+<body>
+<title>Introdução às partículas（は、も、が）</title>    
+<h1>Algumas Partículas Práticas</h1>				
+<h2 id="part1">Definindo funções gramaticais com partículas</h2>
+Agora queremos fazer um bom uso de tudo que aprendemos na última lição associando um substantivo a outro. Isto é feito com algo chamado partícula.
+Partículas são um ou dois caracteres hiragana que são anexados no fim de uma palavra para definir qual a função gramatical que aquela palavra possui na sentença.
+Usar as partículas corretamente é muito importante porquê o sentido da oração pode mudar completamente ao se mudar as partículas.  Por exemplo, a oração "Come peixe." pode vir se tornar "O peixe come." simplesmente mudando-se uma partícula.
+
+<h2 id="part2">A partícula de tópico 「は」</h2>
+A primeira partícula que aprenderemos é a de tópico.  Esta partícula básicamente identifica o que você está falando, ou seja, o assunto da sua oração.  Digamos que alguém diga, "Não é estudante."  Isto é uma oração perfeitamente válida em Japonês mas não nos diz muito sem sabermos do que a oração está falando.  A partícula de tópico nos permitirá expressar sobre o que estamos falando e é representada pelo caractere 「は」.  Agora, mesmo esse caractere sendo normalmente pronunciado como /ha/, é pronunciado como /wa/ somente quando é usado como partícula de tópico.
+
+<h3>Exemplo 1</h3>
+ボブ：　アリス<em>は</em><span title="がくせい - estudante" class="popup">学生</span>？- Você(Alice) é estudante?
+<br />アリス：　<span title="うん - sim, uh huh" class="popup">うん</span>、<span title="がくせい - student" class="popup">学生</span>。- Sim, eu sou.
+
+<p>
+Aqui, Bob está indicando que sua perguta é sobre Alice.  Repare que o 「だ」 não foi usado mesmo que a tradução em português use o verbo "ser" como "é" e "sou".  Já que sabemos o assunto da conversa é Alice, nós não precisamos de mais nada para saber que Alice é uma estudante.  De fato, já que Bob está fazendo uma pergunta,
+ele <i>não pode</i> anexar o 「だ」.  Isto seria como tentar afirmar algo e fazer uma pergunta ao mesmo tempo.
+</p>
+
+
+<h3>Exemplo  2</h3>
+ボブ）　ジム<em>は</em><span title="あした - amanhã" class="popup">明日</span>？- Jim é amanhã?
+<br />アリス）　<span title="あした - tomorrow" class="popup">明日</span>じゃない。- Amanhã não.
+
+<p>
+Já que não temos nenhum contexto, não temos informação suficiente para achar algum sentido nessa conversa.  Obviamente não há sentido em Jim <b>ser</b> amanhã.
+Dado um contexto, e como a oração tem algo com Jim e amanhã, pode significar qualquer coisa. Por exemplo, eles podem estar falando de quando um exame será feito.
+</p>
+
+<h3>Exemplo 3</h3>
+アリス）　<span title="きょう - today" class="popup">今日</span>は<span title="しけん - teste;exame;prova" class="popup">試験</span>だ。- Hoje é prova.
+<br />ボブ）　ジムは？ - E o Jim?
+<br />アリス）　ジムは<span title="あした - tomorrow" class="popup">明日</span>。 - Jim é amanhã. (Para Jim, o exame será amanhã.)
+
+<p>
+Precisamos imaginar o quão genérico o assunto pode realmente ser.  Um assunto pode ser referente à qualquer ação ou objeto de qualquer lugar mesmo incluindo orações.
+Por exemplo, na última oração da conversa acima, mesmo que a oração sejá sobre quando Jim fará a prova, a palavra "prova" não aparece em lugar algum da oração!
+</p>
+
+<p>
+Veremos uma partícula mais específica que está mais intimamente ligada à oração no final desta lição com a partícula identificadora.
+</p>
+
+<h2 id="part3">A partícula inclusiva 「も」</h2>
+Outra partícula que é muito similar à de tópico é a partícula inclusiva.  Ela é basicamente a partícula de tópico com um sentido a mais de  "também".  Basicamente, ela pode incluir outro tópico na conversa atual.  A partícula inclusiva é o caractere 「も」 e seu uso é melhor explicado por um exemplo.
+
+<h3>Exemplo 1</h3>
+ボブ：　アリスは<span title="がくせい - estudante" class="popup">学生</span>？- Você(Alice) é estudante?
+<br />アリス：　うん、トム<em>も</em><span title="がくせい - estudante" class="popup">学生</span>。- Sim, e Tom também é estudante.
+
+<p>
+Repare, que Alice precisa ser consistente com a inclusão.  Não faria muito sentido dizer, "Eu sou uma estudante,
+e Tom também não é um estudante."  Ao invéz disto, Alice poderá usar a partícula 「は」 para remover o sentido adicional da inclusão como visto no próximo exemplo.
+</p>
+
+<h3>Exemplo  2</h3>
+ボブ：　アリスは<span title="がくせい - estudante" class="popup">学生</span>？- Você(Alice) é estudante?
+<br />アリス：　うん、でもトム<em>は</em><span title="がくせい - estudante" class="popup">学生</span>じゃない。- Sim, mas Tom não é estudante.
+
+
+<h3>Exemplo 3</h3>
+Existe outra possibilidade.
+<br />ボブ：　アリスは<span title="がくせい - estudante" class="popup">学生</span>？- Você(Alice) é estudante?
+<br />アリス：　ううん、トム<em>も</em><span title="がくせい - estudante" class="popup">学生</span>じゃない。- Não, e Tom também não é estudante.
+
+
+<p>Mas por que Alice, do nada, fala sobre Tom quando Bob está perguntando sobre ela?  Talvez Tom esteja próximo à ela e ela queira  incluir Tom na conversa.</p>
+
+<h2 id="part4">A particula identificadora 「が」</h2>
+Certo, então queremos identificar um novo assunto usando as partículas 「は」 e 「も」. Mas e se não soubermos sobre o que se fala? E se quizermos perguntar, "Quem é estudante?”
+O que precisamos é de um tipo de identificador por que eu não sei quem o estudante é. se eu usar a partícula de tópico, a pergunta pode se tornar, “O quem é estudante?”
+não faz sentido porquê "quem" não é uma pessoa.
+
+<p>
+É aí que a partícula 「が」 entra no jogo. Ela também é conhecida como partícula de assunto mas eu odeio este nome já que significa algo totalmente diferente na gramática inglesa. Por isto, vou chamá-la de <i>partícula identificadora</i> por que ela indica o que o falante quer é identificar algo não conhecido.
+</p>
+
+
+<h3>Exemplo 1</h3>
+ボブ：　<span title="だれ - who" class="popup">誰</span><em>が</em><span title="がくせい - estudante" class="popup">学生</span>？- Quem é que é o estudante?
+<br />アリス：　ジム<em>が</em><span title="がくせい - estudante" class="popup">学生</span>。- Jim é o estudante.
+<p>
+Bob quer identificar quem entre todos os possíveis candidatos é um estudante.  Alice responde que é Jim.  Repare, Alice também poderia ter respondido com a partícula de tópico para isto, falando de Jim, ela sabe que ele é <i>um</i> estudante (talvez não <i>o</i> estudante).  Você poderá ver a diferença no próximo exemplo.
+</p>
+
+<h3>Exemplo 2</h3>
+（１）　<span title="だれ - quem" class="popup">誰</span><em>が</em><span title="がくせい - estudante" class="popup">学生</span>？ -  Quem é que é o estudante?
+<br />（２）　<span title="がくせい - estudante" class="popup">学生</span>は<span title="だれ - quem" class="popup">誰</span>？- (O) estudante é quem?
+<p>
+Espero, que você possa ver que （１） procura identificar uma pessoa específica para 'estudante' enquanto （２） está simplesmente falando sobre o estudante.
+Você não pode substituir 「が」 com 「は」 em （１） porquê "quem" pode ser tornar o assunto e a pergunta pode virar, "É quem um estudante?"
+</p>
+
+<p>As duas partículas 「は」 e 「が」 podem parecer idênticas só porquê não é possível traduzir a diferença diretamente para o português.  Por exemplo,
+「<span title="わたし - eu, mim" class="popup">私</span>は<span title="がくせい - estudante" class="popup">学生</span>」 e
+「<span title="わたし - eu, mim" class="popup">私</span>が<span title="がくせい - estudante" class="popup">学生</span>」 ambos serem traduzidos como, "Eu sou estudante."*
+Porém, eles só parecem iguais porquê o Português não pode expressar a informação o contexto tão claramente quanto o Japonês algumas vezes consegue.  Na primeira oração
+「<span title="わたし - eu, mim, mim" class="popup">私</span>は<span title="がくせい - student" class="popup">学生</span>」,
+já que 「<span title="わたし - eu" class="popup">私</span>」 é o assunto, a sentença significa, "Falando sobre mim, eu sou um estudante".  Porém, na segunda oração, 「<span title="わたし - eu, mim" class="popup">私</span>」 está especificando quem o estudante é: 「<span title="がくせい - estudante" class="popup">学生</span>」.  Se quizermos sabe quem o estudante é, a partícula 「が」 nos informa que é 
+「<span title="わたし - , mim" class="popup">私</span>」.
+</p>
+
+<p>Você também pode imaginar a particula 「が」 como sempre respondendo uma pergunta escondida.  Por exeplo, se tivermos 「ジムが<span title="さかな - peixe" class="popup">魚</span>だ」, estaremos respondendo à uma pergunta do tipo "Quem é o peixe?"
+ou "Que pessoa é o peixe?" ou talvez "Que comida Jim gosta?"
+Ou dada a oração, 「<span title="これ - isto" class="popup">これ</span>が<span title="くるま - carro" class="popup">車</span>」,  podemos responder à pergunta , "Qual carro?" ou "Qual é o carro?"
+As partículas 「は」 e 「が」 são diferentes se você pensar da forma correta. A partícula 「が」identifica uma propriedade específica de algo enquanto a partícula 「は」 é usada somente para trazer um novo assunto à conversa.
+Este é o porquê de, em orações longas, é comum separar o assunto com vírgulas para remover qualquer ambigüidade sobre qual parte da oração o assunto se refere.
+</p>
+
+<p><font size="-1">*Bem técnicamente, é a tradução mais poxima devido à falta de contexto.</font></p>
+</body>

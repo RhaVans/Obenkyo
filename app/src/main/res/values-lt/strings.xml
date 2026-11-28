@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="About">About</string>
+    <string name="About_Keyboard">\"Missing letters ? 
+To simplify the design, the Keyboard was designed to mimick the Kana table layout. 
+
+So: SHI=S+I, CHI=T+I,
+N=W+N, JI=Z+I or D+I\"</string>
+    <string name="Add_pers_list">Save</string>
+    <string name="App_param">App parameters</string>
+    <string name="Back">Panaikinti</string>
+    <string name="Background_Data">\"Osaka Expo \'70 Park\"</string>
+    <string name="Background_JG_Link">http://www.japan-guide.com/e/e2157.html</string>
+    <string name="Background_Wiki_Link">http://en.wikipedia.org/wiki/Expo_Commemoration_Park</string>
+    <string name="Background_credit">© lensonjapan</string>
+    <string name="Background_credit_link">http://www.lensonjapan.com</string>
+    <string name="Beta">Experimental</string>
+    <string name="Color_switch">Keisti išvaizdą</string>
+    <string name="Context">Kanji in Context:</string>
+    <string name="Continuous">Continuous testing</string>
+    <string name="Credit_Edict">Vocabulary under Creative Commons from Edict http://www.csse.monash.edu.au/~jwb/edict.html</string>
+    <string name="Credit_JLPT">\"JLPT levels lists from Jonathan Waller\'s site http://www.tanos.co.uk/jlpt/\"</string>
+    <string name="Enter_pers_list">Enter the list name</string>
+    <string name="Error">Klaida</string>
+    <string name="Fin">Testo pabaiga</string>
+    <string name="Font">Change char Fonts</string>
+    <string name="Gakken">A New Dictionary of Kanji Usage:</string>
+    <string name="Grade">Grade:</string>
+    <string name="Grammar_butt">Grammar</string>
+    <string name="Halpern_kkld">Halpern kkld:</string>
+    <string name="Halpern_njecd">Halpern njecd:</string>
+    <string name="Hide">Hide</string>
+    <string name="JLPT">JLPT:</string>
+    <string name="Maniette">Les Kanjis dans la tête:</string>
+    <string name="Menu">Menu</string>
+    <string name="Menu_tableau">Mokintis</string>
+    <string name="Menu_test">Testas</string>
+    <string name="More">More</string>
+    <string name="Nelson_N">New Nelson:</string>
+    <string name="Nelson_c">Nelson classic:</string>
+    <string name="Other">Other</string>
+    <string name="Param">Nustatymai</string>
+    <string name="Particles_butt">Particles</string>
+    <string name="Particles_desc">Particles</string>
+    <string name="Ponder">Statistical weight for test</string>
+    <string name="Ponder_clear">Clear Weight</string>
+    <string name="Rank">Rank:</string>
+    <string name="Reading">Readings</string>
+    <string name="Rememb">Remembering The Kanji:</string>
+    <string name="Report_error">Report detection error</string>
+    <string name="SKIP">SKIP:</string>
+    <string name="Score">Taškai</string>
+    <string name="Set_Benkyo">Keisti kanos pasirinkimą</string>
+    <string name="Show">Show</string>
+    <string name="Soon">Soon</string>
+    <string name="Source_particle">Source: Tatoeba project and Wikipedia</string>
+    <string name="Submit">Patvirtinti</string>
+    <string name="Switch_mode_Display">Switch to display mode</string>
+    <string name="Switch_mode_Select">Switch to selection mode</string>
+    <string name="Test_Type">Test type</string>
+    <string name="Test_pref">Test Preference</string>
+    <string name="Theme">Theme</string>
+    <string name="Toast_mode_Display">Display mode</string>
+    <string name="Toast_mode_Select">Selection mode</string>
+    <string name="URL_FONT">http://obenkyo.fr/?p=500</string>
+    <string name="URL_LIST">http://obenkyo.fr/?p=511</string>
+    <string name="Version">Version</string>
+    <string name="Vocabulary_butt">Vocabulary</string>
+    <string name="Vocabulary_desc">Vocabulary</string>
+    <string name="Wait">Palaukite</string>
+    <string name="add">Pasirinkti visus</string>
+    <string name="alert_dialog_cancel">Atšaukti</string>
+    <string name="alert_dialog_ok">Gerai</string>
+    <string name="alert_dialog_quit">Išeiti</string>
+    <string name="alert_dialog_quit_text">Ar tikrai nori išeiti iš testo?</string>
+    <string name="alt">Alternative</string>
+    <string name="analytics_0">No Analytics</string>
+    <string name="analytics_1">use Analytics</string>
+    <string name="app_name">Obenkyo</string>
+    <string name="blog">Blogas</string>
+    <string name="blog_atomusk">http://obenkyo.fr/?lang=en</string>
+    <string name="clear">Nieko nepasirinkti</string>
+    <string name="continue_draw">Tęsti</string>
+    <string name="count_butt">Skaičiai</string>
+    <string name="count_desc">Kaip skaičiuoti</string>
+    <string name="credit_particle">\"Tests inspired by http://www.all.umn.edu/japanese_language/class_materials/particle_exercise/ and sentences under Creative commons licence from Tatoeba.org .
+
+Test in beta, if you see any mistake, bugs or if you have an idea on how to improve the test, please send me a mail or post a comment in my blog http://obenkyo.fr .\"</string>
+    <string name="credits_info">http://www.csse.monash.edu.au/~jwb/kanjidic.html</string>
+    <string name="credits_info_txt">Source Kanjidict</string>
+    <string name="credits_kana_txt"></string>
+    <string name="credits_kanji">http://kanjivg.tagaini.net/</string>
+    <string name="credits_kanji_txt">KanjiVG Powered</string>
+    <string name="credits_link_hira">http://commons.wikimedia.org/wiki/File:Table_hiragana.svg</string>
+    <string name="credits_link_kata">http://commons.wikimedia.org/wiki/File:Table_katakana.svg</string>
+    <string name="dialog_analytic">\"kad suprastume kaip dar galima patobulinti programą, mes įdėjome į ją duomenų surinkimo papildinį
+ Jokia asmeninė informacija nebus viešinama, išskyrus mūsų tyrimų pagrindu reikiama telefono informacija 
+ Tai gali būti išjungta nustatymuose.
+
+Tyrimuose surinkti duomenys yra paviešinami kiekvieną mėnesį http://obenkyo.fr .\"</string>
+    <string name="dialog_database">No external storage found, so the database will be send to the main memory</string>
+    <string name="dialog_experimental_title">Informacija</string>
+    <string name="draw_text">piešti</string>
+    <string name="drawer_handle">↑ Daugiau</string>
+    <string name="err_order">order error</string>
+    <string name="err_reco">Atpažinimo klaida</string>
+    <string name="err_sens">direction error</string>
+    <string name="error">Klaida</string>
+    <string name="error_db">Duomenų bazės klaida, prašome padaryti daugiau vietos diske ir bandyti dar kartą</string>
+    <string name="experimental">\"Kadangi atpažinimo sistema eksperimentinė, galima sulaukti atpažinimo klaidų, tai labai nepykite dėl to (taip kartais būna ;) ). Jeigu jums kilo idėtų ar klausimų, apsilankykite mano bloge : http://obenkyo.fr .
+\"</string>
+    <string name="first_benkyo">Kad pakeistumėte kanos kiekį teste, spauskite \\"menu\\" mygtuką</string>
+    <string name="force_draw">\"appeal
+decision\"</string>
+    <string name="get_pers_list">Load</string>
+    <string name="gojuon">gojūon</string>
+    <string name="gojuon_dan">gojūon with (han)dakuten</string>
+    <string name="good_luck">Sėkmės!</string>
+    <string name="group_kanji">Kanji dispay group</string>
+    <string name="hide_kanji_0">Slėpti Romaji kanji peržiūroje</string>
+    <string name="hide_kanji_1">Rodyti Romaji kanji peržiūroje</string>
+    <string name="hint">Hint</string>
+    <string name="hint_stroke">Paspauskite ant kanji, kad matytumėte piešimo animaciją</string>
+    <string name="hira_butt">Hiragana</string>
+    <string name="hira_desc">Hiragana</string>
+    <string name="info">Apie</string>
+    <string name="input_name">Please enter a list name</string>
+    <string name="kanji1_butt">Kanji</string>
+    <string name="kanji1_desc">Kanji</string>
+    <string name="kanji_display">Display during tests</string>
+    <string name="kata_butt">Katakana</string>
+    <string name="kata_desc">Katakana</string>
+    <string name="kun_yomi">kun yomi</string>
+    <string name="language">Language</string>
+    <string name="menu_hira_0">Keisti pasirinkimą</string>
+    <string name="menu_hira_1">Hiragana į romaji, maišyti</string>
+    <string name="menu_hira_2">Romaji į Hiragana, maišyti</string>
+    <string name="menu_hira_3">Hiragana į romaji, klaviatūra</string>
+    <string name="menu_hira_4">\"Romaji į Hiragana piešimas
+(eksperimentinis)\"</string>
+    <string name="menu_kanji_0">Additional kanji</string>
+    <string name="menu_kanji_0_compact">Additional</string>
+    <string name="menu_kanji_A">Keisti pasirinkimą</string>
+    <string name="menu_kanji_B">Rasti įvairius Kanji</string>
+    <string name="menu_kanji_C">Atpažinti Kanji</string>
+    <string name="menu_kanji_D">Kanji Piešimas</string>
+    <string name="menu_kata_0">Keisti pasirinkimą</string>
+    <string name="menu_kata_1">Katakana į romaji, maišyti</string>
+    <string name="menu_kata_2">Romaji į katakana, maišyti</string>
+    <string name="menu_kata_3">Katakana į romaji, klaviatūra</string>
+    <string name="menu_kata_4">\"Romaji į katakana, piešimas
+(eksperimentinis)\"</string>
+    <string name="menu_numb_1">Rodyti skaičius kaip kanji</string>
+    <string name="menu_numb_2">Rodyti skaičius kaip hiragana</string>
+    <string name="menu_numb_3">Rodyti skaičius kaip romaji</string>
+    <string name="menu_particle_1">Find missing particle</string>
+    <string name="menu_vocab_0">Additional vocabulary</string>
+    <string name="menu_vocab_1">Find word QCM</string>
+    <string name="menu_vocab_2">Recognise word</string>
+    <string name="missing">\"Trūksta
+charakterio ?\"</string>
+    <string name="next">Kitoms versijoms</string>
+    <string name="numb_butt">Skaičiai</string>
+    <string name="numb_desc">Skaičiai</string>
+    <string name="numb_quest">Kortelių skaičius</string>
+    <string name="ok">Gerai</string>
+    <string name="on_yomi">on yomi</string>
+    <string name="pers_list">Personnal lists</string>
+    <string name="pubs_0">Be reklamos</string>
+    <string name="pubs_1">Rodyti reklamą</string>
+    <string name="reset_test">New test</string>
+    <string name="school_8">Secondary School Kanji</string>
+    <string name="school_8_compact">Sec School</string>
+    <string name="search_failed">No result found for your search.</string>
+    <string name="show_info">Kanji info</string>
+    <string name="show_kana">Rodyti kaip kana</string>
+    <string name="show_kanji">Rodyti kaip Kanji</string>
+    <string name="show_roman">Rodyti kaip romaji</string>
+    <string name="show_stroke">\"Stroke
+order\"</string>
+    <string name="start">Pradėti &gt;</string>
+    <string name="time_butt">Laikas</string>
+    <string name="time_desc">Laikas</string>
+    <string name="toLocal">App database in local memory</string>
+    <string name="toSD">App database in external storage</string>
+    <string name="toSD_title">Copy database to external storage</string>
+    <string name="translation">Vertimai</string>
+    <string name="yoon">yōon</string>
+    <string name="yoon_dan">yōon with (han)dakuten</string>
+</resources>

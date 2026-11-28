@@ -1,0 +1,19 @@
+<HTML><p>App developed by Atomusk</p>
+<!--p>Translated by ...(if you want to add your credit remove the "!- -" and "- -" </p-->
+	<br/><br/>
+	<p>Creative commons projects used in the project:</p>
+	<p>- <a title="KanjiVG" href="http://kanjivg.tagaini.net/">KanjiVG</a> &#8211; Kanji Drawings (database limited to JLPT 1-5 &amp; school levels 1-8. and some data modified to fit the drawing algorithm : added some tags, alternative view, &#8230;)</p>
+	<p>- <a href="http://www.csse.monash.edu.au/~jwb/kanjidic.html">KanjiDict</a> &#8211; Translation, readings and kanji information (French, English, German and Spanish)</p>
+	<p>- <a title="Edict" href="http://www.csse.monash.edu.au/~jwb/edict.html">EDict </a>- writing, translation and readings on the vocabulary and information tags (for now not used but I have coded this information to gain some space : verb = u &#8230;)</p>
+	<p>- <a title="JFrench" href="http://dico.fj.free.fr/index.php">JFrench</a> &#8211; French translation of the vocabulary</p>
+	<p>- <a title="Tatoeba" href="http://tatoeba.org/">Tatoeba </a>- Sentences and it&#8217;s translation modified to identify the kanji, katakana words and particles in sentences</p>
+	<p>- <a title="Tae Kim Grammar guide" href="http://www.guidetojapanese.org/learn/grammar">Japanese Grammar Guide </a></p>	
+	<br/>
+	<p>Other data sources:</p>
+	<p>- <a title="Tanos" href="http://www.tanos.co.uk/jlpt/">Tanos</a> &#8211; JLPT repartition of kanji and Vocabulary</p>
+	<br/><br/>
+	<p>Special thanks for the translators, all of those who have rated and commented, and supported me by mail and in the blog and to those that donated.</p>
+	<br/>
+	<p>You can contact me by mail at atomusk@live.fr and follow me on <a title="Twitter" href="https://twitter.com/#!/Atomusk_Obenkyo">Twitter</a></p>
+	<p>For more info you can go to my <a title="blog" href="http://obenkyo.fr/?lang=en">blog</a> and if you want to help me you can donate to my Paypal account (the link is in the blog).</p>
+</HTML>

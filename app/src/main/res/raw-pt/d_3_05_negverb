@@ -1,0 +1,170 @@
+<body>
+<title>Verbos Negativos</title> 
+<h1>Algumas vezes você precisa ser negativo</h1>
+<h2 id="part1">Verbos negativos</h2>
+Agora que vimos como declarar coisas e executar ações com verbos, queremos ser capazes de negar. Queremos dizer que
+tal ação <i>não</i> foi executada.  Verbos são negados ao conjugá-los em suas formas negativas assim como no estado-de-ser para substantivos e adjetivos.
+Porém, as regras são um pouquinho mais complicadas.
+
+<h2 id="part2">Conjugando verbos na forma negativa</h2>
+Usaremos a classificação dos verbos para definir as regras de conjugação.  Mas antes de começarmos, precisamos conhecer uma exceção
+muito importantei para as regras de conjunção negativa: 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」.
+「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」 é um verbo-u usado para expressar a existência de objetos inanimados.
+
+
+<p>
+Por exemplo, se você quizer dizer que uma cadeira está no quarto,
+você poderia usar o verbo 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」.  O verbo equivalente para objetis animados
+(como pessoas ou animais) é 「<span title="いる - existir (seres animados)" class="popup">いる</span>」 que é o verbo-ru normal.  
+Se você queria dizer que alguém estava dentro do quarto, você deve usar o verbo 「<span title="いる - existir (seres animados)" class="popup">いる</span>」
+e não 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」.  Ambos os verbos
+「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」 e 「<span title="いる - existir (seres animados)" class="popup">いる</span>」 
+são muito diferentes de todos os outros verbos por que eles não representam uma ação, e sim a existência.
+Você também deve se preocupar em usar o correto para objetos animados e inanimados.
+</p>
+
+<p>
+
+De qualquer maneira, a rasão pela qual eu te trouxe aqui é que a negação e 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」
+(que significa que algo não existe) é 「<span title="ある - existir (seres inanimados)" class="popup">ない</span>」. Lembre que esta é uma exceção então não
+use as regras normais de negação para 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」.
+</p>
+
+<center>
+<table class="note">
+<tr><td><strong><b>A forma negativa de 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」 é 「<span title="ある - existir (seres inanimados)" class="popup">ない</span>」.</b></strong></td></tr>
+
+</table>
+</center>
+
+<p>Aqui estão as regras para todos os outros verbos.
+Para negar um verbo-ru, simplesmente substitua  o  「る」 por 「ない」.  Para verbos-u, pode ser útil ver a versão romanizada do verbo.
+Simplesmente substitua o / u / somd e vogal por "anai". Ou, preferivelmente, você pode olhar
+lá atrás na <span title="2_01" class="link"><i>tabela de hiragana</i></span>.  Você pega o último caractere hiragana que sempre estará na coluna / u / 
+e vá para cima e substitua com o caractere na coluna  / a / .  POr exemplo 「く」 muda para 「か」.
+</p>
+
+<p>
+Uma exceção importante à esta regra é que em verbos que terminam em 「う」 é preciso substituir o 「わ」 por 「う」 e
+não 「あ」 como a regra sugere.  Você terá que memorizar as conjugações para ambas as exceções e 「<span title="ある - existir (seres inanimados)" class="popup">ある</span>」.
+A tabela seguinte mosta a conjugação para exemplos de verbos e as exceções.
+</p>
+
+<div class="sumbox">
+<span class="summary">Como conjugar verbos na forma negativa</span>
+
+<ul>
+<li><b>verbos-ru:</b> Para conjugar verbos-ru na forma negativa, substitua o último 「る」 por 「ない」.
+<br />例）　<span title="みる - ver" class="popup">見<em><strike>る</strike></em></span> → <span title="みる - ver" class="popup">見<em>ない</em></span>
+<br />例）　<span title="でる - sair" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - sair" class="popup">出<em>ない</em></span>
+
+</li>
+</ul>
+
+<ul>
+<li><b>verbos-u:</b> Para conjugar verbos-u na forma negativa, primeiro substitua o último caractere / u / com o de som / a / equivalente e anexe 「ない」 ao resultado.
+<br />例）　<span title="のむ - beber" class="popup">飲<em><strike>む</strike></em></span> → <span title="のむ - beber" class="popup">飲<em>ま</em></span> → <span title="のむ - beber" class="popup">飲ま<em>ない</em></span>
+
+<br />例）　<span title="まつ - esperar" class="popup">待<em><strike>つ</strike></em></span> → <span title="まつ - esperar" class="popup">待<em>た</em></span> → <span title="まつ - esperar" class="popup">待た<em>ない</em></span>
+<br />
+<br />※ Uma exceção importante são os verbos que terminam em 「う」. Para estes, é preciso substituir 「う」 por 「わ」 （<i>não</i> por 「あ」） e anexar o  「ない」 ao resultado.
+
+<br />例）　<span title="ひろう - pegar" class="popup">拾<em><strike>う</strike></em></span> → <span title="ひろう - pegar" class="popup">拾<em>わ</em></span> → <span title="ひろう - pegar" class="popup">拾わ<em>ない</em></span>
+</li>
+
+</ul>
+</div>
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Exemplos de verbos-ru</caption>
+<tr align="center"><td><b>Afirmativo</b></td><td><b>Negativo</b></td></tr>
+
+<tr align="center"><td><span title="たべる - comer" class="popup">食べ<em>る</em></span></td><td><span title="たべる - comer" class="popup">食べ<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="きる - vestir" class="popup">着<em>る</em></span></td><td><span title="きる - vestir" class="popup">着<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="しんじる - acreditar" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - acreditar" class="popup">信じ<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="ねる - dormir" class="popup">寝<em>る</em></span></td><td><span title="ねる - dormir" class="popup">寝<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="おきる - levantar" class="popup">起き<em>る</em></span></td><td><span title="おきる - levantar" class="popup">起き<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="でる - sair" class="popup">出<em>る</em></span></td><td><span title="でる - sair" class="popup">出<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="かける - pendurar" class="popup">掛け<em>る</em></span></td><td><span title="かける - pendurar" class="popup">掛け<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="すてる - jogar fora" class="popup">捨て<em>る</em></span></td><td><span title="すてる - jogar fora" class="popup">捨て<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="しらべる - investigar" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - investigar" class="popup">調べ<em>ない</em></span></td></tr>
+
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Exemplos de verbos-u</caption>
+<tr align="center"><td><b>Afirmativo</b></td><td><b>Negativo</b></td>
+<td><b>ローマ字</b></td><td><b>ローマ字 (Neg)</b></td></tr>
+
+<tr align="center"><td><span title="はなす - falar" class="popup">話<em>す</em></span></td><td><span title="はなす - falar" class="popup">話<em>さない</em></span></td>
+
+<td>hanas<em>u</em></td><td>hanas<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="きく - ouvir, perguntar" class="popup">聞<em>く</em></span></td><td><span title="きく - ouvir, perguntar" class="popup">聞<em>かない</em></span></td>
+<td>kik<em>u</em></td><td>kik<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="およぐ - nadar" class="popup">泳<em>ぐ</em></span></td><td><span title="およぐ - nadar" class="popup">泳<em>がない</em></span></td>
+<td>oyog<em>u</em></td><td>oyog<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="あそぶ - tocar" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - tocar" class="popup">遊<em>ばない</em></span></td>
+<td>asob<em>u</em></td><td>asob<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="まつ - esperar" class="popup">待<em>つ</em></span></td><td><span title="まつ - esperar" class="popup">待<em>たない</em></span></td>
+<td>mat<em>u</em></td><td>mat<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="のむ - beber" class="popup">飲<em>む</em></span></td><td><span title="のむ - beber" class="popup">飲<em>まない</em></span></td>
+
+<td>nom<em>u</em></td><td>nom<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="なおる - consertar" class="popup">直<em>る</em></span></td><td><span title="なおる - consertar" class="popup">直<em>らない</em></span></td><td>naor<em>u</em></td>
+<td>naor<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="しぬ - morrer" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - morrer" class="popup">死<em>なない</em></span></td><td>shin<em>u</em></td>
+<td>shin<em>anai</em></td></tr>
+
+<tr align="center"><td>＊<span title="かう - comprar" class="popup">買<em><u>う</u></em></span></td><td><span title="かう - comprar" class="popup">買<em><u>わ</u>ない</em></span></td><td>ka<em><u>u</u></em></td>
+
+<td>ka<em><u>wa</u>nai</em></td></tr>
+
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Exceções</caption>
+
+<tr align="center"><td><b>Afirmativo</b></td><td><b>Negativo</b></td></tr>
+
+<tr align="center"><td><span title="する - fazer" class="popup">する</span></td><td><span title="する - fazer" class="popup">しない</span></td></tr>
+
+<tr align="center"><td><span title="くる - vir" class="popup">くる</span></td><td><span title="くる - vir" class="popup">こない</span></td></tr>
+
+<tr align="center"><td>＊<span title="ある - existir (seres inanimados)" class="popup">ある</span></td><td><span title="ある - existir (seres inanimados)" class="popup">ない</span></td></tr>
+
+</table>
+
+
+＊ = exceções particulares à esta conjugação
+</center>
+
+<h3>Exemplos</h3>
+Seguem alguns exemplos de sentenças usando a forma negativa.  Para ver estas palavras, use o link de nome "Translate Words in Japanese Text"(traduza palavras em texto japonêS)
+do WWWJDIC ou simplesmente <a href="http://www.csse.monash.edu.au/cgi-bin/cgiwrap/jwb/wwwjdic?9T">cloque aqui</a>.
+Isso irá inverter a conjugação e te dar a forma do dicionário. (E até mesmo qual conjugação foi usada no inicio!)
+Aqui vão alguns exemplos das sentenças da última seção conjugadas na forma negativa.
+<p>（１）　アリスは<em><span title="たべる - comer" class="popup">食べない</span></em>。- Alice não come.
+
+<br />（２）　ジムが<em><span title="あそぶ - jogar" class="popup">遊ばない</span></em>。- Jim é quem não toca.
+<br />（３）　ボブも<em><span title="する - fazer" class="popup">しない</span></em>。- Bob também não faz.
+<br />（４）　<span title="おかね - dinheiro" class="popup">お金</span>が<em><span title="ある - existir (seres inanimados)" class="popup">ない</span></em>。- Não há dinheiro.
+<br />（５）　<span title="わたし - eu" class="popup">私</span>は<em><span title="かう - comprar" class="popup">買わない</span></em>。- Não compro.
+<br />（６）　<span title="ねこ - gato" class="popup">猫</span>は<em><span title="いる- existir (seres animados)" class="popup">いない</span></em>。- Não há gato.
+</p>
+</body>

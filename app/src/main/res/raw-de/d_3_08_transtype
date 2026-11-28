@@ -1,0 +1,86 @@
+<body>
+<title>Transitive und intransitive Verben</title>
+<h1>Transitiv, nicht Transvestit!</h1>
+<h2 id="part1">Transitive und intransitive Verben</h2>
+Im Japanischen gibt es manchmal zwei Arten desselben Verbs, die oft als
+<i>transitive</i> und <i>intransitive Verben</i> bezeichnet werden.
+Der Unterschied zwischen den beiden Formen ist, dass das bei dem einen Verb
+die Handlung durch einen aktiven Agenten durchgeführt wird, während 
+das andere etwas ist, dass ohne einen direkten Agenten passiert.
+Im Deutschen wird dies manchmal durch das gleiche Verb ausgedrückt, etwa:
+"Das Auto stoppte" und "Ich stoppte das Auto", aber im Japanischen wird daraus
+「<span title="くるま - Wagen, Auto" class="popup">車</span>が<span title="とまる - (etwas) stoppt" class="popup">止<em>まった</em></span>」 
+bzw. 「<span title="くるま - Wagen, Auto" class="popup">車</span>を<span title="とめる- stoppen" class="popup">止<em>めた</em></span>」 *).
+Manchmal ändern sich die Verben bei der Übersetzung ins Deutsche, wie bei
+"Etwas in die Kiste hineinlegen" (<span title="はこ - Kiste, Schachtel" class="popup">箱</span>に<span title="いれる - hineinlegen" class="popup">入れる</span>）
+und "In die Kiste hineingehen" （<span title="はこ - Kiste, Schachtel" class="popup">箱</span>に<span title="はいる - eintreten, hineingehen" class="popup">入る</span>）,
+aber das kommt nur von den Unterschieden in den Sprachen. Wenn man japanisch denkt,
+haben transitive und intransitive Verben die gleiche Bedeutung, außer dass das eine 
+anzeigt, dass jemand bei der Aktion seine Hand im Spiel hat (direktes Objekt),
+während das andere dies nicht tut. Während es nicht so wichtig ist, die korrekten Bezeichnungen zu kennen,
+ist es schon wichtig zu wissen, was was ist, um den richtigen Partikel zum richtigen Verb
+zu benutzen.<br/>
+<span class="small">*) Dies ist ein anderes Beispiel als im englischen Text. [dg]</span>
+
+<p>Weil die grundsätzliche Bedeutung und das Kanji gleich sind, kannst du zwei Verben
+zum Preis von einem Kanji lernen! Werfen wir einmal einen Blick auf eine Liste mit Beispielen
+für transitive und intransitive Verben:
+</p>
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Transitive und intransitive Verben</caption>
+<tr align="center" class="capt"><td colspan="2"><b>Transitiv</b></td><td colspan="2"><b>Intransitiv</b></td></tr>
+
+<tr align="center"><td><span title="おとす - fallen lassen" class="popup">落とす</span></td><td>fallen lassen</td>
+  <td><span title="おちる - fallen" class="popup">落ちる</span></td><td>fallen</td></tr>
+
+<tr align="center"><td><span title="だす - (etwas) herausnehmen" class="popup">出す</span></td><td>herausnehmen</td>
+  <td><span title="でる - herauskommen, verlassen" class="popup">出る</span></td><td>herauskommen; verlassen</td></tr>
+
+<tr align="center"><td><span title="いれる - hineinlegen" class="popup">入れる</span></td><td>hineinlegen</td>
+  <td><span title="はいる - eintreten, hineingehen" class="popup">入る</span></td><td>hineingehen</td></tr>
+
+<tr align="center"><td><span title="あける - öffnen" class="popup">開ける</span></td><td>öffnen</td>
+  <td><span title="あく - geöffnet werden" class="popup">開く</span></td><td>geöffnet werden</td></tr>
+
+<tr align="center"><td><span title="しめる - schließen" class="popup">閉める</span></td><td>schließen</td>
+  <td><span title="しまる - geschlossen werden" class="popup">閉まる</span></td><td>geschlossen werden</td></tr>
+
+<tr align="center"><td><span title="つける - (etwas) anbringen, anziehen, anmachen" class="popup">付ける</span></td><td>anbringen</td>
+  <td><span title="つく - angebracht werden, kleben, angehen" class="popup">付く</span></td><td>angebracht werden</td></tr>
+
+<tr align="center"><td><span title="けす - (etwas) löschen" class="popup">消す</span></td><td>löschen</td>
+  <td><span title="きえる - erlöschen, verschwinden" class="popup">消える</span></td><td>erlöschen</td></tr>
+
+<tr align="center"><td><span title="ぬく - (etwas) entfernen" class="popup">抜く</span></td><td>etwas entfernen</td>
+  <td><span title="ぬける - fehlen" class="popup">抜ける</span></td><td>fehlen</td></tr>
+</table>
+</center>
+
+<h2 id="part2">Auf die Partikel achten!</h2>
+Das Wichtigste, was du aus diesem Kapitel mitnehmen solltest, ist zu lernen, wie man den richtigen Partikel
+für das richtige Verb verwendet. Dummerweise unterscheidet das WWWJDIC nicht zwischen
+den beiden Verb-Arten. Es kann durchaus schwierig sein festzustellen, um welchen Typ es sich handelt,
+oder ob es überhaupt eine Unterscheidung nach transitiv und intransitiv gibt, wenn man neue Verben lernt.
+Den einzigen Vorschlag, den ich machen kann, ist sich die Beispielsätze unter dem [EX]-Verweis genau
+anzuschauen. Man kann sich natürlich auch irgendwo eine komplette Liste von transitiven und intransitiven Verben
+beschaffen und auswendig lernen!
+
+<p>（１）　<span title="わたし - ich" class="popup">私</span>が<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em>を</em><span title="つける - (etwas) anbringen, anziehen, anmachen" class="popup">付けた</span>。- Ich war derjenige, der das Licht angemacht hat.
+<br />（２）　<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em>が</em><span title="つく - angebracht werden, kleben, angehen" class="popup">付いた</span>。- Die Lichter gingen an.
+<br />（３）　<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em>を</em><span title="けす - (etwas) löschen" class="popup">消す</span>。- Die Lichter ausmachen.
+<br />（４）　<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em>が</em><span title="きえる - erlöschen, verschwinden" class="popup">消える</span>。- Die Lichter gehen aus.
+<br />（５）　<span title="だれ - wer" class="popup">誰</span>が<span title="まど - Fenster" class="popup">窓</span><em>を</em><span title="あける - öffnen" class="popup">開けた</span>？- Wer öffnete das Fenster?
+<br />（６）　<span title="どうして - warum" class="popup">どうして</span><span title="まど - Fenster" class="popup">窓</span><em>が</em><span title="あく - geöffnet werden" class="popup">開いた</span>？- Warum wurde das Fenster geöffnet?
+</p>
+
+<p>Der wichtigste Punkt, den man sich merken muss, ist dass intransitive Verben <b>kein</b> 
+direktes Objekt besitzen.  Die folgenden Sätze sind grammatikalisch falsch.
+<br />
+<br />（誤）　<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em><strike>を</strike></em><span title="つく - angebracht werden, kleben, angehen" class="popup">付いた</span>。- （「を」 sollte durch 「が」 oder 「は」 ersetzt werden）
+<br />（誤）　<span title="でんき - Elektrizität, (elektrisches) Licht" class="popup">電気</span><em><strike>を</strike></em><span title="きえる - erlöschen, verschwinden" class="popup">消える</span>。- （「を」 sollte durch 「が」 oder 「は」 ersetzt werden）
+<br />（誤）　<span title="どうして - warum" class="popup">どうして</span><span title="まど - Fenster" class="popup">窓</span><em><strike>を</strike></em><span title="あく - geöffnet werden" class="popup">開いた</span>？- （「を」 sollte durch 「が」 oder 「は」 ersetzt werden）
+</p>
+</body>

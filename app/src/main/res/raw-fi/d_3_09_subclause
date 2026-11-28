@@ -1,0 +1,87 @@
+<body>
+<title>Kuvailevat alisteiset lauseet ja sanajärjestys</title> 
+<h1>Alisteiset lauseet? No en ala mihinkään sitomisleikkeihin!</h1>   					              				
+<h2 id="part1">Verbien ja olemisen ilmaisujen käsittely adjektiiveina</h2>
+Olet varmaankin huomannut kuinka monet verbien ja kopulan muodot taipuvat kuten adjektiivit? No, se johtuu ihan vaan siitä, että ne tavallaan ovatkin adjektiiveja. Ajatellaanpa esimerkiksi lausetta:"Henkilö, joka ei syönyt, meni pankkiin". "Ei syönyt" määrittää henkilöä ja japanissa voidaankin määrittää substantiivia "henkilö" suoraan lauseella "ei syönyt", aivan kuten tavallisilla adjektiiveillakin. Tämä yksin kertainen oivallus sallii substantiivin määrittämisen millä tahansa sattumanvaraisella verbin sisältävällä lauseella!
+
+<h2 id="part2">Olemisen ilmaisun käyttäminen adjektiivina</h2>
+
+Substantiivin kielteistä, mennyttä ja mennyttä kielteistä taivutusta voidaan käyttää aivan kuten adjektiiveja substantiivien suoraan määrittämiseen. Näin <u>ei voi</u> kuitenkaan tehdä ei-menneelle olemisen ilmaisulle  kopulaa 「だ」 käyttäen. (Minähän sanoin, että se on oikea kiusankappale.) Japanissa käytetään tähän tarkoitukseen partikkeleita, jotka käsitellään <span title="3_10" class="link">seuraavassa osiossa</span>.
+
+<center>
+<table class="note">
+<tr>
+<td><strong><b>Kopulan 「だ」 avulla substantiivi ei voi määrittää suoraan toista substantiivia<br/>kuten sen muilla taivutusmuodoilla 「だった」、「じゃない」 ja 「じゃなかった」voi.</b></strong></td>
+</tr>
+</table>
+</center>
+
+<p>Voidaan kuitenkin laittaa useampia substantiiveja peräkkäin, silloin kun niiden ei ole tarkoitus määrittää toisiaan. Esimerkiksi "Kansainvälinen KoulutusKeskus" kostuu vain peräkkäin laitetuista substantiiveista ilman minkäänlaisia kieliopillisia määreitä. Se ei ole "Koulutus Keskus, joka on Kansainvälinen" tai "Keskus Kansainväliseen Koulutukseen" jne., vain pelkkä "Kansainvälinen KoulutusKeskus". Japaniksi tämä voidaan ilmaista yksikertaisesti sanalla 「<span title="こくさい - kansainvälinen" class="popup">国際</span><span title="きょういく - koulutus" class="popup">教育</span><span title="センタ - keskus" class="popup">センタ</span>」 (tai 「<span title="センター - keskus" class="popup">センター</span>」). Tätä substantiivien ketjuttamista käytetään monissa yhdistelmissä. Joskus tiettyjä yhdistelmiä käytetään niin yleisesti, että niistä on melkein tullut omia sanojaan ja ne listataan myös erillisinä merkintöinä joissain sanakirjoissa. Joitan esimerkkejä edellisestä ovat: 「<span title="とうじょうじんぶつ - henkilöhahmo, roolihahmo" class="popup">登場人物</span>」、「<span title="たちいりきんし - ei läpikulkua" class="popup">立入禁止</span>」 tai 「<span title="つうきんてあて - työmatkatuki" class="popup">通勤手当</span>」. Jos koet sanojen rajojen erottamisen vaikeaksi, voit kopioida ja liittää ne WWWJDIC:n <a href="http://www.csse.monash.edu.au/cgi-bin/cgiwrap/jwb/wwwjdic?9T">Translate Words in Japanese Text</a>-toimintoon ja se (yleensä) pilkkoo ja kääntää yksittäiset sanat.</p>
+
+<h3>Esimerkit</h3>
+Seuraavaksi joitain esimerkkejä substantiivien suorasta määrittämisestä <i>taivutetulla</i> substantiivilausekkeella. Substantiivilausekkeet on korostettu.
+
+<p>（１）　<em><span title="がくせい - opiskelija, oppilas" class="popup">学生</span>じゃない</em><span title="ひと - ihminen, henkilö" class="popup">人</span>は、<span title="がっこう - koulu" class="popup">学校</span>に<span title="いく - mennä" class="popup">行かない</span>。<br />
+
+- Ei oppilas henkilö ei mene kouluun (Henkilö, joka ei ole oppilas, ei mene kouluun.)</p>
+
+<p>（２）　<em><span title="こども - lapsi" class="popup">子供</span>だった</em>リーサが<span title="りっぱ - hieno, erinomainen, elegantti" class="popup">立派</span>な<span title="おとな - aikuinen" class="popup">大人</span>に<span title="なる - tulla joksikin" class="popup">なった</span>。<br />
+- Oli lapsi Liisasta tuli hieno aikuinen. (Liisasta, joka oli lapsi, tuli hieno aikuinen.)</p>
+
+<p>（３）　<em><span title="ともだち - ystävä" class="popup">友達</span>じゃなかった</em>リーサは、<span title="いい - hyvä" class="popup">いい</span><span title="ともだち - ystävä" class="popup">友達</span>に<span title="なる - tulla joksinkin" class="popup">なった</span>。<br />
+- Ei ollut ystävä Liisasta tuli hyvä ystävä. (Liisasta, joka ei ollut ystävä, tuli hyvä ystävä.)</p>
+
+<p>（４）　<em><span title="せんしゅう - viime viikko" class="popup">先週</span>に<span title="いしゃ - lääkäri" class="popup">医者</span>だった</em>ペッカは、<span title="しごと - työ, toimi" class="popup">仕事</span>を<span title="やめる - lopettaa työt, mennä eläkkeelle" class="popup">辞めた</span>。<br/>
+
+- Viime viikolla oli lääkäri Pekka lopetti työnsä. (Pekka, joka oli lääkäri, sanoi itsensä viime viikolla irti.)</p>
+
+<h2 id="part3">Verbin sisältävien sivulauseiden käyttäminen adjektiiveina</h2>
+Myös verbin sisältäviä lauseita voidaan käyttää substantiivien määrittämiseen adjektiivien tapaan. Seuraavat esimerkit näyttävät kuinka näin voidaan tehdä varsin yksityiskohtaisia ja monimutkaisia lauseita. Verbin sisältävä sivulause on korostettu.
+
+<h3>Esimerkit</h3>
+<p>（１）　<em><span title="せんしゅう - viime viikko" class="popup">先週</span>に<span title="えいが - elokuva" class="popup">映画</span>を<span title="みる - nähdä, katsoa" class="popup">見た</span></em><span title="ひと - henkilö, ihminen" class="popup">人</span>は<span title="だれ - kuka" class="popup">誰</span>？<br />
+
+- Viime viikolla elokuvan nähnyt henkilö on kuka? (Kuka on se henkilö, joka näki viime viikolla elokuvan?)</p>
+
+<p>（２）　ペッカは、<em><span title="いつも - aina" class="popup">いつも</span><span title="べんきょう - opiskelu" class="popup">勉強</span><span title="する - tehdä" class="popup">する</span></em><span title="ひと - henkilö" class="popup">人</span>だ。<br />
+- Mitä Pekkaan tulee, on aina opiskeleva henkilö. (Pekka on henkilö, joka opiskelee aina.)</p>
+
+<p>（３）　<em><span title="あかい - punainen" class="popup">赤い</span><span title="ズボン - housut" class="popup">ズボン</span>を<span title="かう - ostaa" class="popup">買う</span></em><span title="ともだち - ystävä" class="popup">友達</span>はペッカだ。<br />
+
+- Mitä tulee punaiset housut ostavaan ystävään, on Pekka. (Ystävä, joka ostaa punaiset housut, on Pekka.)</p>
+
+<p>（４）　<em><span title="ばんごはん - päivällinen" class="popup">晩ご飯</span>を<span title="たべる - syödä" class="popup">食べなかった</span></em><span title="ひと - ihminen, henkilö" class="popup">人</span>は、<em><span title="えいが - elokuva" class="popup">映画</span>で<span title="みる - nähdä" class="popup">見た</span></em><span title="ぎんこう - pankki" class="popup">銀行</span>に<span title="いく - mennä" class="popup">行った</span>。<br/>
+
+- Mitä tulee päivällisen syömättä jättäneeseen henkilöön, meni elokuvassa nähtyyn pankkiin. (Henkilö, joka ei syönyt päivällistä, meni elokuvassa näkemäänsä pankkiin.)</p>
+
+<h2 id="part4">Japanin sanajärjestys</h2>
+Nyt on siis opittu alisteisten lauseiden käsite ja se kuinka niitä käytetään lauseiden rakennuspalikoina. Voinkin nyt käydä läpi sen, kuinka japanin sanajärjestys toimii. Eräs liikkellä oleva myytti japanin sanajärjestyksestä jatkaa epäonnisten japanin opiskelijoiden kiusaamista. Se menee näin: 
+
+<p>Suomen perussanajärjestyksen voidaan kuvata koostuvan seuraavista elementeistä juuri tässä järjestyksessä: [Subjekti] [Verbi] [Objekti]. Lause ei ole kieliopillisesti oikein jos joku edellisistä puuttuu.</p>
+
+<p>Japanin opiskelijat kertovat taas suu vaahdossa, että Japanissa tämä menee taas aivan päin vastoin!! Jopa jotkin japanin opettajat saattavat sanoa, että japanin perussanajärjestys on [Subjekti] [Objekti] [Verbi]. Tämä on klassinen esimerkki siitä kuinka yritetään sovittaa japanin kieltä suomen kieleen pohjautuvaan ajattelutapaan. Tietystihän me kaikki tiedämme (eikö niin?), että japanin todellinen sanajärjestys on: [Verbi]. Kaikken muun, mikä tulee ennen verbiä,  ei tarvitse olla missään tietyssä järjestyksessä eikä mitään muuta kuin pelkkä verbi vaadita täydelliseen lauseeseen. Sen lisäksi verbin täytyy aina tulla lauseen loppuun. Partikkeleiden koko idea onkin, että ne identifioivat millaisessa kieliopillisessa tehtävässä sana lauseessa toimii huolimatta siitä missä kohtaa lausetta se on. Itse asiassa mikään ei estä tekemästä lausetta kaavalla [Objekti] [Subjekti] [Verbi] tai vain [Objekti] [Verbi]. Seuraavat lauseet ovat kaikki täydellisiä ja oikeaoppisia, koska verbi on kaikkien lauseiden lopussa.</p>
+
+<h3>Lauseet, jotka ovat kieliopillisesti oikein ja joiden sanajärjestys on oikeellinen</h3>
+（１）　<span title="わたし - minä" class="popup">私</span>は<span title="こうえん - puisto" class="popup">公園</span>で<span title="おべんとう - eväslounas" class="popup">お弁当</span>を<em><span title="たべる - syödä" class="popup">食べた</span></em>。<br/>
+
+（２）　<span title="こうえん - puisto" class="popup">公園</span>で<span title="わたし - minä" class="popup">私</span>は<span title="おべんとう - eväslounas" class="popup">お弁当</span>を<em><span title="たべる - syödä" class="popup">食べた</span></em>。<br/>
+（３）　<span title="おべんとう - eväslounas" class="popup">お弁当</span>を<span title="わたし - minä" class="popup">私</span>は<span title="こうえん - puisto" class="popup">公園</span>で<em><span title="たべる - syödä" class="popup">食べた</span></em>。<br/>
+
+（４）　<span title="べんとう - eväslounas" class="popup">弁当</span>を<em><span title="たべる - syödä" class="popup">食べた</span></em>。<br/>
+（５）　<em><span title="たべる - syödä" class="popup">食べた</span></em>。
+
+<p>Joten älä siis hermoile siitä onko sanajärjestyksesi oikea. Muista vaan seuraavat säännöt:</p>
+
+<div class="sumbox">
+<span class="summary">Japanin sanajärjestys</span>
+<ol>
+<li>Täydelliseen lauseeseen tarvitaan pääverbi, jonka täytyy tulla lauseen loppuun. Tämä kattaa myös epäsuoran olemassa olemisen (Esimerkki 2 ilman kopulaa).<br/>
+
+例） （１）<span title="たべる - syödä" class="popup">食べた</span><br/>
+例） （２）<span title="がくせい - oppilas" class="popup">学生</span>（だ）</li>
+<li>Täydellisiä lauseita (alisteisia lauseita) voidaan käyttää substantiivien määrittämiseen ja luoda näin moniasteisia alisteisia lauseita. (Lukuun ottamatta yhtä poikkeusta, josta kerrotaan ylempänä otsikon 'Olemisen ilmaisun käyttäminen adjektiivina' alla.)<br/>
+例） <em><span title="おべんとう - eväslounas" class="popup">お弁当</span>を<span title="たべる - syödä" class="popup">食べた</span></em><span title="がくせい - oppilas" class="popup">学生</span>が<span title="こうえん - puisto" class="popup">公園</span>に<span title="いく - mennä" class="popup">行った</span>。</li>
+
+</ol>
+</div>
+</body>

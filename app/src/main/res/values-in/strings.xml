@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obenkyo</string>
+    <string name="About_Keyboard">Huruf kurang? Papan ketik meniru tabel Kana: SHI=S+I, CHI=T+I, N=W+N, JI=Z+I atau D+I</string>
+</resources>

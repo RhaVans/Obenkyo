@@ -1,0 +1,19 @@
+<HTML><p>App developed by Atomusk</p>
+<!--p>Translated by ...(if you want to add your credit remove the "!- -" and "- -" </p-->
+	<br/><br/>
+	<p>Proyectos "Creative Common" utilizados en este desarrollo:</p>
+	<p>- <a title="KanjiVG" href="http://kanjivg.tagaini.net/">KanjiVG</a> &#8211; Trazos animados de Kanji (base de datos limitada a JLPT 1-5 &amp; niveles de educación elemental 1-8 y algunos datos modificados para ajustarlos al algoritmo de trazos: añadidas algunas etiquetas, vista alternativa, &#8230;)</p>
+	<p>- <a href="http://www.csse.monash.edu.au/~jwb/kanjidic.html">KanjiDict</a> &#8211; Traducción, lecturas e información de Kanjis (Francés, Inglés, Alemán y Español)</p>
+	<p>- <a title="Edict" href="http://www.csse.monash.edu.au/~jwb/edict.html">EDict </a>- escritura, traducción y lecturas del vocabulario y etiquetas de información (no usado por ahora pero he codificado esta información para ganar espacio : verbo = u &#8230;)</p>
+	<p>- <a title="JFrench" href="http://dico.fj.free.fr/index.php">JFrench</a> &#8211; Traducción francesa del vocabulario</p>
+	<p>- <a title="Tatoeba" href="http://tatoeba.org/">Tatoeba </a>- Frases y su traducción modificada para identificar el kanji, palabras en katakana y partículas en las frases</p>
+	<p>- <a title="Tae Kim Grammar guide" href="http://www.guidetojapanese.org/german/index.html">Una guía Japonesa sobre gramática Japonesa</a></p>
+	<br/>
+	<p>Otras fuentes de datos:</p>
+	<p>- <a title="Tanos" href="http://www.tanos.co.uk/jlpt/">Tanos</a> &#8211; Reparto JLPT de los kanji y vocabulario</p>
+	<br/><br/>
+	<p>Gracias especiales a los traductores, a todos los que han comentado y puntuado esta aplicación y a los que me han apoyado por correo, en el blog y a los que han hecho alguna donación.</p>
+	<br/>
+	<p>Puede ponerse en contacto conmigo por correo en atomusk@live.fr y seguirme en <a title="Twitter" href="https://twitter.com/#!/Atomusk_Obenkyo">Twitter</a></p>
+	<p>Para más información puede dirigirse a mi <a title="blog" href="http://obenkyo.fr/?lang=en">blog</a> y si quiere ayudarme puede hacer una donación en mi cuenta Paypal (el enlace está en el blog).</p>
+</HTML>

@@ -1,0 +1,153 @@
+<body>
+<title>Отрицательные глаголы</title> 
+<h1>Иногда приходится все отрицать</h1>
+<h2 id="part1">Отрицание действия</h2>
+
+Научившись совершать действия с предметами, нам стоит научиться отрицать их. То
+есть говорить, что того-то и того-то <i>не</i> было.
+
+Действия отрицаются спряжением глагола в отрицательную форму, подобно прилагательным и состоянию равенства для существительных. Однако правила несколько сложнее.
+
+<h2 id="part2">Спряжение глаголов в отрицательную форму</h2>
+Для определения правил спряжения воспользуемся классификацией глаголов.
+Но прежде необходимо упомянуть очень важное исключение из этих правил:
+「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」.
+「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」 является у-глаголом, используемым для обозначения существования неодушевленных объектов. (Примечание. Здесь &quot;неодушевленный&quot; это грамматический термин, см. <a href="http://rusgram.narod.ru/1121-1146.html">§ 1129</a>.
+Хотя полного совпадения, наверное, нет, но это наиболее близко к типу объектов, с которыми используется глагол ある)
+
+<p>
+Например, чтобы сказать, что стул находится в комнате, вам бы пришлось воспользоваться глаголом
+「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」. Аналогичным глаголом для объектов могущих самостоятельно инициировать свое движение (таких как люди, животные или объекты управляемые людьми) является нормальный ру-глагол
+「<span title="いる - существовать (одуш.)" class="popup">いる</span>」. 
+Чтобы сказать, что человек был в комнате, вы должны будете использовать глагол
+「<span title="いる - существовать (одуш.)" class="popup">いる</span>」
+а не 「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」.  Эти два глагола
+「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」 и 「<span title="いる - существовать (одуш.)" class="popup">いる</span>」 заметно отличаются от остальных тем, что выражают не действие, а только факт существования. К тому же, нужно еще и думать о том, какой из них применить с тем или иным объектом.
+</p>
+
+<p>
+Мне пришлось упомянуть это, так как отрицательной формой для
+「<span title="ある - существовать (неодуш.)" class="popup">ある</span>
+(со значением что чего-то не существует) будет 「<span title="ある - существовать (неодуш.)" class="popup">ない</span>」. Помните, это глагол-исключение, поэтому не применяйте к нему обычные правила образования отрицательной формы.
+</p>
+
+<center>
+<table class="note">
+<tr><td><strong><b>Отрицательной формой для 「<span title="ある - существовать (неодуш.)" class="popup">ある</span>」 будет 「<span title="ある - существовать (неодуш.)" class="popup">ない</span>」.</b></strong></td></tr>
+</table>
+</center>
+
+<p>Итак, правила для всех остальных глаголов.  Для образования отрицания от
+ру-глагола нужно просто отбросить 「る」 и добавить 「ない」.  Для у-глаголов,
+возможно, потребуется помощь транскрипции. У транскрипции нужно отбросить
+конечное / у / и добавить "анай". Все же предпочтительнее использовать <a
+    href="hiragana.html#part1"><i>таблицу хираганы</i></a>.  Найдите в ней
+последний символ хираганы, который всегда будет находиться в ряду для / у / и
+замените его на символ из той же колонки, но из ряда для / а /. Например,
+「く」 заменится на 「か」.  </p>
+
+<p> Есть, опять же, одно важное исключение из правил. Это глаголы, заканчивающиеся
+на 「う」. У них на замену 「う」 приходит 「わ」, а не 「あ」 как
+предполагается по правилу.  Также придется заучить спряжения для двух особых
+глаголов и для глагола 「<span title="ある - существовать (неодуш.)"
+    class="popup">ある</span>」.  В следующей таблице приводятся примеры
+спряжения обычных глаголов и глаголов-исключений.  </p>
+
+<div class="sumbox">
+<span class="summary">Спряжение глаголов в отрицательную форму</span>
+<ul>
+<li><b>ру-глаголы:</b> Для образования отрицательной формы ру-глагола, отбросьте последнее 「る」 и добавьте 「ない」.
+<br />例）　<span title="みる - видеть" class="popup">見<em><strike>る</strike></em></span> → <span title="みる - видеть" class="popup">見<em>ない</em></span>
+<br />例）　<span title="でる - выходить" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - выходить" class="popup">出<em>ない</em></span>
+</li>
+</ul>
+
+<ul>
+<li><b>у-глаголы:</b> Для образования отрицательной формы у-глагола, вначале замените / u / символ хираганы на эквивалентный / a / символ и затем добавьте 「ない」.
+<br />例）　<span title="のむ - пить" class="popup">飲<em><strike>む</strike></em></span> → <span title="のむ - пить" class="popup">飲<em>ま</em></span> → <span title="のむ - пить" class="popup">飲ま<em>ない</em></span>
+<br />例）　<span title="まつ - ждать" class="popup">待<em><strike>つ</strike></em></span> → <span title="まつ - ждать" class="popup">待<em>た</em></span> → <span title="まつ - ждать" class="popup">待た<em>ない</em></span>
+<br />
+<br />※ Важным исключением являются глаголы, заканчивающиеся на 「う」. У них 「う」 заменяется на 「わ」 （<i>но не</i> 「あ」） и затем добавляется 「ない」.
+<br />例）　<span title="ひろう - подбирать" class="popup">拾<em><strike>う</strike></em></span> → <span title="ひろう - подбирать" class="popup">拾<em>わ</em></span> → <span title="ひろう - подбирать" class="popup">拾わ<em>ない</em></span>
+</li>
+
+</ul>
+</div>
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Примеры ру-глаголов</caption>
+<tr align="center"><td><b>Утвердительная</b></td><td><b>Отрицательная</b></td></tr>
+
+<tr align="center"><td><span title="たべる - есть, кушать" class="popup">食べ<em>る</em></span></td><td><span title="たべる - есть, кушать" class="popup">食べ<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="きる - носить" class="popup">着<em>る</em></span></td><td><span title="きる - носить" class="popup">着<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="しんじる - верить" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - верить" class="popup">信じ<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="ねる - спать" class="popup">寝<em>る</em></span></td><td><span title="ねる - спать" class="popup">寝<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="おきる - вставать" class="popup">起き<em>る</em></span></td><td><span title="おきる - вставать" class="popup">起き<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="でる - выходить" class="popup">出<em>る</em></span></td><td><span title="でる - выходить" class="popup">出<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="かける - висеть" class="popup">掛け<em>る</em></span></td><td><span title="かける - висеть" class="popup">掛け<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="すてる - выбрасывать" class="popup">捨て<em>る</em></span></td><td><span title="すてる - выбрасывать" class="popup">捨て<em>ない</em></span></td></tr>
+
+<tr align="center"><td><span title="しらべる - разыскивать" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - разыскивать" class="popup">調べ<em>ない</em></span></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Примеры у-глаголов</caption>
+<tr align="center"><td><b>Утвердительная</b></td><td><b>отрицательная</b></td>
+<td><b>キリ字</b></td><td><b>キリ字 (Отриц.)</b></td></tr>
+<tr align="center"><td><span title="はなす - говорить" class="popup">話<em>す</em></span></td><td><span title="はなす - говорить" class="popup">話<em>さない</em></span></td>
+<td>ханас<em>у</em></td><td>ханас<em>анай</em></td></tr>
+<tr align="center"><td><span title="きく - слышать, спрашивать" class="popup">聞<em>く</em></span></td><td><span title="きく - слышать, спрашивать" class="popup">聞<em>かない</em></span></td>
+<td>кик<em>у</em></td><td>кик<em>анай</em></td></tr>
+<tr align="center"><td><span title="およぐ - плавать" class="popup">泳<em>ぐ</em></span></td><td><span title="およぐ - плавать" class="popup">泳<em>がない</em></span></td>
+<td>оёг<em>у</em></td><td>оёг<em>анай</em></td></tr>
+<tr align="center"><td><span title="あそぶ - играть" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - играть" class="popup">遊<em>ばない</em></span></td>
+<td>асоб<em>у</em></td><td>асоб<em>анай</em></td></tr>
+<tr align="center"><td><span title="まつ - ждать" class="popup">待<em>つ</em></span></td><td><span title="まつ - ждать" class="popup">待<em>たない</em></span></td>
+<td>мац<em>у</em></td><td>мат<em>анай</em></td></tr>
+<tr align="center"><td><span title="のむ - пить" class="popup">飲<em>む</em></span></td><td><span title="のむ - пить" class="popup">飲<em>まない</em></span></td>
+<td>ном<em>у</em></td><td>ном<em>анай</em></td></tr>
+<tr align="center"><td><span title="なおる - быть исправленым" class="popup">直<em>る</em></span></td><td><span title="なおる - быть исправленым" class="popup">直<em>らない</em></span></td>
+    <td>наор<em>у</em></td> <td>наор<em>анай</em></td></tr>
+<tr align="center"><td><span title="しぬ - умереть" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - умереть" class="popup">死<em>なない</em></span></td>
+    <td>син<em>у</em></td> <td>син<em>анай</em></td></tr>
+<tr align="center"><td>＊<span title="かう - покупать" class="popup">買<em><u>う</u></em></span></td><td><span title="かう - покупать" class="popup">買<em><u>わ</u>ない</em></span></td><td>ка<em><u>у</u></em></td>
+<td>ка<em><u>ва</u>най</em></td></tr>
+
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Глаголы-исключения</caption>
+<tr align="center"><td><b>Утвердительная</b></td><td><b>Отрицательная</b></td></tr>
+
+<tr align="center"><td><span title="する - делать" class="popup">する</span></td><td><span title="する - делать" class="popup">しない</span></td></tr>
+
+<tr align="center"><td><span title="くる - приходить" class="popup">くる</span></td><td><span title="くる - приходить" class="popup">こない</span></td></tr>
+
+<tr align="center"><td>＊<span title="ある - существовать (неодуш.)" class="popup">ある</span></td><td><span title="ある - существовать (неодуш.)" class="popup">ない</span></td></tr>
+
+</table>
+
+＊ = Особенности для этого спряжения.
+</center>
+
+<h3>Примеры</h3>
+
+Вот несколько предложений, использующих отрицательную форму. Чтобы найти перевод слов, воспользуйтесь ссылкой "Translate Words in Japanese Text" на странице WWWJDIC или просто <a href="http://www.csse.monash.edu.au/cgi-bin/cgiwrap/jwb/wwwjdic?9T">зайдите сюда</a>.
+Глаголы будут приведены к словарной форме. (И будет указан тип исходного спряжения!)
+Итак, вот предложения из предыдущего раздела, но в отрицательной форме.
+<p>（１）　アリスは<em><span title="たべる - есть, кушать" class="popup">食べない</span></em>。- Говоря об Алисе, не ест.
+<br />（２）　ジムが<em><span title="あそぶ - играть" class="popup">遊ばない</span></em>。- Это Джим не играет.
+<br />（３）　ボブも<em><span title="する - делать" class="popup">しない</span></em>。- Боб также не делает.
+<br />（４）　<span title="おかね - деньги" class="popup">お金</span>が<em><span title="ある - существовать (неодуш.)" class="popup">ない</span></em>。- Денег нет.
+<br />（５）　<span title="わたし - я, сам" class="popup">私</span>は<em><span title="かう - покупать" class="popup">買わない</span></em>。- Говоря обо мне, не покупаю.
+<br />（６）　<span title="ねこ - кот" class="popup">猫</span>は<em><span title="いる- существовать (одуш.)" class="popup">いない</span></em>。- Кота нет.
+</p>
+</body>

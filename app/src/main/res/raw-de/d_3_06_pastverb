@@ -1,0 +1,115 @@
+<body>
+<title>Vergangenheitsform</title>
+<h1>Es ist alles Vergangenheit</h1>
+<h2 id="part1">Die Verben in die Vergangenheitsform bringen</h2>
+Wir wollen die Behandlung aller grundlegenden Eigenschaften der Verben abschließen, in dem wir lernen, die
+vergangene Handlungen auszudrücken. Allerdings möchte ich dich vorwarnen: Die Konjugationsregeln,
+die wir in diesem Kapitel lernen, werden die schwierigsten sein, die du im Japanischen lernen wirst.
+Einerseits werden dir alle anderen Regeln einfach erscheinen, wenn du dieses Kapitel erst einmal intus hast,
+andererseits wirst du wahrscheinlich oft zu diesem Kapitel zurückblättern, bis du die Regeln beherrschst.
+Weiterhin wirst du auch viel Praxis benötigen, bis du mit all den Konjugationen vertraut bist.
+
+<h2 id="part2">Vergangenheitsform der ru-Verben</h2>
+Am besten beginnen wir mit der einfachen Kategorie der ru-Verben. Um ein ru-Verb von der Wörterbuchform
+in die Vergangenheitsform zu bringen, ersetzt man einfach das 「る」 durch ein 「た」. Was die Negativform 
+angeht: Ist dir schon aufgefallen, dass 「ない」 oft genauso wie i-Adjektive und 「じゃない」 konjugiert wird?
+Genau, die Regel ist dieselbe wie bei der Negativform der Kopula und der i-Adjektive.
+Das 「い」 am Ende wird durch 「かった」 ersetzt.
+
+<div class="sumbox">
+<span class="summary">Um ein ru-Verb in die Vergangenheitsform zu bringen...</span>
+<ul class="plain">
+<li>... ersetze man den 「る」 -Teil des ru-Verbs durch 「た」.</li>
+<li>例）<span title="でる - herauskommen" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - herauskommen" class="popup">出<em>た</em></span></li>
+<li>例）<span title="すてる - wegwerfen" class="popup">捨て<em><strike>る</strike></em></span> → <span title="すてる - wegwerfen" class="popup">捨て<em>た</em></span></li>
+</ul>
+</div>
+
+<center>
+<table border="1" cellpadding="5">
+<caption>Zusammenfassung ru-Verben</caption>
+<tr align="center" class="capt"><td> </td><td><b>Positiv</b></td><td><b>Negativ</b></td></tr>
+<tr align="center"><td class="capt"><b>Gegenwart</b></td><td><span title="たべる - essen" class="popup">食べる</span></td><td><span title="たべる - essen" class="popup">食べない</span></td></tr>
+<tr align="center"><td class="capt"><b>Vergangenheit</b></td><td><span title="たべる - essen" class="popup">食べ<em>た</em></span></td><td><span title="たべる - essen" class="popup">食べな<em>かった</em></span></td></tr>
+</table>
+</center>
+
+<h3>Beispiele</h3>
+（１）　<span title="ごはん - Mahlzeit" class="popup">ご飯</span>は、<em><span title="たべる - essen" class="popup">食べた</span></em>。- Was die Mahlzeit betrifft, gegessen.
+<br />（２）　<span title="えいが - Film (Kino)" class="popup">映画</span>は、<span title="ぜんぶ - alle" class="popup">全部</span><em><span title="みる - sehen" class="popup">見た</span></em>。- Was die Filme betrifft, alle gesehen.
+
+<h2 id="part3">Vergangenheitsform der u-Verben</h2>
+Es ist schwierig, ein u-Verb von der Wörterbuchform in die Vergangenheitsform zu bringen, weil wir dazu
+die u-Verben in vier Untergruppen aufteilen müssen. Die Einteilung in diese vier Gruppen hängt von
+der letzten Silbe des Verbs ab. Am einfachsten lässt sich an Hand einer Tabelle zeigen, was ich meine.
+Außerdem gibt es moch eine Ausnahme von diesen Regeln, und zwar das Verb
+「<span title="いく - gehen" class="popup">行く</span>」.  Ich habe es mit den unregelmäßigen Verben
+「<span title="する - tun, machen" class="popup">する</span>」 und 
+「<span title="くる - kommen" class="popup">来る</span>」 in einer Tabelle zusammengefasst,
+obwohl 「<span title="いく - gehen" class="popup">行く</span>」 ansonsten ein normales u-Verb ist.
+
+<p />
+<center>
+<table border="1" cellpadding="5">
+<caption>Konjugation der Vergangenheit bei u-Verben</caption>
+
+<tr class="capt"><td><b>Endung</b></td><td><b>Gegen-<br/>wart</b></td><td><b>wird zu...</b></td><td><b>Vergan-<br/>genheit</b></td></tr>
+
+<tr align="center">
+<td>す</td>
+<td><span title="はなす - sprechen" class="popup">話<em>す</em></span></td>
+<td>す→した</td><td><span title="はなす - sprechen" class="popup">話<em>した</em></span></td></tr>
+
+<tr align="center"><td>く<br />ぐ</td>
+<td><span title="やく - braten, rösten, backen" class="popup">焼<em>く</em></span><br /><span title="およぐ - schwimmen" class="popup">泳<em>ぐ</em></span></td>
+<td>く→いた<br />ぐ→いだ</td>
+<td><span title="やく - braten, rösten, backen" class="popup">焼<em>いた</em></span><br /><span title="およぐ - schwimmen" class="popup">泳<em>いだ</em></span></td></tr>
+
+<tr align="center"><td>む<br />ぶ<br />ぬ</td>
+<td><span title="かむ - beißen, kauen" class="popup">噛<em>む</em></span><br /><span title="あそぶ - spielen" class="popup">遊<em>ぶ</em></span><br /><span title="しぬ - sterben" class="popup">死<em>ぬ</em></span></td>
+<td>む→んだ<br />ぶ→んだ<br />ぬ→んだ</td>
+<td><span title="かむ - beißen, kauen" class="popup">噛<em>んだ</em></span><br /><span title="あそぶ - spielen" class="popup">遊<em>んだ</em></span><br /><span title="しぬ - sterben" class="popup">死<em>んだ</em></span></td></tr>
+
+<tr align="center"><td>る<br />う<br />つ</td>
+<td><span title="きる - schneiden" class="popup">切<em>る</em></span><br /><span title="ひろう - aufheben" class="popup">拾<em>う</em></span><br /><span title="もつ - halten" class="popup">持<em>つ</em></span></td>
+<td>る→った<br />う→った<br />つ→った</td>
+<td><span title="きる - schneiden" class="popup">切<em>った</em></span><br /><span title="ひろう - aufheben" class="popup">拾<em>った</em></span><br /><span title="もつ - halten" class="popup">持<em>った</em></span></td></tr>
+
+</table>
+<br/>
+<table border="1" cellpadding="5">
+<caption>Ausnahmen</caption>
+<tr align="center" class="capt"><td><b>Gegenwart</b></td><td><b>Vergangenheit</b></td></tr>
+<tr align="center"><td><span title="する - tun, machen" class="popup">する</span></td><td><span title="する - tun, machen" class="popup">し<em>た</em></span></td></tr>
+<tr align="center"><td><span title="くる - kommen" class="popup">くる</span></td><td><span title="くる - kommen" class="popup">き<em>た</em></span></td></tr>
+<tr align="center"><td><span title="いく - gehen" class="popup">行く</span></td><td><span title="いく - gehen" class="popup">行<em>った</em></span></td></tr>
+</table>
+</center>
+
+<h3>Beispiele</h3>
+（１）　<span title="きょう - heute" class="popup">今日</span>は、<em><span title="はしる - laufen, rennen" class="popup">走った</span></em>。- Was heute betrifft, gelaufen.
+<br />（２）　<span title="ともだち - Freund" class="popup">友達</span>が<em><span title="くる - kommen" class="popup">来た</span></em>。- Freund ist derjenige, der kam.
+<br />（３）　<span title="わたし - ich" class="popup">私</span>も<em><span title="あそぶ - spielen" class="popup">遊んだ</span></em>。- Ich spielte auch.
+<br />（４）　<span title="べんきょう - Studien, Hausaufgaben" class="popup">勉強</span>は、<em><span title="する - tun, machen" class="popup">した</span></em>。- Was die Hausaufgaben angehen, sind gemacht.
+
+<h2 id="part4">Negative Vergangenheitsform der Verben</h2>
+Nachdem du die Negativform hast, ist der Rest wie gehabt. Beachte, dass negative
+Verben immer mit 「ない」 enden. Wie bei der Konjugation der negativen Adjektive 
+und der negativen Kopula wird das 「い」 durch 「かった」 ersetzt, um zur Vergangenheitsform
+zu gelangen.
+
+<div class="sumbox">
+<span class="summary">Um ein Verb in die negative Vergangenheitsform zu bringen...</span>
+<ul class="plain">
+<li>... konjugiert man das Verb zuerst in die <span title="3_06" class="link"><i>Negativform</i></span> 
+und ersetzt anschließend das 「い」 durch 「かった」</li>
+<li>例）<span title="すてる - wegwerfen" class="popup">捨て<em>る</em></span> → <span title="すてる - wegwerfen" class="popup">捨てな<em><strike>い</strike></em></span> → <span title="すてる - to throw away" class="popup">捨てな<em>かった</em></span></li>
+<li>例）<span title="いく - gehen" class="popup">行<em>く</em></span> → <span title="いく - gehen" class="popup">行かな<em><strike>い</strike></em></span> → <span title="いく - to go" class="popup">行かな<em>かった</em></span></li>
+</ul>
+</div>
+
+<h3>Beispiele</h3>
+（１）　アリスは<span title="たべる - essen" class="popup">食べな<em>かった</em></span>。- Alice aß nicht.
+<br />（２）　ボブも<span title="いく - gehen" class="popup">行かな<em>かった</em></span>。- Bob ging auch nicht.
+<br />（３）　ジムが<span title="する - tun, machen" class="popup">しな<em>かった</em></span>。- Jim ist derjenige, der es nicht tat.
+</body>

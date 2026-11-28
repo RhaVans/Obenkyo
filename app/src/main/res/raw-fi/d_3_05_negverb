@@ -1,0 +1,122 @@
+<body>
+<title>Verbien kielteinen muoto</title> 
+<h1>Joskus on vain oltava kielteinen</h1>
+<h2 id="part1">Verbien muuttamien kielteisiksi</h2>
+Nyt kun osataan ilmaista asioita ja suorittaa erilaisia toimia verbien avulla, halutaan käyttää myös kieltomuotoa. Toisin sanoen haluataan osata sanoa, että sitä ja tätä tekoa <i>ei</i> tehty. Verbit muutetaan kielteisiksi taivuttamalla ne kielteiseen muotoon aivan samalla tavalla kuin substantiivien kopula ja adjektiivit. Säännöt ovat kuitenkin hiukan monimutkaisemmat.
+
+<h2 id="part2">Verbien taivuttaminen kielteiseen muotoon</h2>
+Nyt käytetään taivutussääntöjen määrittämisessä hyödyksi edellisessä osiossa opittua verbien luokittelua. Mutta ennen taivutussääntöihin asti menemistä, on käytävä läpi yksi todella tärkeä kielteisten taivutuksen poikkeus, nimittäin verbi 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」. 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」on u-verbi ja sitä käytetään elottomien ja/tai liikkumattomien asioiden olemassa oloa ilmaistaessa.
+
+<p>Jos halutaan sanoa esimerkiksi että:"Huoneessa on tuoli", niin silloin käytetään verbiä 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」. Vastaava verbi elollisille ja/tai liikkuville asioille (kuten ihmisille ja eläimille) on 「<span title="いる - olla olemassa (liikkuvat ja elolliset asiat)" class="popup">いる</span>」, joka on tavallinen ru-verbi. Jos halutaan sanoa, että "joku henkilö on huoneessa", niin käytetään verbiä 「<span title="いる - olla olemassa (liikkuvat ja elolliset asiat)" class="popup">いる</span>」 eikä 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」. Nämä kaksi, 「<span title="いる - olla olemassa (liikkuvat ja elolliset asiat)" class="popup">いる</span>」 ja 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」, ovat melko erilaisia kuin kaikki muut verbit, koska ne kuvaavat olemassa oloa eivätkä varsinaista tekoa. Niiden käytössä on se ongelma, että on käytävä läpi oikean verbin valinnan vaiva riippuen siitä onko puhumassa elävästä ja/tai likkuvasta vai elottomasta ja/tai liikkumattomasta kohteesta.</p>
+
+<p>Joka tapauksessa, syy, minkä takia toin asian tässä esiin, on se, että 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」:n kielteinen muoto on 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ない</span>」. Muista siis, että tämä on poikkeus ja etteivät normaalit taivutussäännöt koske tätä verbiä.</p>
+
+<center>
+<table class="note">
+<tr><td><strong><b>「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」:n kielteinen muoto on 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ない</span>」.</b></strong></td></tr>
+</table>
+
+</center>
+
+<p>Seuraavaksi kaikkien muiden verbien taivutussäännöt. Muutettaessa ru-verbiä kielteiksi, tipautetaan verbin viimeinen tavu 「る」 pois ja lisätään tilalle 「ない」. U-verbien kohdalla verbin romanisoidun version näkeminen saattaa olla avuksi. Tällöin otetaan pois viimeinen / u / vokaali ja lisätään "anai". Tai sitten asian voi tarkistaa  [[Suomi:Hiragana#Mitä hiragana on.3F|Hiragana taulukosta]]: Katsotaan taulukosta mikä on verbin viimeinen merkki (se sijaitsee aina aina / u /-rivillä), siirrytään kaksi riviä ylöspäin ja korvataan se / a / rivillä sijaitsevalla merkillä.  Esimerkiksi tavu 「く」 muuttuu tavuksi 「か」.</p>
+
+<p>Yhden tärkeän poikkeuksen tähän sääntöön tekevät verbit, jotka loppuvat 「う」. Lopussa olevaa 「う」:ta ei korvata säännön mukaisesti tavulla 「あ」 vaan tavulla 「わ」. Sen lisäksi on opeteltava ulkoa kaksi epäsäännöllistä verbiä ja verbi 「<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ある</span>」. Esimerkkiverbien ja epässäännöllisten verbien taivutus on esitetty alla olevassa taulukossa.</p>
+
+<div class="sumbox">
+<span class="summary">Kuinka verbit taivutetaan kielteiseen muotoon</span>
+<ul>
+<li><b>ru-verbit:</b> Ru-verbien kielteinen muoto muodostetaan poistamalla verbin viimeinen 「る」-tavu ja liittämällä näin saatuun tulokseen 「ない」.<br/>
+
+<span title="れい - esimerkki" class="popup">例</span>）　<span title="みる - katsoa, nähdä" class="popup">見<em><strike>る</strike></em></span> → <span title="みる - katsoa, nähdä" class="popup">見<em>ない</em></span><br/>
+<span title="れい - esimerkki" class="popup">例</span>）　<span title="でる - tulla ulos" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - tulla ulos" class="popup">出<em>ない</em></span>
+
+</li>
+</ul>
+
+<ul>
+<li><b>u-verbit:</b> U-verbien kielteinen muoto muodostetaan korvaamalla ensin viimeinen / u /-merkki vastaavalla / a /-äänteellä ja liittämällä näin saatuun tulokseen 「ない」.<br/>
+<span title="れい - esimerkki" class="popup">例</span>）　<span title="のむ - juoda" class="popup">飲<em><strike>む</strike></em></span> → <span title="のむ - juoda" class="popup">飲<em>ま</em></span> → <span title="のむ - juoda" class="popup">飲ま<em>ない</em></span>
+
+<br /><span title="れい - esimerkki" class="popup">例</span>）　<span title="まつ - odottaa" class="popup">待<em><strike>つ</strike></em></span> → <span title="まつ - odottaa" class="popup">待<em>た</em></span> → <span title="まつ - odottaa" class="popup">待た<em>ない</em></span><br/>
+<br/>
+※ 「う」-loppuiset verbit ovat poikkeus edelliseen sääntöön. Niitä taivutettaessa viimeinen 「う」 korvataan tavulla 「わ」（<i>ei</i> tavulla 「あ」） ja liitetään näin saatuun tulokseen 「ない」.<br/>
+
+<span title="れい - esimerkki" class="popup">例</span>）　<span title="ひろう - poimia, kerätä talteen" class="popup">拾<em><strike>う</strike></em></span> → <span title="ひろう - poimia, kerätä talteen" class="popup">拾<em>わ</em></span> → <span title="ひろう - poimia, kerätä talteen" class="popup">拾わ<em>ない</em></span>
+</li>
+</ul>
+</div>
+
+<center>
+
+<table border="1" cellpadding="5">
+<caption>Esimerkki ru-verbit</caption>
+<tr align="center"><td><b>Myönteinen</b></td><td><b>Kielteinen</b></td></tr>
+<tr align="center"><td><span title="たべる - syödä" class="popup">食べ<em>る</em></span></td><td><span title="たべる - syödä" class="popup">食べ<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="きる - pitää yllä, käyttää (vaatteita)" class="popup">着<em>る</em></span></td><td><span title="きる - pitää yllä, käyttää (vaatteita)" class="popup">着<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="しんじる - uskoa" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - uskoa" class="popup">信じ<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="ねる - nukkua" class="popup">寝<em>る</em></span></td><td><span title="ねる - nukkua" class="popup">寝<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="おきる - nousta ylös" class="popup">起き<em>る</em></span></td><td><span title="おきる - nousta ylös" class="popup">起き<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="でる - tulla ulos" class="popup">出<em>る</em></span></td><td><span title="でる - tulla ulos" class="popup">出<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="かける - ripustaa" class="popup">掛け<em>る</em></span></td><td><span title="かける - ripustaa" class="popup">掛け<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="すてる - heittää pois" class="popup">捨て<em>る</em></span></td><td><span title="すてる - heittää pois" class="popup">捨て<em>ない</em></span></td></tr>
+<tr align="center"><td><span title="しらべる - tutkia" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - tutkia" class="popup">調べ<em>ない</em></span></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Esimerkki u-verbit</caption>
+<tr align="center"><td><b>Myönteinen</b></td><td><b>Kielteinen</b></td>
+<td><b><span title="ローマじ - romanisointi, latinisointi" class="popup">ローマ字</span></b></td><td><b><span title="ローマじ - romanisointi, latinisointi" class="popup">ローマ字</span> (Kielt.)</b></td></tr>
+
+<tr align="center"><td><span title="はなす - puhua" class="popup">話<em>す</em></span></td><td><span title="はなす - puhua" class="popup">話<em>さない</em></span></td>
+
+<td>hanas<em>u</em></td><td>hanas<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="きく - kuunnella; kysyä" class="popup">聞<em>く</em></span></td><td><span title="きく - kuunnella; kysyä" class="popup">聞<em>かない</em></span></td>
+<td>kik<em>u</em></td><td>kik<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="およぐ - uida" class="popup">泳<em>ぐ</em></span></td><td><span title="およぐ - uida" class="popup">泳<em>がない</em></span></td>
+<td>oyog<em>u</em></td><td>oyog<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="あそぶ - leikkiä" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - leikkiä" class="popup">遊<em>ばない</em></span></td>
+<td>asob<em>u</em></td><td>asob<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="まつ - odottaa" class="popup">待<em>つ</em></span></td><td><span title="まつ - odottaa" class="popup">待<em>たない</em></span></td>
+<td>mat<em>u</em></td><td>mat<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="のむ - juoda" class="popup">飲<em>む</em></span></td><td><span title="のむ - juoda" class="popup">飲<em>まない</em></span></td>
+
+<td>nom<em>u</em></td><td>nom<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="なおる - parantua, korjaantua" class="popup">直<em>る</em></span></td><td><span title="なおる - parantua, korjaantua" class="popup">直<em>らない</em></span></td><td>naor<em>u</em></td>
+<td>naor<em>anai</em></td></tr>
+
+<tr align="center"><td><span title="しぬ - kuolla" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - kuolla" class="popup">死<em>なない</em></span></td><td>shin<em>u</em></td>
+<td>shin<em>anai</em></td></tr>
+
+<tr align="center"><td>＊<span title="かう - ostaa" class="popup">買<em><u>う</u></em></span></td><td><span title="かう - ostaa" class="popup">買<em><u>わ</u>ない</em></span></td><td>ka<em><u>u</u></em></td>
+
+<td>ka<em><u>wa</u>nai</em></td></tr>
+</table>
+<br/><br/>
+<table border="1" cellpadding="5">
+<caption>Epäsäännölliset verbit</caption>
+<tr align="center"><td><b>Myönteinen</b></td><td><b>Kielteinen</b></td></tr>
+<tr align="center"><td><span title="する - tehdä" class="popup">する</span></td><td><span title="する - tehdä" class="popup">しない</span></td></tr>
+<tr align="center"><td><span title="くる - tulla" class="popup">くる</span></td><td><span title="くる - tulla" class="popup">こない</span></td></tr>
+<tr align="center"><td>＊<span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ない</span></td><td><span title="ある - olla olemassa (liikkumattomat ja elottomat asiat)" class="popup">ない</span></td></tr>
+</table>
+
+
+＊ = Erityispoikkeus tässä taivutusmuodossa.
+</center>
+
+<h3>Esimerkit</h3>
+Seuraavaksi joitakin esimerkkilauseita kielteisestä muodosta. Tarkistaaksesi esimerkeissä käytettävät sanat, käytä WWWJDIC:in "Translate Words in Japanese Text"-toimintoa tai  [http://www.csse.monash.edu.au/cgi-bin/cgiwrap/jwb/wwwjdic?9T klikkaa tästä]. Toiminto muuntaa taivutuksen takaisin sanakirjamuotoon. (Ja kertoo jopa mikä taivutusmuoto tekstissä on kyseessä!) Tässä edellisen osion esimerkkilauseet taivutettuna kielteiseen muotoon.
+<p>（１）　リーサは<em><span title="たべる - syödä" class="popup">食べない</span></em>。- Mitä tulee Liisaan, ei syö. (Liisa ei syö.)<br/>
+（２）　ユッシが<em><span title="あそぶ - leikkiä" class="popup">遊ばない</span></em>。- Jussi on se, joka ei leiki. (Jussi ei leiki.)<br/>
+（３）　ペッカも<em><span title="する - tehdä" class="popup">しない</span></em>。- Pekkakaan ei tee. <br/>
+（４）　<span title="おかね - raha" class="popup">お金</span>が<em><span title="ある - olla olemassa (liikkumattomat ja/tai elottomat asiat)" class="popup">ない</span></em>。- Raha on se, jota ei ole (Ei ole rahaa.)<br/>
+（５）　<span title="わたし - minä" class="popup">私</span>は<em><span title="かう - ostaa" class="popup">買わない</span></em>。- Mitä minuun tulee, en osta. (Minä en osta.)<br/>
+（６）　<span title="ねこ - cat" class="popup">猫</span>は<em><span title="いる- olla olemassa (elolliset ja/tai liikkuvat asiat)" class="popup">いない</span></em>。- Mitä tulee kissaan, ei ole (Ei ole kissaa).
+</p>
+</body>

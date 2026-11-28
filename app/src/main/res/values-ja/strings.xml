@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obenkyo</string>
+    <string name="About_Keyboard">文字の入力例: し=S+I、ち=T+I、ん=W+N、じ=Z+I または D+I</string>
+</resources>

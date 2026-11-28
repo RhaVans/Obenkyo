@@ -1,0 +1,187 @@
+<body>
+<title>Potentiaalimuoto</title><h1>Nyt voit sanoa osaavasi</h1>
+<h2 id="part1">Pystymisen ja kykenemisen ilmaiseminen</h2>
+Japanissa kykyä tehdä jokin teko ilmaistaan taivuttamalla verbiä sen sijaan, että lauseeseen lisättäisiin apuverbi, kuten  suomen tapauksessa "voida", "osata", "kyetä" tai "pystyä".
+
+<h2 id="part2">Potentiaalimuoto</h2>
+Taas kerran taivutussäännöt jakautuvat kolmeen eri pääryhmään: ru-verbeihin, u-verbeihin ja poikkeustapauksiin. Potentiaalimuodossa verbi 「<span title="する - tehdä" class="popup">する</span>」 on kuitenkin erikoispoikkeus, sillä siitä tulee aivan toinen verbi: 「<span title="できる - voida, osata" class="popup">できる</span>」 （<span title="できる - voida, osata" class="popup">出来る</span>）.
+
+<div class="sumbox">
+<span class="summary">Potentiaalimuodon taivutussäännöt</span>
+<ol>
+<li>Ru-verbit - Korvaa 「る」 「られる」:lla.
+
+<br/>（例）　<span title="みる - nähdä, katsoa" class="popup">見<em><strike>る</strike></em></span> → <span title="みる - nähdä, katsoa" class="popup">見<em>られる</em></span></li>
+<li>U-verbs - Muuta viimeinen merkki / u /-vokaalista vastaavaan / e /-vokaalin sisältävään merkkiin ja lisää 「る」.
+<br/> （例）　<span title="あそぶ - leikkiä" class="popup">遊<em><strike>ぶ</strike></em></span> → <span title="あそぶ - leikkiä" class="popup">遊<em>べ</em></span> → <span title="あそぶ - leikkiä" class="popup">遊べ<em>る</em></span></li>
+
+<li>Poikkeukset - 「<span title="する - tehdä" class="popup">する</span>」:sta tulee 「<span title="できる - voida, osata" class="popup">できる</span>」 ja 「<span title="くる - tulla" class="popup">くる</span>」:sta tulee 「<span title="くる - tulla" class="popup">こられる</span>」.</li>
+</ol>
+※ Muista, että kaikki potentiaalimuodossa olevat verbit ovat ru-verbejä.
+</div>
+
+
+<p/>
+<table align="center" border="0">
+
+<tr>
+<td>
+<table border="1" cellpadding="5">
+<caption>Esimerkki ru-verbejä</caption>
+<tr align="center"><th>Tuttavallinen</th><th>Potentiaali</th></tr>
+
+<tr align="center"><td><span title="たべる - syödä" class="popup">食べ<em>る</em></span></td><td><span title="たべる - syödä" class="popup">食べ<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="きる - käyttää, pitää yllä" class="popup">着<em>る</em></span></td><td><span title="きる - käyttää, pitää yllä" class="popup">着<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="しんじる - uskoa" class="popup">信じ<em>る</em></span></td><td><span title="しんじる - uskoa" class="popup">信じ<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="ねる - nukkua" class="popup">寝<em>る</em></span></td><td><span title="ねる - nukkua" class="popup">寝<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="おきる - nousta ylös" class="popup">起き<em>る</em></span></td><td><span title="おきる - nousta ylös" class="popup">起き<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="でる - tulla ulos" class="popup">出<em>る</em></span></td><td><span title="でる - tulla ulos" class="popup">出<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="かける - roikkua" class="popup">掛け<em>る</em></span></td><td><span title="かける - roikkua" class="popup">掛け<em>られる</em></span></td></tr>
+
+<tr align="center"><td><span title="しらべる - tutkia, ottaa selvää" class="popup">調べ<em>る</em></span></td><td><span title="しらべる - tutkia, ottaa selvää" class="popup">調べ<em>られる</em></span></td></tr>
+
+</table>
+</td>
+
+
+<td rowspan="2">
+    
+</td>
+
+<td>
+<table border="1" cellpadding="5">
+<caption>Esimerkki U-verbejä</caption>
+<tr align="center"><th>Tuttavallinen</th><th>Potentiaali</th>
+<th><span title="ろーまじ - latinalaiset merkit" class="popup">ローマ字</span></th><th><span title="ろーまじ - latinalaiset merkit" class="popup">ローマ字</span> (Pot.)</th></tr>
+
+<tr align="center"><td><span title="はなす - puhua" class="popup">話<em>す</em></span></td><td><span title="はなす - puhua" class="popup">話<em>せる</em></span></td>
+<td>hanas<em>u</em></td><td>hanas<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="かく - kirjoittaa" class="popup">書<em>く</em></span></td><td><span title="かく - kirjoittaa" class="popup">書<em>ける</em></span></td>
+<td>kak<em>u</em></td><td>kak<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="あそぶ - leikkiä" class="popup">遊<em>ぶ</em></span></td><td><span title="あそぶ - leikkiä" class="popup">遊<em>べる</em></span></td>
+<td>asob<em>u</em></td><td>asob<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="まつ - odotta" class="popup">待<em>つ</em></span></td><td><span title="まつ - odotta" class="popup">待<em>てる</em></span></td>
+<td>mat<em>u</em></td><td>mat<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="のむ - juoda" class="popup">飲<em>む</em></span></td><td><span title="のむ - juoda" class="popup">飲<em>める</em></span></td>
+<td>nom<em>u</em></td><td>nom<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="とる - ottaa" class="popup">取<em>る</em></span></td><td><span title="とる - ottaa" class="popup">取<em>れる</em></span></td>
+<td>tor<em>u</em></td><td>tor<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="しぬ - kuolla" class="popup">死<em>ぬ</em></span></td><td><span title="しぬ - kuolla" class="popup">死<em>ねる</em></span></td>
+<td>shin<em>u</em></td><td>shin<em>eru</em></td></tr>
+
+<tr align="center"><td><span title="かう - ostaa" class="popup">買<em>う</em></span></td><td><span title="かう - ostaa" class="popup">買<em>える</em></span></td><td>ka<em>u</em></td>
+<td>ka<em>eru</em></td></tr>
+
+</table>
+</td>
+
+<td rowspan="2">
+    
+</td>
+
+
+<td valign="top">
+<table border="1" cellpadding="5">
+<caption>Poikkeusverbit</caption>
+<tr align="center"><th>Tuttavallinen</th><th>Potentiaali</th></tr>
+
+<tr align="center"><td><span title="する - tehdä" class="popup">する</span></td><td><span title="できる - voida, osata" class="popup">できる</span></td></tr>
+
+<tr align="center"><td><span title="くる - tulla" class="popup">くる</span></td><td><span title="くる - tulla" class="popup">こられる</span></td></tr>
+
+</table>
+</td>
+</tr>
+</table>
+
+<p>On myös mahdollista lisätä ru-verbeihin vain pelkkä 「れる」 koko 「られる」-päätteen sijaan. Esimerkiksi verbistä 「<span title="たべる - syödä" class="popup">食べる</span>」 tulee 「<span title="たべる - syödä" class="popup">食べれる</span>」 muodon
+「<span title="たべる - syödä" class="popup">食べられる</span>」 sijasta. Suosittelen opettelemaan ensin virallisen 「られる」-taivutuksen, koska laiskuus voi olla hankala tapa päästä eroon ja koska lyhyempää versiota, vaikkakin se on yleinen, pidetään slangina.</p>
+
+<h3>Esimerkkejä</h3>
+<p>（１）　<span title="かんじ - kanji" class="popup">漢字</span>は<em><span title="かく - kirjoittaa" class="popup">書けます</span>か</em>？<br/>
+- Osaatko kirjoittaa kanjeja?
+</p>
+
+<p>（２）　<span title="ざんねん - valitettava" class="popup">残念</span>だが、<span title="こんしゅうまつ - tämä viikkoloppu" class="popup">今週末</span>は<em><span title="いく - tulla" class="popup">行けない</span></em>。<br/>
+- Valitettavasti en voi tulla tänä viikonloppuna.
+</p>
+
+<p>
+（３）　<span title="もう - jo, vielä" class="popup">もう</span><em><span title="しんじる - uskoa" class="popup">信じられない</span></em>。<br/>
+- En voi vieläkään uskoa sitä.
+</p>
+
+<h2 id="part3">Potentiaalimuodot eivät voi saada suoraa objektia</h2>
+
+Potentiaalimuoto osoittaa, että jokin on mahdollista, mutta varsinaista tekoa ei ole vielä suoritettu. Vaikka potentiaalimuoto on yhä verbi, niin sen kanssa ei saa käyttää suoran objektia 「を」 kuten tavallisten verbien kanssa, koska potentiaalimuoto kuvaa jonkin asian tilaa. Esimerkiksi seuraavat lauseet ovat väärin.
+
+<p>（誤）　<span title="ふじさん - Fuji-vuori" class="popup">富士山</span><em><strike>を</strike></em><span title="のぼる - kiivetä" class="popup">登れた</span>。
+
+<br/>（誤）　<span title="おもい - heavy" class="popup">重い</span><span title="にもつ - matkatavarat" class="popup">荷物</span><em><strike>を</strike></em><span title="もつ - pidellä, kantaa" class="popup">持てます</span>。
+</p>
+<p>Tässä ovat oikeat versiot:
+<br/>（正）　<span title="ふじさん - Fuji-vuori" class="popup">富士山</span><em>が</em><span title="のぼる - kiivetä" class="popup">登れた</span>。- Pystyin kiipeämään Fuji-vuorelle.
+<br/>（正）　<span title="おもい - painava" class="popup">重い</span><span title="にもつ - matkatavarat" class="popup">荷物</span><em>が</em><span title="もつ - pidellä, kantaa" class="popup">持てます</span>。- Pystyn kantaamaan painavia matkatavaroita.
+
+<br/>Tietysti myös 「は」 ja 「も」 partikkelit ovat mahdollisia, riippuen siitä mitä halutaan sanoa.</p>
+
+<h2 id="part4">Ovatko 「<span title="みえる - olla näkyvissä, olla näkyvä" class="popup">見える</span>」 ja 「<span title="きこえる - olla kuultavissa, olla kuuluva" class="popup">聞こえる</span>」 poikkeuksia?</h2>
+
+On kaksi verbiä, 「<span title="みえる - olla näkyvissä, olla näkyvä" class="popup">見える</span>」 ja 「<span title="きこえる - olla kuultavissa, olla kuuluva" class="popup">聞こえる</span>」, jotka tarkoittavat, että jokin on näkyvä tai kuultavissa. Kun halutaan sanoa, että voin nähdä tai kuulla jotain, käytetään näitä verbejä. Jos halutaan kuitenkin sanoa, että minulle annettiin mahdollisuus nähdä tai kuulla jotain, käytetään tavallista potentiaalimuodon taivutusta. Tässä tapauksessa on kuitenkin yleistä käyttää esimerkissä （３） nähtävän rakenteen tapaista ilmausta.
+
+<h3>Esimerkit</h3>
+
+<p>（１）　<span title="きょう - tänään" class="popup">今日</span>は<span title="はれる - olla poutaa, olla selkeä sää" class="popup">晴れて</span>、<span title="ふじさん - Fuji-vuori" class="popup">富士山</span>が<span title="みえる - olla näkyvissä, olla näkyvä" class="popup">見える</span>。<br/>
+- Tänään on selkeää ja Fuji-vuori on nähtävissä.</p>
+
+<p>（２）　<span title="ともだち - ystävä" class="popup">友達</span>の<span title="おかげ - jnkn ansiosta, kiitos jnkn" class="popup">おかげ</span>で、<span title="えいが - elokuva" class="popup">映画</span>は<span title="ただ - maksuton, vain" class="popup">ただ</span>で<span title="みる - katsoa, nähdä" class="popup">見られた</span>。<br/>
+- Ystäväni ansiosta pystyin katsomaan elokuvan maksutta.</p>
+
+<p>（３）　<span title="ともだち - ystävä" class="popup">友達</span>の<span title="おかげ - jnkn ansiosta, kiitos jnkn" class="popup">おかげ</span>で、<span title="えいが - elokuva" class="popup">映画</span>を<span title="ただ - maksuton, vain" class="popup">ただ</span>で<span title="みる - katsoa, nähdä" class="popup">見る</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>が<span title="できる - pystyä tehdä jtn, voida tehdä jtn" class="popup">できた</span>。<br/>
+- Ystäväni ansiosta pysyin katsomaan elokuvan maksutta.</p>
+
+<p>Esimerkissä （３） käytetään tapahtuman yleismerkityksistä substantiivia ja sen kirjaimellinen käännös kuuluu:"Elokuvan katsomistapahtuma pystyttiin tehdä", mikä oikeastaan tarkoittaa samaa kuin 「<span title="みる - katsoa, nähdä" class="popup">見られる</span>」. Kuten <span title="3_10" class="link">Partikkelit 3</span>:ssa jo selitettiinkin, 「<span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>」:n tilalla voidaan käyttää myös yleistä substantiivin korviketta.</p>
+
+<p>（１）　<span title="ともだち - ystävä" class="popup">友達</span>の<span title="おかげ - jnkn ansiosta, kiitos jnkn" class="popup">おかげ</span>で、<span title="えいが - elokuva" class="popup">映画</span>を<span title="みる - katsoa, nähdä" class="popup">見る</span><em>の</em>が<span title="できる - pystyä tehdä jtn, voida tehdä jtn" class="popup">できた</span>。</p>
+
+<p>Seuraavaksi joitain esimerkkejä 「<span title="きく - olla kuultavissa, olla kuuluva" class="popup">聞く</span>」:sta. Huomaa, että 「<span title="きこえる - olla kuultavissa, olla kuuluva" class="popup">聞こえる</span>」 tarkoittaa aina "kuultavissa oleva", ei ikinä "voida kysyä".</p>
+
+<p>（１）　<span title="ひさしぶり - pitkästä aikaa, pitkän ajan päästä" class="popup">久しぶり</span>に<span title="かれ - hän (miehestä)" class="popup">彼</span>の<span title="こえ - ääni" class="popup">声</span>が<em><span title="きく - olla kuultavissa, olla kuuluva" class="popup">聞けた</span></em>。<br/>
+- Sain kuulla hänen äänensä pitkästä aikaa.</p>
+
+<p>（２）　<span title="まわり - ympäristö" class="popup">周り</span>が<span title="うるさい - äänekäs" class="popup">うるさくて</span>、<span title="かれ - hän (miehestä)" class="popup">彼</span>が<span title="いう - sanoa" class="popup">言っている</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>が<span title="あんまり - (ei) kovin" class="popup">あんまり</span><em><span title="きこえる - olla kuultavissa, olla kuuluva" class="popup">聞こえなかった</span></em><br/>
+- Ympäristö oli meluisa enkä voinut kuulla kovin hyvin mitä hän sanoi.</p>
+
+<h2 id="part5">「<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat/olennot" class="popup">ある</span>」, vielä yksi poikkeus</h2>
+
+Voidaan sanoa, että jollain asialla on mahdollisuus olla olemassa yhdistämällä 「<span title="ある - olla olemassa (liikkumattomat ja/tai elottomat asiat)" class="popup">ある</span>」 ja verbi 「<span title="える - saada" class="popup">得る</span>」 verbiksi 「<span title="ありうる／ありえる - olla mahdollista" class="popup">あり得る</span>」. Tämä tarkoittaa perimmiltään 「<span title="ある - olla olemassa (elottomat ja/tai liikkumattomat asiat)" class="popup">ある</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>が<span title="できる - voida, osata, pystyä" class="popup">できる</span>」, paitsi että kukaan ei ikinä sano noin vaan 「<span title="ありうる／ありえる - olla mahdollista" class="popup">あり得る</span>」. Tämä verbi on siitä kummallinen, että se voidaan lukea joko 「<span title="ありうる - olla mahdollista" class="popup">ありうる</span>」 tai 「<span title="ありえる - olla mahdollista" class="popup">ありえる</span>」, <i>mutta</i> kaikkilla muilla taivutuksilla, kuten 「<span title="ありえる - olla mahdollista" class="popup">ありえない</span>」、「<span title="ありえる - olla mahdollista" class="popup">ありえた</span>」 ja 「<span title="ありえる - olla mahdollista" class="popup">ありえなかった</span>」, on vain yksi mahdollinen, 「え」:tä käyttävä lukutapa.
+
+<h3>Esimerkit</h3>
+
+<p>（１）　<span title="そんな - sellainen" class="popup">そんな</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>は<em><span title="ありうる - olla mahdollista" class="popup">ありうる</span></em>。
+<br/>- Sellainen tilanne/tapahtuma on mahdollinen. (kirj: Sellainen tilanne/tapahtuma voi olla olemassa)</p>
+
+<p>（２）　<span title="そんな - sellainen" class="popup">そんな</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>は<em><span title="ありえる - olla mahdollista" class="popup">ありえる</span></em>。<br/>
+- Sellainen tilanne/tapahtuma on mahdollinen. (kirj: Sellainen tilanne/tapahtuma voi olla olemassa)</p>
+
+<p>（３）　<span title="そんな - sellainen" class="popup">そんな</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>は<em><span title="ありえる - olla mahdollista" class="popup">ありえない</span></em>。
+<br/>- Sellainen tilanne/tapahtuma ei ole mahdollinen. (kirj: Sellainen tilanne/tapahtuma ei voi olla olemassa)</p>
+
+<p>（４）　<span title="かれ - hän (miehestä), poikaystävä" class="popup">彼</span>が<span title="ねぼう - pommiin nukkuminen" class="popup">寝坊</span><span title="する - tehdä" class="popup">した</span><span title="こと - tapahtuma, asia (abstrakti)" class="popup">こと</span>も<em><span title="ありうる - olla mahdollista" class="popup">ありうる</span></em>ね。<br/>
+- On myös mahdollista, että hän nukkui pommiin. (kirj: Se tapahtuma, että hän nukkui pommiin, voi myös olla olemassa.)</p>
+
+<p>（５）　<span title="それ - that" class="popup">それ</span>は、<em><span title="ありえる - olla mahdollista" class="popup">ありえない</span></em><span title="はなし - story" class="popup">話</span>だよ。<br/>
+- Se on mahdoton juttu/tapahtuma. (kirj: Se juttu/tapahtuma ei voi olla olemassa.)</p>
+</body>

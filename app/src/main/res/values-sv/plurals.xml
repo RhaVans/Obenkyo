@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d streck</item>
+        <item quantity="one">%d streck</item>
+        <item quantity="other">%d streck</item>
+    </plurals>
+    <plurals name="hesig">
+        <item quantity="one">Kapitel %d</item>
+        <item quantity="other">Kapitel %d</item>
+    </plurals>
+    <plurals name="hesig_compact">
+        <item quantity="one">Kap. %d</item>
+        <item quantity="other">Kap. %d</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">&gt;JLPT-nivå %d</item>
+        <item quantity="other">JLPT-nivå %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">JLPT %d</item>
+        <item quantity="other">JLPT %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">Skolnivå %d</item>
+        <item quantity="other">Skolnivå %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">Skolnivå %d</item>
+        <item quantity="other">Skolnivå %d</item>
+    </plurals>
+</resources>

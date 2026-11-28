@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="About">Über</string>
+    <string name="About_Keyboard">\"Fehlende Buchstaben ? 
+Die Tastatur wurde entworfen, um das Kana-Tabellen-Layout nachzuahmen. 
+
+Also: SHI=S+I, CHI=T+I,
+N=W+N, JI=Z+I or D+I\"</string>
+    <string name="Add_pers_list">Speichern</string>
+    <string name="App_param">App Parameter</string>
+    <string name="Back">zurück</string>
+    <string name="Background_Data">\"Osaka Expo \'70 Park\"</string>
+    <string name="Background_JG_Link">http://www.japan-guide.com/e/e2157.html</string>
+    <string name="Background_Wiki_Link">http://en.wikipedia.org/wiki/Expo_Commemoration_Park</string>
+    <string name="Background_credit">© lensonjapan</string>
+    <string name="Background_credit_link">http://www.lensonjapan.com</string>
+    <string name="Background_info">Hintergrundbild Information</string>
+    <string name="Beta">Experimentell</string>
+    <string name="Color_switch">Ansicht ändern</string>
+    <string name="Context">Kanji in Context:</string>
+    <string name="Continuous">Endlos-Test</string>
+    <string name="Credit_Edict">Vokabular ist Creative Commons lizensiert von Edict http://www.csse.monash.edu.au/~jwb/edict.html</string>
+    <string name="Credit_JLPT">\"JLPT Level Liste von Jonathan Waller\'s site http://www.tanos.co.uk/jlpt/\"</string>
+    <string name="Delete">Delete</string>
+    <string name="Detection_error">Fehler erkannt</string>
+    <string name="Enter_pers_list">Enter the list name</string>
+    <string name="Error">Fehler</string>
+    <string name="Export">Export</string>
+    <string name="File_created">File created:</string>
+    <string name="Fin">Test beendet</string>
+    <string name="Font">Change char fonts</string>
+    <string name="Gakken">A New Dictionary of Kanji Usage:</string>
+    <string name="Grade">Stufe:</string>
+    <string name="Grammar_butt">Grammatik</string>
+    <string name="Halpern_kkld">Halpern kkld:</string>
+    <string name="Halpern_njecd">Halpern njecd:</string>
+    <string name="Hide">Ausblenden</string>
+    <string name="Import">Import</string>
+    <string name="JLPT">JLPT:</string>
+    <string name="Maniette">Les Kanjis dans la tête:</string>
+    <string name="Menu">Menü</string>
+    <string name="Menu_tableau">Lernen</string>
+    <string name="Menu_test">Test</string>
+    <string name="More">mehr</string>
+    <string name="Nelson_N">New Nelson:</string>
+    <string name="Nelson_c">Nelson classic:</string>
+    <string name="Other">Andere</string>
+    <string name="Param">Einstellungen</string>
+    <string name="Particles_butt">Partikel</string>
+    <string name="Particles_desc">Partikel</string>
+    <string name="Ponder">Gewicht fehlerhaft</string>
+    <string name="Ponder_clear">Gewicht löschen</string>
+    <string name="Rank">Rang:</string>
+    <string name="Reading">Lesungen</string>
+    <string name="Rememb">Remembering The Kanji:</string>
+    <string name="Report_error">Gefundenen Fehler melden</string>
+    <string name="Report_sent">Fehlermeldung senden</string>
+    <string name="SKIP">SKIP:</string>
+    <string name="Score">Punkte</string>
+    <string name="Set_Benkyo">Kana Auswahl ändern</string>
+    <string name="Show">Anzeigen</string>
+    <string name="Soon">In Kürze</string>
+    <string name="Source_particle">Quelle: Tatoeba Projekt und Wikipedia</string>
+    <string name="Submit">senden</string>
+    <string name="Switch_mode_Display">In den Anzeigemodus umschalten</string>
+    <string name="Switch_mode_Select">In den Auswahlmodus umschalten</string>
+    <string name="Test_Type">Testtyp</string>
+    <string name="Test_pref">Test Vorlieben</string>
+    <string name="Theme">Thema</string>
+    <string name="Toast_mode_Display">Anzeigemodus</string>
+    <string name="Toast_mode_Select">Auswahlmodus</string>
+    <string name="URL_FONT">http://obenkyo.fr/?p=500</string>
+    <string name="URL_LIST">http://obenkyo.fr/?p=511/</string>
+    <string name="Version">Version</string>
+    <string name="Vocabulary_butt">Vokabular</string>
+    <string name="Vocabulary_desc">Vokabular</string>
+    <string name="Wait">Bitte warten</string>
+    <string name="add">Alles auswählen</string>
+    <string name="alert_dialog_cancel">Abbrechen</string>
+    <string name="alert_dialog_ok">Ok</string>
+    <string name="alert_dialog_quit">Beenden</string>
+    <string name="alert_dialog_quit_text">Willst du den Test wirklich beenden ?</string>
+    <string name="alt">Alternative</string>
+    <string name="analytics_0">Keine Analyse</string>
+    <string name="analytics_1">Analyse nutzen</string>
+    <string name="app_name">Obenkyo</string>
+    <string name="blog">Blog</string>
+    <string name="blog_atomusk">http://obenkyo.fr/?lang=en</string>
+    <string name="choose_list">Choose list</string>
+    <string name="clear">Nichts auswählen</string>
+    <string name="click_to_show">Press here to show answer choice</string>
+    <string name="continue_draw">Fortsetzen</string>
+    <string name="count_butt">Zahlen</string>
+    <string name="count_desc">Wie gezählt wird</string>
+    <string name="credit_particle">\"Tests inspiriert von http://www.all.umn.edu/japanese_language/class_materials/particle_exercise/ and sentences under Creative commons licence from Tatoeba.org .
+
+Test ist eine Beta-Version, wenn du einen Fehler findest oder eine Idee zur verbesserung des Testes hast, sende mir bitte eine Mail oder poste ein Kommentar in meinen Blog http://obenkyo.fr .\"</string>
+    <string name="credits_info">http://www.csse.monash.edu.au/~jwb/kanjidic.html</string>
+    <string name="credits_info_txt">Quelle Kanjidict</string>
+    <string name="credits_kana_txt"></string>
+    <string name="credits_kanji">http://kanjivg.tagaini.net/</string>
+    <string name="credits_kanji_txt">KanjiVG Powered</string>
+    <string name="credits_link_hira">http://commons.wikimedia.org/wiki/File:Table_hiragana.svg</string>
+    <string name="credits_link_kata">http://commons.wikimedia.org/wiki/File:Table_katakana.svg</string>
+    <string name="default_font">Default font</string>
+    <string name="dialog_analytic">\"Um die Benutzung der Applikation besser zu verstehen, habe ich flurry analytics der App hinzugefügt 
+Es werden keine persönlichen Daten gesendet, nur das Land, wie oft gewisse Funktionen genutzt werden und welche Hardeware verwendet wird.
+Das kann aber in den Einstellungen abgeschaltet werden.
+
+Die Statistiken der Analyse werden monatlich in meinem Blog http://obenkyo.fr gepostet.\"</string>
+    <string name="dialog_database">Keinen externen Speicher gefunden, darum wird die Datenbank an den Haupspeicher gesendet</string>
+    <string name="dialog_experimental_title">Informationen</string>
+    <string name="draw_text">zeichnen</string>
+    <string name="drawer_handle">\? Mehr</string>
+    <string name="err_order">order error</string>
+    <string name="err_reco">Recognition error</string>
+    <string name="err_sens">direction error</string>
+    <string name="error">Fehler</string>
+    <string name="error_db">Fehler mit der Datenbank, bitte etwas Speicherplatz freimachen und App neu installieren</string>
+    <string name="experimental">\"Weil die Funktion noch experimentel ist, kann die Detektions-Engine unerwartete Resultate hervorrufen, sei nicht zu streng (es kann schon mal passieren ;) ). Bei Probleme, Fragen oder Mitteilungen, besuche bitte meinen Blog http://obenkyo.fr .
+\"</string>
+    <string name="first_benkyo">Um die Anzahl der Kana im Test zu ändern, klicke auf die \\"Menü\\" Taste</string>
+    <string name="font_file">Put_Font_here</string>
+    <string name="force_draw">\"Entscheidung
+wiedersprechen\"</string>
+    <string name="get_pers_list">Laden</string>
+    <string name="gojuon">Gojūon</string>
+    <string name="gojuon_dan">Gojūon mit (han)dakuten</string>
+    <string name="good_luck">viel Glück !</string>
+    <string name="group_kanji">Kanji Gruppenansicht</string>
+    <string name="hide_kanji_0">Romaji im Kanji-Lernbereich ausblenden</string>
+    <string name="hide_kanji_1">Romaji im Kanji-Lernbereich anzeigen</string>
+    <string name="hint">Hinweis</string>
+    <string name="hint_stroke">Klick auf das Kanji um die Strichfolge anzuzeigen</string>
+    <string name="hira_butt">Hiragana</string>
+    <string name="hira_desc">Hiragana</string>
+    <string name="how_to_font">More info on how to add font</string>
+    <string name="how_to_list">More info on how to add list</string>
+    <string name="info">Info</string>
+    <string name="input_name">Gib bitte einen Listennamen ein</string>
+    <string name="kanji1_butt">Kanji</string>
+    <string name="kanji1_desc">Kanji</string>
+    <string name="kanji_display">Anzeige während der Prüfungen</string>
+    <string name="kata_butt">Katakana</string>
+    <string name="kata_desc">Katakana</string>
+    <string name="kun_yomi">kun yomi</string>
+    <string name="language">Sprache</string>
+    <string name="menu_hira_0">Auswahl ändern</string>
+    <string name="menu_hira_1">Hiragana zu Romaji mehrfach Auswahl</string>
+    <string name="menu_hira_2">Romaji zu Hiragana mehrfach Auswahl</string>
+    <string name="menu_hira_3">Hiragana zu Romaji Tastatur</string>
+    <string name="menu_hira_4">Romaji zu Hiragana zeichnen</string>
+    <string name="menu_kanji_0">weitere Kanji</string>
+    <string name="menu_kanji_0_compact">weitere</string>
+    <string name="menu_kanji_A">Auswahl ändern</string>
+    <string name="menu_kanji_B">Kanji mehrfach Auswahl</string>
+    <string name="menu_kanji_C">Kanji erkennen</string>
+    <string name="menu_kanji_D">Kanji zeichnen</string>
+    <string name="menu_kata_0">Auswahl ändern</string>
+    <string name="menu_kata_1">Katakana zu Romaji mehrfach Auswahl</string>
+    <string name="menu_kata_2">Romaji zu Katakana mehrfach Auswahl</string>
+    <string name="menu_kata_3">Katakana zu Romaji Tastatur</string>
+    <string name="menu_kata_4">Romaji zu Katakana zeichnen</string>
+    <string name="menu_numb_1">Zahlen in Kanji</string>
+    <string name="menu_numb_2">Zahlen in Hiragana</string>
+    <string name="menu_numb_3">Zahlen in Romaji</string>
+    <string name="menu_particle_1">Finde fehlende Partikel</string>
+    <string name="menu_vocab_0">Zusätzliches Vokabular</string>
+    <string name="menu_vocab_1">Wortsuche Mehrfachauswähl</string>
+    <string name="menu_vocab_2">Worterkennung</string>
+    <string name="missing">\"Fehlende
+Zeichen ?\"</string>
+    <string name="next">Für die nächsten Versionen</string>
+    <string name="numb_butt">Zahlen</string>
+    <string name="numb_desc">Die Zahlen</string>
+    <string name="numb_quest">Anzahl der Lernkarten</string>
+    <string name="ok">Ok</string>
+    <string name="on_yomi">on yomi</string>
+    <string name="pers_list">Persönliche Listen</string>
+    <string name="pubs_0">Keine Werbung</string>
+    <string name="pubs_1">Werbung anzeigen</string>
+    <string name="reset_test">Neuer Test</string>
+    <string name="school_8">Mittelschule Kanji</string>
+    <string name="school_8_compact">Mittelschule</string>
+    <string name="search_failed">Kein Suchergebniss gefunden.</string>
+    <string name="show_info">Kanji info</string>
+    <string name="show_kana">Anzeigen als Kana</string>
+    <string name="show_kanji">Anzeigen als Kanji</string>
+    <string name="show_on_click">Show answers directly</string>
+    <string name="show_on_click_0">Show answers directly</string>
+    <string name="show_roman">Anzeigen als Romaji</string>
+    <string name="show_stroke">Strichfolge</string>
+    <string name="start">Start &gt;</string>
+    <string name="time_butt">Zeit</string>
+    <string name="time_desc">Die Zeit</string>
+    <string name="toLocal">App Datenbank in den lokalen Speicher</string>
+    <string name="toSD">App Datenbank in den externen Speicher</string>
+    <string name="toSD_title">Kopiere Datenbank in den externen Speicher</string>
+    <string name="translation">Übersetzungen</string>
+    <string name="yoon">Yōon</string>
+    <string name="yoon_dan">Yōon mit (han)dakuten</string>
+</resources>

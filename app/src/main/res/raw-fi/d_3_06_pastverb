@@ -1,0 +1,140 @@
+<body>
+<title>Mennyt muoto</title>
+<h1>Se kaikki on mennyttä!</h1>
+<h2 id="part1">Verbien taivuttaminen menneeseen muotoon</h2>
+Nyt saadaan päätökseen verbien perusominaisuuksien määrittämiminen ja opitaan kuinka ilmaistaan verbien mennyttä ja kielteistä mennyttä muotoa. Varoitanpa jo etukäteen, että tämän osion taivutussäännöt ovat japanin kieliopin kaikista hankalimmat. Toisaalta, sitten kun nämä taivutukset on saatu taottua kalloon, kaikki tulevat taivutussäännöt tuntuvat todella yksinkertaisilta. Mutta toisaalta voit taas joutua palaamaan tähän osioon todella monta kertaa ennen kuin olet sinut kaikkien erilaisten taivutusten kanssa.
+
+<h2 id="part2">Ru-verbien mennyt muoto</h2>
+Aloitetaan helpommalla ru-ryhmällä. Ru-verbien muuttaminen sanakirjamuodosta (perusmuodosta) menneeseen muotoon tapahtuu tipauttamalla pois viimeinen 「る」-tavu ja lisäämällä sen tilalle tavu 「た」.
+
+<div class="sumbox">
+<span class="summary">Ru-verbien menneen muodon taivutukset</span>
+<ul class="plain">
+<li>Poista verbin viimeinen 「る」-tavu ja lisää sen tilalle 「た」.</li>
+
+<li><span title="れい - esimerkki" class="popup">例</span>）<span title="でる - tulla ulos" class="popup">出<em><strike>る</strike></em></span> → <span title="でる - tulla ulos" class="popup">出<em>た</em></span></li>
+<li><span title="れい - esimerkki" class="popup">例</span>）<span title="すてる - heittää pois" class="popup">捨て<em><strike>る</strike></em></span> → <span title="すてる - heittää pois" class="popup">捨て<em>た</em></span></li>
+
+</ul>
+</div>
+
+<h3>Esimerkit</h3>
+（１）　<span title="ごはん - ateria" class="popup">ご飯</span>は、<em><span title="たべる - syödä" class="popup">食べた</span></em>。- Mitä tuleen ateriaan, söi. (kirjaimellisesti esim. [Minä] söin aterian.)<br/>
+（２）　<span title="えいが - elokuva" class="popup">映画</span>は、<span title="ぜんぶ - kaikki, kokonaan" class="popup">全部</span><em><span title="みる - nähdä" class="popup">見た</span></em>。- Mitä tulee elokuviin, näki kaikki. (kirjaimellisesti esim. [Hän] näki kaikki elokuvat.)
+
+
+<h2 id="part3">U-verbien mennyt muoto</h2>
+U-verbien muuttaminen sanakirjamuodosta (perusmuodosta) menneeseen muotoon on hankalaa, koska verbit täytyy jakaa vielä neljään lisäryhmään. Nämä neljä ryhmää muodostetaan verbin viimeisen tavun perusteella. Alla oleva taulukko kuvastaa eri alaryhmiä. Ei sääntöä ilman poikkeusta, joka on tällä kertaa verbi 「<span title="いく - mennä" class="popup">行く</span>」. Tässä kohtaa se on liitetty yhteen kahden muun epäsäännöllisen verbin, 「<span title="する - tehdä" class="popup">する</span>」:n ja 「<span title="くる - tulla" class="popup">来る</span>」:n, kanssa vaikka 「<span title="いく - mennä" class="popup">行く</span>」 onkin säännöllinen u-verbi kaikissa muissa taivutuksissa.
+
+<br /><br />
+
+<center>
+<table border="1" cellpadding="5">
+<caption>U-verbien menneen muodon taivutukset</caption>
+    <tr>
+      <th>Pääte</th>
+      <th>Ei-mennyt</th>
+      <th>Muuttuu...</th>
+      <th>Mennyt</th>
+
+    </tr>
+
+    <tr align="center">
+      <td>す</td>
+      <td><span title="はなす - puhua" class="popup">話<em>す</em></span></td>
+      <td>す→した</td>
+      <td><span title="はなす - puhua" class="popup">話<em>した</em></span></td>
+
+    </tr>
+
+    <tr align="center">
+      <td>く<br/>
+          ぐ</td>
+      <td><span title="やく - paahtaa, grillata" class="popup">焼<em>く</em></span><br/>
+        <span title="およぐ - uida" class="popup">泳<em>ぐ</em></span></td>
+
+      <td>く→いた<br/>
+          ぐ→いだ</td>
+      <td><span title="やく - paahtaa, grillata" class="popup">焼<em>いた</em></span><br/>
+        <span title="およぐ - uida" class="popup">泳<em>いだ</em></span></td>
+    </tr>
+
+    <tr align="center">
+      <td>む<br/>
+          ぶ<br/>
+          ぬ</td>
+      <td><span title="かむ - purra" class="popup">噛<em>む</em></span><br/>
+        <span title="あそぶ - leikkiä, huvitella" class="popup">遊<em>ぶ</em></span><br/>
+
+        <span title="しぬ - kuolla" class="popup">死<em>ぬ</em></span></td>
+      <td>む→んだ<br />ぶ→んだ<br />ぬ→んだ</td>
+      <td><span title="かむ - purra" class="popup">噛<em>んだ</em></span><br />
+       <span title="あそぶ - leikkiä, huvitella" class="popup">遊<em>んだ</em></span><br />
+
+       <span title="しぬ - kuolla" class="popup">死<em>んだ</em></span></td>
+    </tr>
+
+    <tr align="center">
+      <td>る<br/>
+          う<br/>
+          つ</td>
+
+      <td><span title="きる - leikata" class="popup">切<em>る</em></span><br/>
+        <span title="ひろう - poimia, kerätä" class="popup">拾<em>う</em></span><br/>
+        <span title="もつ - pidellä" class="popup">持<em>つ</em></span></td>
+      <td>る→った<br />う→った<br />つ→った</td>
+
+      <td><span title="きる - leikata" class="popup">切<em>った</em></span><br/>
+        <span title="ひろう - poimia, kerätä" class="popup">拾<em>った</em></span><br/>
+        <span title="もつ - pidellä" class="popup">持<em>った</em></span></td>
+    </tr>
+  </table>
+ <br/>
+  <table border="1" cellpadding="5">
+  <caption>Epäsäännölliset</caption>
+   <tr align="center"><th>Ei-mennyt</th><th>Mennyt</th></tr>
+   <tr align="center">
+      <td><span title="する - tehdä" class="popup">する</span></td>
+
+      <td><span title="する - tehdä" class="popup">し<em>た</em></span></td></tr>
+   <tr align="center">
+      <td><span title="くる - tulla" class="popup">くる</span></td>
+      <td><span title="くる - tulla" class="popup">き<em>た</em></span></td></tr>
+   <tr align="center">
+      <td>＊<span title="いく - mennä" class="popup">行く</span></td>
+
+      <td><span title="いく - mennä" class="popup">行<em>った</em></span></td></tr>
+ </table>
+＊ = Erityisesti tässä taivutuksessa ilmenevät poikkeukset
+</center>
+
+<h3>Esimerkit</h3>
+（１）　<span title="きょう - tänään, tämä päivä" class="popup">今日</span>は、<em><span title="はしる - juosta" class="popup">走った</span></em>。- Mitä tulee tähän päivään, juoksi. (esim. [Sinä] juoksit tänään.)<br/>
+
+（２）　<span title="ともだち - ystävä, kaveri" class="popup">友達</span>が<em><span title="くる - tulla" class="popup">来た</span></em>。- Ystävä on se, joka tuli. (Ystävä tuli)<br/>
+（３）　<span title="わたし - minä" class="popup">私</span>も<em><span title="あそぶ - leikkiä, huvitella" class="popup">遊んだ</span></em>。- Minäkin huvittelin.<br/>
+（４）　<span title="べんきょう - opiskelu" class="popup">勉強</span>は、<em><span title="する - tehdä" class="popup">した</span></em>。- Mitä tulee opiskeluun, teki. (esim. '[Hän] opiskeli' tai '[Minä] tein läksyt')
+
+
+<h2 id="part4">Kaikkien verbien mennyt kielteinen muoto</h2>
+Menneen kielteisen muodon taivutussäännöt ovat samat <i>kaikille</i> verbeille. Olet varmaankin jo huomannut, että lähestulkoon kaiken kielteinen taivutusmuoto päättyy melkein aina 「ない」. Menneen kielteisen muodon taivutussäännöt ovatkin melko pitkälti samanlaiset kuin muidenkin 「ない」-loppuisten kielteisten muotojen. Otetaan verbin kielteinen muoto, poistetaan viimeinen 「い」-tavu ja korvataan se päätteellä 「かった」.
+
+<div class="sumbox">
+<span class="summary">Verbien muuttaminen menneeseen kielteiseen muotoon</span>
+<ul class="plain">
+<li>Muuta verbi ensin <span title="3_06" class="link">kielteiseen muotoon</span> ja korvaa viimeinen 「い」-tavu päättellä 「かった」.</li>
+<li><span title="れい - esimerkki" class="popup">例</span>）<span title="すてる - heittää pois" class="popup">捨て<em>る</em></span> → <span title="すてる - heittää pois" class="popup">捨てな<em><strike>い</strike></em></span> → <span title="すてる - heittää pois" class="popup">捨てな<em>かった</em></span></li>
+
+<li><span title="れい - esimerkki" class="popup">例</span>）<span title="いく - mennä" class="popup">行<em>く</em></span> → <span title="いく - mennä" class="popup">行かな<em><strike>い</strike></em></span> → <span title="いく - mennä" class="popup">行かな<em>かった</em></span></li>
+</ul>
+</div>
+
+<h3>Esimerkit</h3>
+
+（１）　リーサは<span title="たべる - syödä" class="popup">食べな<em>かった</em></span>。- Mitä tulee Liisaan, ei syönyt. (Liisa ei syönyt.)<br/>
+（２）　ユッシが<span title="あそぶ - leikkiä, huvitella" class="popup">遊ばな<em>かった</em></span>。- Jussi on se, joka ei huvitellut. (Jussi ei huvittellut.)<br/>
+（３）　ペッカも<span title="する - tehdä" class="popup">しな<em>かった</em></span>。- Pekkakaan ei tehnyt. <br/>
+（４）　<span title="おかね - raha" class="popup">お金</span>が<span title="ある - olla olemassa (liikkumattomat ja/tai elottomat asiat)" class="popup">な<em>かった</em></span>。- Raha on se, jota ei ollut (Ei ollut rahaa.)<br/>
+（５）　<span title="わたし - minä" class="popup">私</span>は<span title="かう - ostaa" class="popup">買わな<em>かった</em></span>。- Mitä minuun tulee, en ostanut. (Minä en ostanut.)<br/>
+（６）<span title="ねこ - cat" class="popup">猫</span>は<span title="いる- olla olemassa (elolliset ja/tai liikkuvat asiat)" class="popup">いな<em>かった</em></span>。- Mitä tulee kissaan, ei ollut (Ei ollut kissaa).
+</body>

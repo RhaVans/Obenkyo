@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="About">Om</string>
+    <string name="About_Keyboard">\"Saknas det bokstäver?
+För att förenkla designen har tangentbordet anpassats för att härma kana-kartornas upplägg.
+
+Alltså: SHI=S+I, CHI=T+I,
+N=W+N, JI=Z+I or D+I\"</string>
+    <string name="Add_pers_list">Spara</string>
+    <string name="App_param">App-parametrar</string>
+    <string name="Back">Ångra</string>
+    <string name="Background_Data">\"Osaka Expo \'70 Park\"</string>
+    <string name="Background_JG_Link">http://www.japan-guide.com/e/e2157.html</string>
+    <string name="Background_Wiki_Link">http://en.wikipedia.org/wiki/Expo_Commemoration_Park</string>
+    <string name="Background_credit">© lensonjapan</string>
+    <string name="Background_credit_link">http://www.lensonjapan.com</string>
+    <string name="Background_info">Information om tablet-bakgrundsbild</string>
+    <string name="Beta">Experimentell</string>
+    <string name="Color_switch">Byt färgschema</string>
+    <string name="Confirm">Bekräfta</string>
+    <string name="Confirm_import_data">\"Detta kommer skriva över tidigare sparad data
+Är du säker på att du vill fortsätta?\"</string>
+    <string name="Context">Kanji i sammanhang:</string>
+    <string name="Continuous">Kontinuerlig testning</string>
+    <string name="Credit_Edict">Vokabulär under Creative Commons-licens från Edict http://www.csse.monash.edu.au/~jwb/edict.html</string>
+    <string name="Credit_JLPT">JLPT-nivålistor från Jonathan Wallers site http://www.tanos.co.uk/jlpt/</string>
+    <string name="Detection_error">Felaktig igenkänning</string>
+    <string name="Enter_pers_list">Enter the list name</string>
+    <string name="Error">Fel</string>
+    <string name="Export_data">Exportera data</string>
+    <string name="Export_data_error">Filen kunde inte sparas, vänligen kontrollera data-katalogen</string>
+    <string name="Export_data_success">Filen sparades här:</string>
+    <string name="Fin">Slut på testet</string>
+    <string name="Gakken">En ny ordbok för kanjianvändning:</string>
+    <string name="Grade">Nivå:</string>
+    <string name="Grammar_butt">Kielioppi</string>
+    <string name="Halpern_kkld">Halpern kkld:</string>
+    <string name="Halpern_njecd">Halpern njecd:</string>
+    <string name="Hide">Göm</string>
+    <string name="Hiragana_data">Hiragana-data</string>
+    <string name="Import_data">Importera data</string>
+    <string name="JLPT">JLPT:</string>
+    <string name="Kanji_data">Kanji-data</string>
+    <string name="Kanji_lists">Kanji-listor</string>
+    <string name="Katakana_data">Katakana-data</string>
+    <string name="Maniette">Les Kanjis dans la tête:</string>
+    <string name="Menu">Meny</string>
+    <string name="Menu_tableau">Studera</string>
+    <string name="Menu_test">Testa</string>
+    <string name="More">Mer</string>
+    <string name="Nelson_N">Nya Nelson:</string>
+    <string name="Nelson_c">Klassisk Nelson:</string>
+    <string name="No">Nej</string>
+    <string name="Open_File">Öppna fil</string>
+    <string name="Other">Annat</string>
+    <string name="Param">Inställningar</string>
+    <string name="Particles_butt">Partiklar</string>
+    <string name="Particles_desc">Partiklar</string>
+    <string name="Ponder">Statistisk viktning för test</string>
+    <string name="Ponder_clear">Korrektviktning</string>
+    <string name="Rank">Rankning:</string>
+    <string name="Reading">Readings</string>
+    <string name="Rememb">Lär dig dina kanji:</string>
+    <string name="Report_error">Rapportera detekteringsfel</string>
+    <string name="Report_sent">Felrapport skickat</string>
+    <string name="SKIP">SKIP:</string>
+    <string name="Score">Poäng</string>
+    <string name="Set_Benkyo">Byte kana-val</string>
+    <string name="Settings">Inställningar</string>
+    <string name="Show">Visa</string>
+    <string name="Soon">Snart</string>
+    <string name="Source_particle">Source: Tatoeba project and Wikipedia</string>
+    <string name="Submit">Rätta</string>
+    <string name="Switch_mode_Display">Byt till visningläge</string>
+    <string name="Switch_mode_Select">Byt till valläge</string>
+    <string name="Test_Type">Testtyp</string>
+    <string name="Test_pref">Testinställningar</string>
+    <string name="Theme">Tema</string>
+    <string name="Toast_mode_Display">Visningsläge</string>
+    <string name="Toast_mode_Select">Valläge</string>
+    <string name="URL_FONT">http://obenkyo.fr/?p=500</string>
+    <string name="URL_LIST">http://obenkyo.fr/?p=511</string>
+    <string name="Version">Version</string>
+    <string name="Vocabulary_butt">Vokabulär</string>
+    <string name="Vocabulary_data">Vokabulärdata</string>
+    <string name="Vocabulary_desc">Vokabulär</string>
+    <string name="Vocabulary_lists">Vokabulärlistor</string>
+    <string name="Wait">Var god vänta</string>
+    <string name="Yes">Ja</string>
+    <string name="add">Välj alla</string>
+    <string name="alert_dialog_cancel">Avbryt</string>
+    <string name="alert_dialog_ok">Ok</string>
+    <string name="alert_dialog_quit">Avsluta</string>
+    <string name="alert_dialog_quit_text">Är du säker på att du vill avbryta testet?</string>
+    <string name="alt">Alternativ</string>
+    <string name="analytics_0">Analytics av</string>
+    <string name="analytics_1">Analytics på</string>
+    <string name="app_name">Obenkyo</string>
+    <string name="blog">Blogg</string>
+    <string name="blog_atomusk">http://obenkyo.fr/?lang=en</string>
+    <string name="clear">Välj inga</string>
+    <string name="click_to_show">Välj för att visa svar</string>
+    <string name="confirm_del_perso">Vill du verkligen ta bort den här listan?</string>
+    <string name="continue_draw">Fortsätt</string>
+    <string name="count_butt">Siffror</string>
+    <string name="count_desc">Hur man räknar</string>
+    <string name="credit_particle">\"Tester inspirerade av http://www.all.umn.edu/japanese_language/class_materials/particle_exercise/ och meningar under Creative Commons-licens från Tatoeba.org .
+
+Testet är i beta. Om du hittar några fel, buggar eller har andra förbättringsförlag för testet, kontakta mig gärna via email eller skriv en kommentar på min blogg http://obenkyo.fr .\"</string>
+    <string name="credits_info">http://www.csse.monash.edu.au/~jwb/kanjidic.html</string>
+    <string name="credits_info_txt">Källa: KanjiDict</string>
+    <string name="credits_kana_txt"></string>
+    <string name="credits_kanji">http://kanjivg.tagaini.net/</string>
+    <string name="credits_kanji_txt">Källa: KanjiVG</string>
+    <string name="credits_link_hira">http://commons.wikimedia.org/wiki/File:Table_hiragana.svg</string>
+    <string name="credits_link_kata">http://commons.wikimedia.org/wiki/File:Table_katakana.svg</string>
+    <string name="dialog_analytic">\"För att förstå användarnas användning av applikationen bättre, så har jag lagt till Flurry Analytic i appen.
+Inga personliga data skickas, endast land, hur många gånger en funktion används och hårdvaran (din telefonmodell) som den körs på.
+Detta kan stängas av i inställningar. 
+
+Statistik som hämtas från Analytics kommer offentliggöras månatligen på min blogg på http://obenkyo.fr .\"</string>
+    <string name="dialog_database">Kunde inte hitta minneskort, så databasen kommer istället läggas i telefonminnet</string>
+    <string name="dialog_experimental_title">Information</string>
+    <string name="draw_text">Rita</string>
+    <string name="drawer_handle">↑ Mer</string>
+    <string name="err_order">Ordningsfel</string>
+    <string name="err_reco">Igenkänningsfel</string>
+    <string name="err_sens">Riktningsfel</string>
+    <string name="error">Fel</string>
+    <string name="error_db">Fel i databasen. Försök att frigöra lite minnesutrymme och starta om appen.</string>
+    <string name="experimental">\"Eftersom funktionaliteten är experimentell kan teckenigenkänningsmotorn ge oväntade resultat. Var inte för petig (som den kan ;) ). Om du har några problem, frågor eller förslag, vänligen besök min blogg på http://obenkyo.fr .
+\"</string>
+    <string name="file_select">Välj öppna för att importera fil</string>
+    <string name="filter_color">Filtrera på färg</string>
+    <string name="first_benkyo">För att ändra antalet kana i ett test, klicka på \\"meny\\"-knappen</string>
+    <string name="force_draw">\"Felaktig
+rättning\"</string>
+    <string name="get_pers_list">Ladda</string>
+    <string name="gojuon">gojūon</string>
+    <string name="gojuon_dan">gojūon med (han)dakuten</string>
+    <string name="good_luck">Lycka till!</string>
+    <string name="group_kanji">Kanji visnings-grupp</string>
+    <string name="hide_kanji_0">Dölj Romaji i Kanji-träning</string>
+    <string name="hide_kanji_1">Visa Romaji i Kanji-träning</string>
+    <string name="hint">Tips</string>
+    <string name="hint_stroke">Tappa på Kanji-tecknet för att visa streck-animation</string>
+    <string name="hira_butt">Hiragana</string>
+    <string name="hira_desc">Hiragana</string>
+    <string name="how_to_export">Mer information om att importera</string>
+    <string name="info">Om</string>
+    <string name="input_name">Ange ett listnamn</string>
+    <string name="kanji1_butt">Kanji</string>
+    <string name="kanji1_desc">Kanji</string>
+    <string name="kanji_display">Visa under tester</string>
+    <string name="kata_butt">Katakana</string>
+    <string name="kata_desc">Katakana</string>
+    <string name="kun_yomi">kun yomi</string>
+    <string name="language">Språk</string>
+    <string name="menu_hira_0">Ändra urva</string>
+    <string name="menu_hira_1">Hiragana till romaji, flervalsfrågor</string>
+    <string name="menu_hira_2">Romaji till Hiragana, flervalsfrågor</string>
+    <string name="menu_hira_3">Hiragana till romaji, tangentbord</string>
+    <string name="menu_hira_4">\"Romaji till Hiragana ritverktyg
+(experimentellt)\"</string>
+    <string name="menu_kanji_0">Ytterliggare kanji</string>
+    <string name="menu_kanji_0_compact">Fler kanji</string>
+    <string name="menu_kanji_A">Ändra urva</string>
+    <string name="menu_kanji_B">Kanji, flervalsfrågor</string>
+    <string name="menu_kanji_C">Kanji-igenkänning</string>
+    <string name="menu_kanji_D">Rita Kanji</string>
+    <string name="menu_kata_0">Ändra urval</string>
+    <string name="menu_kata_1">Katakana till romaji, flervalsfrågor</string>
+    <string name="menu_kata_2">Romaji till katakana, flervalsfrågor</string>
+    <string name="menu_kata_3">Katakana till romaji, tangentbord</string>
+    <string name="menu_kata_4">\"Romaji till katakana, ritverktyg
+(experimentellt)\"</string>
+    <string name="menu_numb_1">Läs siffror i Kanji</string>
+    <string name="menu_numb_2">Läs siffror i Hiragana</string>
+    <string name="menu_numb_3">Läs siffror i Romaji</string>
+    <string name="menu_particle_1">Hitta rätt partikel</string>
+    <string name="menu_vocab_0">Additional vocabulary</string>
+    <string name="menu_vocab_1">Hitta ord, flervalsfrågor</string>
+    <string name="menu_vocab_2">Ordigenkänning, flervalsfrågor</string>
+    <string name="missing">\"Saknas
+tecken?\"</string>
+    <string name="next">För nästa version</string>
+    <string name="numb_butt">Tal</string>
+    <string name="numb_desc">Olika tal</string>
+    <string name="numb_quest">Antal träningskort</string>
+    <string name="ok">Ok</string>
+    <string name="on_yomi">on yomi</string>
+    <string name="pers_list">Personliga listor</string>
+    <string name="pubs_0">Dölj reklam</string>
+    <string name="pubs_1">Visa reklam</string>
+    <string name="reset_test">Nytt test</string>
+    <string name="school_8">Högstadiekanji</string>
+    <string name="school_8_compact">Sec School</string>
+    <string name="search_failed">Inga resultat hittades för din sökning.</string>
+    <string name="select_folder">Välj datakatalog</string>
+    <string name="show_info">Kanji-information</string>
+    <string name="show_kana">Visa som kana</string>
+    <string name="show_kanji">Visa som Kanji</string>
+    <string name="show_on_click">Visa svar direkt</string>
+    <string name="show_on_click_0">Visa svar direkt</string>
+    <string name="show_roman">Visa som romaji</string>
+    <string name="show_stroke">\"Streck-
+ordning\"</string>
+    <string name="start">Starta &gt;</string>
+    <string name="time_butt">Tid</string>
+    <string name="time_desc">Tiden</string>
+    <string name="toLocal">App-databas i telefonminnet</string>
+    <string name="toSD">App-databas på minneskort</string>
+    <string name="toSD_title">Kopiera databas till minneskort</string>
+    <string name="translation">Översättningar</string>
+    <string name="yoon">yōon</string>
+    <string name="yoon_dan">yōon med (han)dakuten</string>
+</resources>

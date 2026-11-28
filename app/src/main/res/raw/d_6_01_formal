@@ -1,0 +1,108 @@
+<body>
+<title>Formal Expressions</title>
+<h1>Formal Expressions</h1>
+<h2 id="part1">What do you mean by formal expressions?</h2>
+<p>So far we have learned casual, polite, and honorific/humble types of languages. So what do I mean by formal expressions? I think we are all aware of the type of language I am talking about. We hear it in speeches, read it in reports, and see it on documentaries. While discussing good writing style is beyond the scope of this guide, we will go over some of the grammar that you will commonly find in this type of language. Which is not to say that it won't appear in regular everyday speech. (Because it does.)</p>
+<h2 id="part2">Using 「である」 to state that something is so in an authoritative tone</h2>
+<p>We have already learned how to speak with your friends in casual speech, your superiors in polite speech, and your customers in honorific / humble speech. We've learned 「だ」、「です」、and 「でございます」 to express a state of being for these different levels of politeness. There is one more type of state of being that is primarily used to state facts in a neutral, official sounding manner - 「である」. Just like the others, you tack 「である」 on to the adjective or noun that represents the state.</p>
+<h3>Examples</h3>
+<p>
+（１）　吾輩は猫<em>である</em><br />
+- I am a cat. (This is the title of a famous novel by 夏目漱石)
+</p>
+<p>
+Since I'm too lazy to look up facts, let's trot on over to the Japanese version of <a href="http://ja.wikipedia.org/">Wikipedia</a> and look at some random articles by clicking on 「おまかせ表示」.
+</p>
+<p>
+（２）　混合物(こんごうぶつ, mixture)とは、2種類以上の純物質が混じりあっている物質<em>である</em>。(<a href="http://ja.wikipedia.org/wiki/混合物">Wikipedia - 混合物</a>, July 2004)<br />
+－ An amalgam is a mixture of two or more pure substances.
+</p>
+<p>To give you an idea of how changing the 「である」 changes the tone, I've included some fake content around that sentence.
+</p>
+<ol>
+<li>
+混合物は<em>何</em>？<br />
+混合物は、2種類以上の純物質が混じりあっている物質<em>だ</em>。
+</li>
+<li>
+混合物は<em>何ですか</em>？<br />
+混合物は、2種類以上の純物質が混じりあっている物質<em>です</em>。
+</li>
+<li>
+混合物は<em>何でしょうか</em>。<br />
+混合物は、2種類以上の純物質が混じりあっている物質<em>でございます</em>。
+</li>
+<li>
+混合物<em>とは</em>？<br />
+混合物は、2種類以上の純物質が混じりあっている物質<em>である	</em>。
+</li>
+</ol>
+<p>Newspaper articles are different in that the main objective is to convey current events as succinctly and quickly as possible. For this reason, 「である」 is not normally used in newspaper articles favoring 「だ」 or nothing at all.　Though, in general, since newspaper articles detail events that took place or quotations, almost all sentences end in plain dictionary-form verbs anyway.
+</p>
+<p>
+（１）　国土交通省は２年後に利用率を７０％まで引き上げる考えで、買い替え時に利用する気になるかどうかがカギになりそう<em>だ</em>。 朝日新聞,  2004/8/16）<br />
+－With the idea of raising percentage of usage to 70% in two years, it seems likely that the key will become whether the Ministry of Land, Infrastructure, and Transport will employ [it] when it buys replacements.
+</p>
+<h2 id="part3">Negative of 「である」</h2>
+<p>Because the negative of 「ある」 is 「ない」, you might expect the opposite of 「である」 to be 「でない」. However, for some reason I'm not aware of, you need to insert the topic particle before 「ない」 to get 「ではない」.</p>
+<h3>Example</h3>
+<p>
+（１）　それは不公平<em>ではない</em>でしょうか。<br />
+- Wouldn't you consider that to be unfair?
+</p>
+<p>
+（２）　言語は簡単にマスターできること<em>ではない</em>。<br />
+- Language is not something that can be mastered easily.
+</p>
+<div class="sumbox">
+<span class="summary">Using 「である」 to sound official</span>
+<ul class="plain">
+<li>Attach 「である」 to the verb or adjective that the state of being applies to.</li>
+<li>例）　学生 → 学生<em>である</em></li>
+<li>For the negative, attach 「ではない」 to the verb or adjective that the state of being applies to.</li>
+<li>例）　学生 → 学生<em>ではない</em></li>
+<li>For the past tense state of being, apply the regular past tenses of 「ある」</li>
+</ul>
+ 
+<table border="1" cellpadding="5">
+<caption>Complete conjugation chart for 「である」</caption>
+<tr align="center">
+<th colspan="2">Positive</th>
+<th colspan="2">Negative</th>
+</tr>
+<tr align="center">
+<td>学生<em>である</em></td>
+<td>is student</td>
+<td>学生<em>ではない</em></td>
+<td>is not student</td>
+</tr>
+<tr align="center">
+<td>学生<em>であった</em></td>
+<td>was student</td>
+<td>学生<em>ではなかった</em></td>
+<td>was not student</td>
+</tr>
+</table>
+<p></p>
+</div>
+<h2 id="part4">Sequential subordinate clauses in formal language</h2>
+<p>In the Compound Sentence lesson, we learned how to use the te-form of verbs to express multiples sequential actions in one sentence.  This practice, however, is used only in regular everyday speech. Formal speeches, narration, and written publications employ the verb stem instead of the te-form to describe sequential actions. Particularly, newspaper articles, in the interest of brevity, always prefer verb stems to the te-form.</p>
+<h3>Examples</h3>
+<p>
+（１）　花火（はなび）は、火薬と金属の粉末を混ぜたものに火を<em>付け</em>、燃焼時の火花を楽しむためのもの。<br />
+（<a href="http://ja.wikipedia.org/wiki/花火">Wikipedia - 花火</a>, August 2004）<br />
+－Fireworks are for the enjoyment of sparks created from combustion created by lighting up a mixture of gunpowder and metal powder.
+</p>
+<p>
+（２）　企業内の顧客データを利用<em>し</em>、彼の行方を調べることが出来た。<br />
+- Was able to investigate his whereabouts using the company's internal customer data.
+</p>
+<p>For the ～ている forms, the stem becomes 「～てい」 but because that doesn't fit very well into the middle of a sentence, it is common to use the humble form of 「いる」 which you will remember is 「おる」. This is simply so you can employ 「おり」 to connect subordinate clauses instead of just 「い」. It has nothing to do with the humble aspect of 「おる」
+</p>
+<p>（３）　封筒には写真が数枚<em>入っており</em>、手紙が添えられていた。<br />
+- Several pictures were inside the envelope, and a letter was attached.
+</p>
+<p>（４）　このファイルにはパスワードが設定<em>されており</em>、開く際にはそれを入力する必要がある。<br />
+- A password has been set on this file, and it needs to entered when opening.
+</p>
+</body>

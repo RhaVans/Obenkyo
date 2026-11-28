@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="err_stroke">
+        <item quantity="zero">%d 劃</item>
+        <item quantity="one">%d 劃</item>
+        <item quantity="other">%d 劃</item>
+    </plurals>
+    <plurals name="hesig">
+        <item quantity="one">第 %d 章</item>
+        <item quantity="other">第 %d 章</item>
+    </plurals>
+    <plurals name="hesig_compact">
+        <item quantity="one">第 %d 章</item>
+        <item quantity="other">第 %d 章</item>
+    </plurals>
+    <plurals name="jlpt">
+        <item quantity="one">日本語能力試驗(JLPT)級別 %d</item>
+        <item quantity="other">日本語能力試驗(JLPT)級別 %d</item>
+    </plurals>
+    <plurals name="jlpt_compact">
+        <item quantity="one">日本語能力試驗(JLPT) %d</item>
+        <item quantity="other">日本語能力試驗(JLPT) %d</item>
+    </plurals>
+    <plurals name="school">
+        <item quantity="one">中等學校級別 %d</item>
+        <item quantity="other">中等學校級別 %d</item>
+    </plurals>
+    <plurals name="school_compact">
+        <item quantity="one">中等學校 %d</item>
+        <item quantity="other">中等學校 %d</item>
+    </plurals>
+</resources>
